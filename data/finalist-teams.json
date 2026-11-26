@@ -1,0 +1,9499 @@
+[
+  {
+    "slug": "blip-market-8edo8",
+    "name": "Blip Market",
+    "event": "HackMoney 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "autopay-n8ot7",
+    "name": "AutoPay",
+    "event": "HackMoney 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "claw2claw-3uxgx",
+    "name": "claw2claw",
+    "event": "HackMoney 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "grimswap-ntdmp",
+    "name": "GrimSwap",
+    "event": "HackMoney 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "borrowbot-o41nr",
+    "name": "BorrowBot",
+    "event": "HackMoney 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "pulseplay-j9e7x",
+    "name": "PulsePlay",
+    "event": "HackMoney 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "oikonomos-w6z57",
+    "name": "Oikonomos",
+    "event": "HackMoney 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "xpack-myrx1",
+    "name": "Xpack",
+    "event": "HackMoney 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "magnee-dude7",
+    "name": "Magnee",
+    "event": "HackMoney 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "router402-b717q",
+    "name": "router402",
+    "event": "HackMoney 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "aqua0-u2krx",
+    "name": "Aqua0",
+    "event": "ETHGlobal Buenos Aires",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "lensmint-camera-yzu6m",
+    "name": "LensMint Camera",
+    "event": "ETHGlobal Buenos Aires",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "bmcp-pfm11",
+    "name": "BMCP",
+    "event": "ETHGlobal Buenos Aires",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "yoga-up5v4",
+    "name": "Yoga",
+    "event": "ETHGlobal Buenos Aires",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "jetlagged-kt8i0",
+    "name": "JetLagged",
+    "event": "ETHGlobal Buenos Aires",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "payload-exchange-x07pi",
+    "name": "payload.exchange",
+    "event": "ETHGlobal Buenos Aires",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "halo-hi8bv",
+    "name": "Halo",
+    "event": "ETHGlobal Buenos Aires",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "paybot-q7grd",
+    "name": "Paybot",
+    "event": "ETHGlobal Buenos Aires",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "zkx402-wxtjf",
+    "name": "zkx402",
+    "event": "ETHGlobal Buenos Aires",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "cronpay-ko3p4",
+    "name": "CronPay",
+    "event": "ETHOnline 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "wannabet-a6mpd",
+    "name": "WannaBet",
+    "event": "ETHOnline 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "chronovault-9bydw",
+    "name": "ChronoVault",
+    "event": "ETHOnline 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "ethvaultpq-1iqtm",
+    "name": "EthVaultPQ",
+    "event": "ETHOnline 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "siphon-protocol-i4zv6",
+    "name": "Siphon Protocol",
+    "event": "ETHOnline 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "deflow-hoauz",
+    "name": "DeFlow",
+    "event": "ETHOnline 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "safesend-e9r0p",
+    "name": "SafeSend",
+    "event": "ETHOnline 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "sippy-2smms",
+    "name": "Sippy",
+    "event": "ETHOnline 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "common-lobbyist-9ue2v",
+    "name": "Common-Lobbyist",
+    "event": "ETHOnline 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "calendefi-6d3ji",
+    "name": "calendefi",
+    "event": "ETHGlobal New Delhi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "kagamiai-h7yq4",
+    "name": "KagamiAI",
+    "event": "ETHGlobal New Delhi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "openpayai-89sbk",
+    "name": "OpenPayAI",
+    "event": "ETHOnline 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "autonome-d8cxe",
+    "name": "Autonome",
+    "event": "ETHGlobal New Delhi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nonet-xyebu",
+    "name": "NoNet",
+    "event": "ETHGlobal New Delhi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nox-fah3x",
+    "name": "Nox",
+    "event": "ETHGlobal New Delhi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "memewarp-ymsfd",
+    "name": "MemeWarp",
+    "event": "ETHGlobal New Delhi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "ad-402-5bnqt",
+    "name": "ad-402",
+    "event": "ETHGlobal New Delhi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "dike-zn1gm",
+    "name": "Dike",
+    "event": "ETHGlobal New Delhi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "uniperp-g9sx1",
+    "name": "UniPerp",
+    "event": "ETHGlobal New Delhi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "igris-ai-nvfh6",
+    "name": "Igris AI",
+    "event": "ETHGlobal New Delhi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "x402-flash-yj9wd",
+    "name": "x402-flash",
+    "event": "ETHGlobal New York 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "tx-delay-insurance-5fhae",
+    "name": "TX Delay Insurance",
+    "event": "ETHGlobal New York 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "kyma-pay-yn65a",
+    "name": "Kyma Pay",
+    "event": "ETHGlobal New York 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "pika-vault-j3g2i",
+    "name": "Pika Vault",
+    "event": "ETHGlobal New York 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "noah-hqt3x",
+    "name": "Noah",
+    "event": "ETHGlobal New York 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "pumpkin-spice-latte-ayjrg",
+    "name": "Pumpkin Spice latte",
+    "event": "ETHGlobal New York 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "swap-pay-4hpe9",
+    "name": "Swap Pay",
+    "event": "ETHGlobal New York 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "hardhat3-ledger-198y7",
+    "name": "Hardhat3-Ledger",
+    "event": "ETHGlobal New York 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "rivals-cqy9r",
+    "name": "Rivals",
+    "event": "ETHGlobal New York 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "primer-n9g71",
+    "name": "Primer",
+    "event": "ETHGlobal New York 2025",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "zeroinch-cfkjq",
+    "name": "Zeroinch",
+    "event": "Unite Defi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "ponyhof-65wtr",
+    "name": "PonyHof",
+    "event": "Unite Defi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "zkfusion-u2d0g",
+    "name": "zkFusion",
+    "event": "Unite Defi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "enju-y7gdh",
+    "name": "Enju",
+    "event": "Unite Defi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "1option-0xw4f",
+    "name": "1Option",
+    "event": "Unite Defi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "1inchteleport-huiuk",
+    "name": "1inchTeleport",
+    "event": "Unite Defi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "dungeonheim-j5776",
+    "name": "DungeonHeim",
+    "event": "Unite Defi",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "polybet-p884n",
+    "name": "PolyBet",
+    "event": "ETHGlobal Cannes",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "chromamind-4cx83",
+    "name": "ChromaMind",
+    "event": "ETHGlobal Cannes",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "hashlocked-jwaq6",
+    "name": "Hashlocked",
+    "event": "ETHGlobal Cannes",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "privycycle-anndr",
+    "name": "PrivyCycle",
+    "event": "ETHGlobal Cannes",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "pace-club-b6fn6",
+    "name": "Pace Club",
+    "event": "ETHGlobal Cannes",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "privacylinks-y30gr",
+    "name": "PrivacyLinks",
+    "event": "ETHGlobal Cannes",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "livestakes-sn1wb",
+    "name": "livestakes",
+    "event": "ETHGlobal Cannes",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "poaprivacy-ykk5a",
+    "name": "POAPrivacy",
+    "event": "ETHGlobal Cannes",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "onlydanks-wi77b",
+    "name": "OnlyDanks",
+    "event": "ETHGlobal Cannes",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "beampay-of4bx",
+    "name": "BeamPay",
+    "event": "ETHGlobal Cannes",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "decycle-ke8bj",
+    "name": "Decycle",
+    "event": "ETHGlobal Prague",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "wrld-map-v64h2",
+    "name": "Wrld Map",
+    "event": "ETHGlobal Prague",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "yetris-czm88",
+    "name": "Yetris",
+    "event": "ETHGlobal Prague",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "0xcollateral-wc4iq",
+    "name": "0xCollateral",
+    "event": "ETHGlobal Prague",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "conduct-chat-9kzz0",
+    "name": "conduct.chat",
+    "event": "ETHGlobal Prague",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "detox-hook-mppeg",
+    "name": "Detox-Hook",
+    "event": "ETHGlobal Prague",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "dust-ops-uk2n7",
+    "name": "𝐃𝐔𝐒𝐓.𝐎𝐏𝐒",
+    "event": "ETHGlobal Prague",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "mcpay-fun-y16d3",
+    "name": "MCPay.fun",
+    "event": "ETHGlobal Prague",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "karma-proof-f1gdv",
+    "name": "Karma Proof",
+    "event": "ETHGlobal Prague",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nomadia-vksf3",
+    "name": "Nomadia",
+    "event": "ETHGlobal Taipei",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "ef-ethereumfigther-7hq6d",
+    "name": "EthereumFighter",
+    "event": "ETHGlobal Taipei",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "ask-ciashen-n2fja",
+    "name": "Ask CaiShen",
+    "event": "ETHGlobal Taipei",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "dynavest-8noha",
+    "name": "DynaVest",
+    "event": "ETHGlobal Taipei",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "cellfi-ctrmp",
+    "name": "cellfi",
+    "event": "ETHGlobal Taipei",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "how-doxxed-am-i-ftbux",
+    "name": "How Doxxed Am I?",
+    "event": "ETHGlobal Taipei",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "pomodoki-oomhr",
+    "name": "Pomodoki",
+    "event": "ETHGlobal Prague",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "signals-2o4fp",
+    "name": "Signals",
+    "event": "ETHGlobal Taipei",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nimble-d5y6f",
+    "name": "Nimble",
+    "event": "Agentic Ethereum",
+    "status": "no-team-data",
+    "note": "tried 1 snapshots"
+  },
+  {
+    "slug": "solva-map8t",
+    "name": "Solva",
+    "event": "ETHGlobal Taipei",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "yieldseeker-crg12",
+    "name": "YieldSeeker",
+    "event": "Agentic Ethereum",
+    "status": "no-team-data",
+    "note": "tried 1 snapshots"
+  },
+  {
+    "slug": "smol-universe-nqh0z",
+    "name": "Smol Universe",
+    "event": "Agentic Ethereum",
+    "status": "no-team-data",
+    "note": "tried 1 snapshots"
+  },
+  {
+    "slug": "secretagent-nkz1u",
+    "name": "SecretAgent",
+    "event": "Agentic Ethereum",
+    "status": "no-team-data",
+    "note": "tried 2 snapshots"
+  },
+  {
+    "slug": "synapze-vijh5",
+    "name": "Synapze",
+    "event": "Agentic Ethereum",
+    "status": "no-team-data",
+    "note": "tried 1 snapshots"
+  },
+  {
+    "slug": "streme-fun-4dppy",
+    "name": "Streme.fun",
+    "event": "Agentic Ethereum",
+    "status": "no-team-data",
+    "note": "tried 1 snapshots"
+  },
+  {
+    "slug": "bouncer-ai-1sd06",
+    "name": "bouncerAI",
+    "event": "Agentic Ethereum",
+    "status": "no-team-data",
+    "note": "tried 1 snapshots"
+  },
+  {
+    "slug": "pvpvai-d66a8",
+    "name": "PVPVAI",
+    "event": "Agentic Ethereum",
+    "status": "no-team-data",
+    "note": "tried 2 snapshots"
+  },
+  {
+    "slug": "shaman-hyeav",
+    "name": "Shaman",
+    "event": "Agentic Ethereum",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "zubernetes-zk8s-vvchq",
+    "name": "Zubernetes | ZK8S",
+    "event": "ETHGlobal Bangkok",
+    "status": "ok",
+    "snapshot": "20241213223457",
+    "members": [
+      {
+        "id": 1055507,
+        "name": "Jefferson Tang"
+      },
+      {
+        "id": 75780,
+        "name": "Hifisupnr M"
+      }
+    ]
+  },
+  {
+    "slug": "metaloot-x5810",
+    "name": "Metaloot",
+    "event": "ETHGlobal Bangkok",
+    "status": "ok",
+    "snapshot": "20241213213646",
+    "members": [
+      {
+        "id": 1049477,
+        "name": "Patrick Ha"
+      },
+      {
+        "id": 18855,
+        "name": "Roma Lobanov"
+      }
+    ]
+  },
+  {
+    "slug": "ethpark-qr-gvj0t",
+    "name": "ETHPark-QR",
+    "event": "ETHGlobal Bangkok",
+    "status": "ok",
+    "snapshot": "20250119192753",
+    "members": [
+      {
+        "id": 128472,
+        "name": "Vitalik Marincenko"
+      },
+      {
+        "id": 1073037,
+        "name": "Rene Hochmuth"
+      }
+    ]
+  },
+  {
+    "slug": "dark-factory-zkp-3wizh",
+    "name": "Dark Factory (ZKP)",
+    "event": "ETHGlobal Bangkok",
+    "status": "ok",
+    "snapshot": "20241117095510",
+    "members": [
+      {
+        "id": 1077057,
+        "name": "Shuang Liang"
+      },
+      {
+        "id": 1077503,
+        "name": "Jade Xie"
+      }
+    ]
+  },
+  {
+    "slug": "industry-ai-4w3vy",
+    "name": "Industry AI",
+    "event": "ETHGlobal Bangkok",
+    "status": "ok",
+    "snapshot": "20241213213804",
+    "members": [
+      {
+        "id": 1021245,
+        "name": "Soheima Canton"
+      },
+      {
+        "id": 1025811,
+        "name": "Flynn Bundy"
+      }
+    ]
+  },
+  {
+    "slug": "aimen-xp5ma",
+    "name": "AIMen",
+    "event": "Agentic Ethereum",
+    "status": "no-team-data",
+    "note": "tried 2 snapshots"
+  },
+  {
+    "slug": "daogenie-nha62",
+    "name": "DAOGenie",
+    "event": "ETHGlobal Bangkok",
+    "status": "ok",
+    "snapshot": "20241213211057",
+    "members": [
+      {
+        "id": 1073719,
+        "name": "Riley Shu"
+      },
+      {
+        "id": 88028,
+        "name": "Trevor Keith"
+      }
+    ]
+  },
+  {
+    "slug": "lootgo-0pw8s",
+    "name": "LootGO",
+    "event": "ETHGlobal Bangkok",
+    "status": "ok",
+    "snapshot": "20241213213327",
+    "members": [
+      {
+        "id": 87300,
+        "name": "Yuki Wakiyama"
+      },
+      {
+        "id": 119758,
+        "name": "Jijin P"
+      },
+      {
+        "id": 83585,
+        "name": "Pawan Bajaj"
+      },
+      {
+        "id": 99452,
+        "name": "Abil Savio"
+      },
+      {
+        "id": 98767,
+        "name": "Ehtesham Siddiqui"
+      }
+    ]
+  },
+  {
+    "slug": "minidao-ahbhs",
+    "name": "minidao",
+    "event": "ETHGlobal Bangkok",
+    "status": "ok",
+    "snapshot": "20241117071733",
+    "members": [
+      {
+        "id": 28397,
+        "name": "arjan van hoogdalem"
+      },
+      {
+        "id": 1074054,
+        "name": "Gustav Genberg"
+      },
+      {
+        "id": 160851,
+        "name": "Jack Smith Insulander"
+      },
+      {
+        "id": 92355,
+        "name": "Umut Özçelik"
+      }
+    ]
+  },
+  {
+    "slug": "bubblewars-rgjpk",
+    "name": "BubbleWars",
+    "event": "ETHGlobal Bangkok",
+    "status": "ok",
+    "snapshot": "20241117095427",
+    "members": [
+      {
+        "id": 1053907,
+        "name": "Jack Coleman"
+      },
+      {
+        "id": 1076801,
+        "name": "Quinn Woods"
+      },
+      {
+        "id": 1034244,
+        "name": "John Bojtor"
+      }
+    ]
+  },
+  {
+    "slug": "vvldrizzy-he09i",
+    "name": "VVLDrizzy",
+    "event": "ETHGlobal San Francisco",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "cat-in-a-box-y6ecj",
+    "name": "Cat In A Box",
+    "event": "ETHGlobal Bangkok",
+    "status": "ok",
+    "snapshot": "20241117095423",
+    "members": [
+      {
+        "id": 1049507,
+        "name": "Darius T"
+      },
+      {
+        "id": 1070469,
+        "name": "Lya Zelda"
+      }
+    ]
+  },
+  {
+    "slug": "buildblocks-af74h",
+    "name": "BuildBlocks",
+    "event": "ETHGlobal San Francisco",
+    "status": "ok",
+    "snapshot": "20241123193738",
+    "members": [
+      {
+        "id": 1074076,
+        "name": "Sanjay Amirthraj"
+      },
+      {
+        "id": 1074492,
+        "name": "Oleg Viatkin"
+      }
+    ]
+  },
+  {
+    "slug": "omiswap-b3ma8",
+    "name": "OmiSwap",
+    "event": "ETHGlobal San Francisco",
+    "status": "ok",
+    "snapshot": "20241105185055",
+    "members": [
+      {
+        "id": 94854,
+        "name": "Ravi Riley"
+      },
+      {
+        "id": 1074264,
+        "name": "Rohan Patra"
+      }
+    ]
+  },
+  {
+    "slug": "betsy-9qx39",
+    "name": "Betsy",
+    "event": "ETHGlobal San Francisco",
+    "status": "ok",
+    "snapshot": "20241126093217",
+    "members": [
+      {
+        "id": 1074979,
+        "name": "Hitakshi Shirude"
+      },
+      {
+        "id": 13673,
+        "name": "Arnav Shah"
+      },
+      {
+        "id": 1052061,
+        "name": "Adel Akbar"
+      }
+    ]
+  },
+  {
+    "slug": "pumproyale-vdz5o",
+    "name": "PumpRoyale",
+    "event": "ETHGlobal San Francisco",
+    "status": "ok",
+    "snapshot": "20241106081449",
+    "members": [
+      {
+        "id": 1049158,
+        "name": "Lakshay Garg"
+      },
+      {
+        "id": 1074295,
+        "name": "Goutham Karthi"
+      },
+      {
+        "id": 1073808,
+        "name": "Pratinav Sharma"
+      },
+      {
+        "id": 1075003,
+        "name": "Srivatsa Gangavarapu"
+      },
+      {
+        "id": 1074997,
+        "name": "Zarek Livak"
+      }
+    ]
+  },
+  {
+    "slug": "helloacai-hbeet",
+    "name": "HelloACAI",
+    "event": "ETHGlobal San Francisco",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "univ4backtester-ht1e6",
+    "name": "UniV4Backtester",
+    "event": "ETHGlobal San Francisco",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "daosaster-ngboi",
+    "name": "DAOsaster",
+    "event": "ETHGlobal San Francisco",
+    "status": "ok",
+    "snapshot": "20241114171334",
+    "members": [
+      {
+        "id": 84612,
+        "name": "Leandra Tejedor"
+      },
+      {
+        "id": 1066650,
+        "name": "Connor Dirks"
+      },
+      {
+        "id": 1025425,
+        "name": "Narasimha Teja Reddy"
+      },
+      {
+        "id": 84626,
+        "name": "Jonathan Hefter"
+      }
+    ]
+  },
+  {
+    "slug": "chain-waves-6yipt",
+    "name": "Chain Waves",
+    "event": "ETHGlobal San Francisco",
+    "status": "ok",
+    "snapshot": "20241115003238",
+    "members": [
+      {
+        "id": 1058222,
+        "name": "Antonio Tellez"
+      },
+      {
+        "id": 1022604,
+        "name": "Arturo Guevara"
+      },
+      {
+        "id": 159982,
+        "name": "Diego Jiménez"
+      },
+      {
+        "id": 88332,
+        "name": "Antonio Santiago"
+      }
+    ]
+  },
+  {
+    "slug": "clan-world-aelder-g4i6y",
+    "name": "Clan World: Ælder...",
+    "event": "Open Agents",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "ip-infinity-mnkym",
+    "name": "IP Infinity",
+    "event": "ETHGlobal San Francisco",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "aegis402-o8x6z",
+    "name": "Aegis402",
+    "event": "Open Agents",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "daio-zce3h",
+    "name": "DAIO",
+    "event": "Open Agents",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "slopstock-7zgd6",
+    "name": "Slopstock",
+    "event": "Open Agents",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "mnemosyne-4ga04",
+    "name": "Mnemosyne",
+    "event": "Open Agents",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "lplens-7sijq",
+    "name": "LPlens",
+    "event": "Open Agents",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "unsu-o1e71",
+    "name": "UNSU",
+    "event": "ETHGlobal New York 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "common-os-ywv7j",
+    "name": "Common OS",
+    "event": "Open Agents",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "canary-kh3h7",
+    "name": "Canary",
+    "event": "ETHGlobal New York 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "distro-h393v",
+    "name": "Distro",
+    "event": "ETHGlobal New York 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "immunity-eg56a",
+    "name": "Immunity",
+    "event": "ETHGlobal New York 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "proof-of-scan-trx38",
+    "name": "Proof of Scan",
+    "event": "ETHGlobal New York 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "the-wallet-shift-pqdxy",
+    "name": "The Wallet Shift",
+    "event": "ETHGlobal New York 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "accrue-racfy",
+    "name": "Accrue",
+    "event": "ETHGlobal New York 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "void-tactics-ag25f",
+    "name": "Void Tactics",
+    "event": "ETHGlobal New York 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "cumulant-xfzya",
+    "name": "Cumulant",
+    "event": "ETHGlobal New York 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "lynx-ta08o",
+    "name": "LYNX",
+    "event": "ETHGlobal New York 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "glassbox402-qyepd",
+    "name": "Glassbox402",
+    "event": "ETHGlobal Lisbon 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "kollateral-ho1d1",
+    "name": "KOLlateral",
+    "event": "ETHGlobal Lisbon 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "hands-unchained-6kdf3",
+    "name": "Hands Unchained",
+    "event": "ETHGlobal Lisbon 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "lean-silicon-f134z",
+    "name": "Lean Silicon",
+    "event": "ETHGlobal Lisbon 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "ethui-agentic-wallet-6ohfx",
+    "name": "ethui agentic wallet",
+    "event": "ETHGlobal Lisbon 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "arcbook-twp2a",
+    "name": "ArcBook",
+    "event": "ETHGlobal Lisbon 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "carte-bleue-ftuuc",
+    "name": "Carte Bleue",
+    "event": "ETHGlobal Lisbon 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "lortnoc-tahc-y1d3j",
+    "name": "Lortnoc Tahc",
+    "event": "ETHGlobal Lisbon 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "happy-hour-v3o03",
+    "name": "Happy Hour",
+    "event": "ETHGlobal Lisbon 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "evm-porst-kkcfo",
+    "name": "EVM PORST",
+    "event": "ETHGlobal Cannes 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "maki-564eg",
+    "name": "maki",
+    "event": "ETHGlobal Cannes 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "paintglobal-v4pwo",
+    "name": "PaintGlobal",
+    "event": "ETHGlobal Cannes 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "defi-e9zii",
+    "name": "Défi",
+    "event": "ETHGlobal Cannes 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "explorador-pt-35okq",
+    "name": "explorador.pt",
+    "event": "ETHGlobal Lisbon 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "npmguard-aeihd",
+    "name": "npmguard",
+    "event": "ETHGlobal Cannes 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "alma-07pzd",
+    "name": "ALMA",
+    "event": "ETHGlobal Cannes 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "veil-vpn-c643n",
+    "name": "VEIL VPN",
+    "event": "ETHGlobal Cannes 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "dive-5hxbp",
+    "name": "DIVE",
+    "event": "ETHGlobal Cannes 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "enshell-6t95y",
+    "name": "ENShell",
+    "event": "ETHGlobal Cannes 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "corpus-j7an5",
+    "name": "Corpus",
+    "event": "ETHGlobal Cannes 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "tare-ozced",
+    "name": "TARE",
+    "event": "ETHOnline 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "openbook-8ngw6",
+    "name": "OpenBook",
+    "event": "ETHOnline 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "cordon-vw3kh",
+    "name": "Cordon",
+    "event": "ETHOnline 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "eth-arcade-96wyn",
+    "name": "ETH Arcade",
+    "event": "ETHOnline 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "onchainrouter-8r4jm",
+    "name": "OnchainRouter",
+    "event": "ETHOnline 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "leekdiyhardwarewallet-5qssg",
+    "name": "LeekDIYHardwareWallet",
+    "event": "ETHOnline 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "novi-corpus-qtfxd",
+    "name": "Novi Corpus",
+    "event": "ETHOnline 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "petri-mjy1y",
+    "name": "Petri",
+    "event": "ETHOnline 2026",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "pastepin-tw60z",
+    "name": "Pastepin",
+    "event": "HackFS 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "fungyproof-3jbvm",
+    "name": "FungyProof",
+    "event": "HackFS 2021",
+    "status": "ok",
+    "snapshot": "20241213205954",
+    "members": [
+      {
+        "id": 17791,
+        "name": "Mike Roth"
+      },
+      {
+        "id": 17765,
+        "name": "Abishek Srini"
+      },
+      {
+        "id": 17543,
+        "name": "Michael Paonam"
+      },
+      {
+        "id": 17800,
+        "name": "Brandon Roth"
+      },
+      {
+        "id": 2191,
+        "name": "Carl Farterson"
+      }
+    ]
+  },
+  {
+    "slug": "cryptoshooters-51o6e",
+    "name": "CryptoShooters",
+    "event": "HackFS 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "doxx-s78j9",
+    "name": "Doxx",
+    "event": "HackFS 2021",
+    "status": "ok",
+    "snapshot": "20240228132751",
+    "members": [
+      {
+        "id": 15855,
+        "name": "Connor Mendenhall"
+      }
+    ]
+  },
+  {
+    "slug": "scholardao-g1dvr",
+    "name": "ScholarDAO",
+    "event": "HackFS 2021",
+    "status": "ok",
+    "snapshot": "20240525064501",
+    "members": [
+      {
+        "id": 15754,
+        "name": "Rajdeep Bharati"
+      },
+      {
+        "id": 17465,
+        "name": "Sonika Agarwal"
+      },
+      {
+        "id": 136,
+        "name": "Cuong Truong"
+      },
+      {
+        "id": 17306,
+        "name": "Arya Jakkli"
+      }
+    ]
+  },
+  {
+    "slug": "xirva-dqtmo",
+    "name": "xirva",
+    "event": "HackFS 2021",
+    "status": "ok",
+    "snapshot": "20240228121336",
+    "members": [
+      {
+        "id": 15262,
+        "name": "Hugo Roussel"
+      }
+    ]
+  },
+  {
+    "slug": "fragment-osbcs",
+    "name": "Fragment",
+    "event": "HackFS 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "ferry-jdop6",
+    "name": "Ferry",
+    "event": "HackFS 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "2c-👛-the-data-wallet-🥂-byof-marketplace-52c9j",
+    "name": "2C | The Data Wallet & BYOF Marketplace",
+    "event": "HackFS 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "ventura-protocol-54rbw",
+    "name": "Ventura Protocol",
+    "event": "HackFS 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "discovery-otq5g",
+    "name": "Discovery",
+    "event": "HackFS 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nft-metadata-explorer-y86u4",
+    "name": "NFT Metadata Explorer",
+    "event": "ETHOnline 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "coopart-nct1h",
+    "name": "Coopart",
+    "event": "HackFS 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nifty-pixels-w8ru4",
+    "name": "Nifty Pixels",
+    "event": "ETHOnline 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "wagmi-w8mc2",
+    "name": "WAGMI",
+    "event": "ETHOnline 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "andsub-t19gh",
+    "name": "Andsub",
+    "event": "ETHOnline 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "degen-dogs-s0v4f",
+    "name": "Degen Dogs",
+    "event": "ETHOnline 2021",
+    "status": "ok",
+    "snapshot": "20230529211726",
+    "members": [
+      {
+        "id": 17638,
+        "name": "Mark Carey"
+      }
+    ]
+  },
+  {
+    "slug": "variety-finance-by-team-god-save-the-lps-hukf2",
+    "name": "Variety.Finance",
+    "event": "ETHOnline 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "myso-x1uij",
+    "name": "Myso",
+    "event": "ETHOnline 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "just-mint-tjhr2",
+    "name": "Just Mint",
+    "event": "ETHOnline 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "vialend-w9tmq",
+    "name": "Vialend",
+    "event": "ETHOnline 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "splice-dzc68",
+    "name": "Splice",
+    "event": "ETHOnline 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "blockhook-z00co",
+    "name": "Blockhook",
+    "event": "ETHOnline 2021",
+    "status": "ok",
+    "snapshot": "20240420164048",
+    "members": [
+      {
+        "id": 14100,
+        "name": "Barak Chamo"
+      },
+      {
+        "id": 11085,
+        "name": "Jasper Degens"
+      }
+    ]
+  },
+  {
+    "slug": "doxx-network-f16j5",
+    "name": "doxx.network",
+    "event": "ETHOnline 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "neptune-k6qq2",
+    "name": "Neptune",
+    "event": "ETHOnline 2021",
+    "status": "ok",
+    "snapshot": "20230529221944",
+    "members": [
+      {
+        "id": 10919,
+        "name": "Kipit kipit"
+      },
+      {
+        "id": 17694,
+        "name": "Mikado Mrtnd"
+      },
+      {
+        "id": 15123,
+        "name": "Dan Buchholz"
+      },
+      {
+        "id": 18525,
+        "name": "Israel Muñoz"
+      },
+      {
+        "id": 18255,
+        "name": "Martin Donevski"
+      }
+    ]
+  },
+  {
+    "slug": "silo-finance-11v1e",
+    "name": "Silo Finance",
+    "event": "ETHOnline 2021",
+    "status": "ok",
+    "snapshot": "20240719140811",
+    "members": [
+      {
+        "id": 17973,
+        "name": "Edd Shadow"
+      },
+      {
+        "id": 17971,
+        "name": "Siros Ena"
+      }
+    ]
+  },
+  {
+    "slug": "risedle-3pmxk",
+    "name": "Risedle",
+    "event": "ETHOnline 2021",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "paymagic-47rew",
+    "name": "Paymagic",
+    "event": "ETHOnline 2021",
+    "status": "ok",
+    "snapshot": "20240525171737",
+    "members": [
+      {
+        "id": 10306,
+        "name": "Corbin Page"
+      },
+      {
+        "id": 15466,
+        "name": "David Eiber"
+      },
+      {
+        "id": 1743,
+        "name": "Seth Feibus"
+      }
+    ]
+  },
+  {
+    "slug": "lonesomeshark-ttt1t",
+    "name": "LonesomeShark",
+    "event": "ETHOnline 2021",
+    "status": "no-team-data",
+    "note": "tried 1 snapshots"
+  },
+  {
+    "slug": "heroswap-compliant-uniswap-with-molecule-6t8e1",
+    "name": "HeroSwap",
+    "event": "UniCode",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "caravan-uoevz",
+    "name": "Caravan",
+    "event": "UniCode",
+    "status": "ok",
+    "snapshot": "20230529212641",
+    "members": [
+      {
+        "id": 19171,
+        "name": "Jwalin Joshi"
+      },
+      {
+        "id": 19150,
+        "name": "Andrew Ting"
+      }
+    ]
+  },
+  {
+    "slug": "crosscash-vcus5",
+    "name": "Crosscash",
+    "event": "UniCode",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "uniswap-api-explorer-ymrxp",
+    "name": "Uniswap API Explorer",
+    "event": "UniCode",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "airlift-finance-rczdm",
+    "name": "Airlift Finance",
+    "event": "UniCode",
+    "status": "ok",
+    "snapshot": "20230208233802",
+    "members": [
+      {
+        "id": 17638,
+        "name": "Mark Carey"
+      }
+    ]
+  },
+  {
+    "slug": "superfluidity-x2tw7",
+    "name": "Superfluidity",
+    "event": "UniCode",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "skyfire-dao-gamefi-kit-for-uni-lm-events-gvbxg",
+    "name": "Skyfire DAO",
+    "event": "UniCode",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "uniramp-oy9dx",
+    "name": "Uniramp",
+    "event": "UniCode",
+    "status": "ok",
+    "snapshot": "20230208230050",
+    "members": [
+      {
+        "id": 64,
+        "name": "Chris Buonocore"
+      }
+    ]
+  },
+  {
+    "slug": "unistrategy-yvwkg",
+    "name": "UniStrategy",
+    "event": "UniCode",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "transdimensional-inventory-service-qbc41",
+    "name": "Transdimensional Inventory Service",
+    "event": "Web3Jam",
+    "status": "ok",
+    "snapshot": "20240226233944",
+    "members": [
+      {
+        "id": 46,
+        "name": "Will Harris"
+      }
+    ]
+  },
+  {
+    "slug": "sandrone-s-9c1et",
+    "name": "Sandrone's",
+    "event": "UniCode",
+    "status": "ok",
+    "snapshot": "20230208233225",
+    "members": [
+      {
+        "id": 277,
+        "name": "Giammarco Casanova"
+      },
+      {
+        "id": 15382,
+        "name": "Simone Chiarello"
+      }
+    ]
+  },
+  {
+    "slug": "ens-me-visualise-your-ens-maaf7",
+    "name": "ENS.me - Visualise your ENS",
+    "event": "Web3Jam",
+    "status": "ok",
+    "snapshot": "20230208225600",
+    "members": [
+      {
+        "id": 11572,
+        "name": "Tom Wade"
+      }
+    ]
+  },
+  {
+    "slug": "backer-wascw",
+    "name": "Backer",
+    "event": "Web3Jam",
+    "status": "ok",
+    "snapshot": "20230208234436",
+    "members": [
+      {
+        "id": 17638,
+        "name": "Mark Carey"
+      }
+    ]
+  },
+  {
+    "slug": "nftiz-hkjbk",
+    "name": "NFTIZ",
+    "event": "Web3Jam",
+    "status": "ok",
+    "snapshot": "20240226233240",
+    "members": [
+      {
+        "id": 17976,
+        "name": "Yanis Meziane"
+      }
+    ]
+  },
+  {
+    "slug": "photure-5femv",
+    "name": "Photure",
+    "event": "Web3Jam",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "seashells-10b57e6-fa5h10n-jki2k",
+    "name": "Seashells",
+    "event": "Web3Jam",
+    "status": "ok",
+    "snapshot": "20231209215255",
+    "members": [
+      {
+        "id": 9743,
+        "name": "Sahaj Garg"
+      }
+    ]
+  },
+  {
+    "slug": "dyfactor-7vkcz",
+    "name": "dyFactor",
+    "event": "Web3Jam",
+    "status": "ok",
+    "snapshot": "20230926155435",
+    "members": [
+      {
+        "id": 19356,
+        "name": "Antoine Mecker"
+      },
+      {
+        "id": 2062,
+        "name": "Wassim Hanahem"
+      },
+      {
+        "id": 19426,
+        "name": "Salomé Tibloux"
+      }
+    ]
+  },
+  {
+    "slug": "cryptomurals-asuz3",
+    "name": "CRYPTOMURALS",
+    "event": "Web3Jam",
+    "status": "ok",
+    "snapshot": "20240718180942",
+    "members": [
+      {
+        "id": 19384,
+        "name": "Natalia Giraldo"
+      },
+      {
+        "id": 18790,
+        "name": "Claudio Xunorus"
+      }
+    ]
+  },
+  {
+    "slug": "3feed-dsycz",
+    "name": "3Feed",
+    "event": "Web3Jam",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "multi-contract-battle-royale-w-rolling-queue-jhe9z",
+    "name": "Multi-Contract Battle Royale w/ Rolling Queue",
+    "event": "NFTHack 2022",
+    "status": "ok",
+    "snapshot": "20231209215401",
+    "members": [
+      {
+        "id": 19264,
+        "name": "Josh Moore"
+      }
+    ]
+  },
+  {
+    "slug": "instant-blockchain-domain-search-uyq28",
+    "name": "Instant Blockchain Domain Search",
+    "event": "NFTHack 2022",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "zeusdao-zwmpm",
+    "name": "ZeusDAO",
+    "event": "NFTHack 2022",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "tweether-t8ssg",
+    "name": "TweEther",
+    "event": "Web3Jam",
+    "status": "ok",
+    "snapshot": "20250122020838",
+    "members": [
+      {
+        "id": 15884,
+        "name": "Thomas Han"
+      },
+      {
+        "id": 11656,
+        "name": "Samuel Glenn"
+      },
+      {
+        "id": 19387,
+        "name": "Omar Aziz"
+      },
+      {
+        "id": 15886,
+        "name": "Paul Ruales"
+      },
+      {
+        "id": 16165,
+        "name": "Yu Su"
+      }
+    ]
+  },
+  {
+    "slug": "cropsin-u0wxa",
+    "name": "Cropsin",
+    "event": "NFTHack 2022",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nftpay-xiset",
+    "name": "NFTpay",
+    "event": "NFTHack 2022",
+    "status": "ok",
+    "snapshot": "20240227002902",
+    "members": [
+      {
+        "id": 64,
+        "name": "Chris Buonocore"
+      }
+    ]
+  },
+  {
+    "slug": "nft-cam-i3whx",
+    "name": "NFT Cam",
+    "event": "NFTHack 2022",
+    "status": "ok",
+    "snapshot": "20230529215347",
+    "members": [
+      {
+        "id": 69216,
+        "name": "Yicheng Li"
+      },
+      {
+        "id": 36120,
+        "name": "Zero Lu"
+      },
+      {
+        "id": 37017,
+        "name": "fchyan@gmail.com "
+      }
+    ]
+  },
+  {
+    "slug": "duomint-k1614",
+    "name": "DuoMint",
+    "event": "NFTHack 2022",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "spyglass-5nr4o",
+    "name": "Spyglass",
+    "event": "NFTHack 2022",
+    "status": "ok",
+    "snapshot": "20240523154002",
+    "members": [
+      {
+        "id": 69241,
+        "name": "David Melnychuk"
+      },
+      {
+        "id": 69871,
+        "name": "William Liu"
+      },
+      {
+        "id": 68198,
+        "name": "Devendra Sawod"
+      },
+      {
+        "id": 11294,
+        "name": "Daniel Müller"
+      },
+      {
+        "id": 14844,
+        "name": "Sudhith Xavier"
+      }
+    ]
+  },
+  {
+    "slug": "charisma-personality-using-wallet-nft-data-8kh19",
+    "name": "Charisma - Personality Using Wallet NFT Data",
+    "event": "NFTHack 2022",
+    "status": "ok",
+    "snapshot": "20240611101748",
+    "members": [
+      {
+        "id": 14653,
+        "name": "Joyce Lai"
+      },
+      {
+        "id": 68776,
+        "name": "Alexis Wood"
+      },
+      {
+        "id": 36402,
+        "name": "dave.grant08@gmail.com "
+      },
+      {
+        "id": 1657,
+        "name": "Alex Cucos"
+      },
+      {
+        "id": 69153,
+        "name": "Tue Nguyen"
+      }
+    ]
+  },
+  {
+    "slug": "graffiti-mint-kj7dh",
+    "name": "Graffiti Mint",
+    "event": "NFTHack 2022",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nftopia-usdqg",
+    "name": "NFTopia",
+    "event": "NFTHack 2022",
+    "status": "ok",
+    "snapshot": "20231209211657",
+    "members": [
+      {
+        "id": 69039,
+        "name": "Yuguan Li"
+      },
+      {
+        "id": 69189,
+        "name": "Ran Xue"
+      },
+      {
+        "id": 69829,
+        "name": "yiren zeng"
+      },
+      {
+        "id": 69881,
+        "name": "Ben Roger"
+      },
+      {
+        "id": 69884,
+        "name": "Vince S"
+      }
+    ]
+  },
+  {
+    "slug": "creativerse-minecraft-on-ethereum-wrodr",
+    "name": "Creativerse (Minecraft on Ethereum)",
+    "event": "NFTHack 2022",
+    "status": "no-team-data",
+    "note": "tried 1 snapshots"
+  },
+  {
+    "slug": "yoink-club-jc17p",
+    "name": "Yoink Club",
+    "event": "NFTHack 2022",
+    "status": "ok",
+    "snapshot": "20231205030527",
+    "members": [
+      {
+        "id": 11572,
+        "name": "Tom Wade"
+      }
+    ]
+  },
+  {
+    "slug": "ar-nft-explorer-q88ph",
+    "name": "AR NFT Explorer",
+    "event": "Road to Web3",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "apes-2-punks-v8gt5",
+    "name": "Apes 2 Punks",
+    "event": "Road to Web3",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "0xphotos-kf3ha",
+    "name": "0xPhotos",
+    "event": "NFTHack 2022",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "polysign-06s2w",
+    "name": "Polysign",
+    "event": "Road to Web3",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "scribe-vfusn",
+    "name": "Scribe",
+    "event": "Road to Web3",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "0xcorgis-j08mz",
+    "name": "0xcorgis",
+    "event": "Road to Web3",
+    "status": "ok",
+    "snapshot": "20230208043628",
+    "members": [
+      {
+        "id": 19083,
+        "name": "Drew Hoang"
+      }
+    ]
+  },
+  {
+    "slug": "ollie-share-vioby",
+    "name": "Ollie Share",
+    "event": "Road to Web3",
+    "status": "ok",
+    "snapshot": "20230208033003",
+    "members": [
+      {
+        "id": 36285,
+        "name": "Han Wei Tan"
+      }
+    ]
+  },
+  {
+    "slug": "crypto-wordle-r8jry",
+    "name": "Crypto Wordle",
+    "event": "Road to Web3",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "hashscan-rw5ay",
+    "name": "Hashscan",
+    "event": "Road to Web3",
+    "status": "ok",
+    "snapshot": "20230208044558",
+    "members": [
+      {
+        "id": 15612,
+        "name": "Alex Tkachenko"
+      },
+      {
+        "id": 2917,
+        "name": "Alex Nikolaev"
+      },
+      {
+        "id": 71352,
+        "name": "Pavel Losev"
+      }
+    ]
+  },
+  {
+    "slug": "bounty-43n6z",
+    "name": "Bounty",
+    "event": "Road to Web3",
+    "status": "ok",
+    "snapshot": "20230208032634",
+    "members": [
+      {
+        "id": 69228,
+        "name": "Boyang Niu"
+      },
+      {
+        "id": 69229,
+        "name": "David Xu"
+      }
+    ]
+  },
+  {
+    "slug": "the-oyster-bbxcz",
+    "name": "The Oyster",
+    "event": "Road to Web3",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "2sq-xyz-c576s",
+    "name": "2sq.xyz",
+    "event": "Road to Web3",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "allocate-vo0tq",
+    "name": "Allocate",
+    "event": "Road to Web3",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nft-to-apple-wallet-g73km",
+    "name": "NFT to Apple Wallet",
+    "event": "Road to Web3",
+    "status": "ok",
+    "snapshot": "20230208031432",
+    "members": [
+      {
+        "id": 70044,
+        "name": "Jarek Sygitowicz"
+      },
+      {
+        "id": 70580,
+        "name": "Artur Wdowiarski"
+      }
+    ]
+  },
+  {
+    "slug": "geonft-qtsnj",
+    "name": "GeoNFT",
+    "event": "BuildQuest",
+    "status": "ok",
+    "snapshot": "20230208233654",
+    "members": [
+      {
+        "id": 18606,
+        "name": "Ayush Jain"
+      },
+      {
+        "id": 69401,
+        "name": "Ishika Pareek"
+      }
+    ]
+  },
+  {
+    "slug": "shattered-realms-azps1",
+    "name": "Shattered Realms",
+    "event": "BuildQuest",
+    "status": "ok",
+    "snapshot": "20230208031206",
+    "members": [
+      {
+        "id": 7065,
+        "name": "Mourad Kejji"
+      }
+    ]
+  },
+  {
+    "slug": "gm-space-vu85j",
+    "name": "GM Space",
+    "event": "Road to Web3",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "parcels-4394s",
+    "name": "Parcels",
+    "event": "BuildQuest",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "niftyguilds-j058z",
+    "name": "NiftyGuilds",
+    "event": "BuildQuest",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "clash-of-cards-xeyr3",
+    "name": "Clash Of Cards",
+    "event": "BuildQuest",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "metaversemusic-dmosg",
+    "name": "MetaverseMusic",
+    "event": "BuildQuest",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "ollie-verse-jgztt",
+    "name": "Ollie Verse",
+    "event": "BuildQuest",
+    "status": "ok",
+    "snapshot": "20240616063504",
+    "members": [
+      {
+        "id": 36285,
+        "name": "Han Wei Tan"
+      },
+      {
+        "id": 72367,
+        "name": "Chen Lian Yeo"
+      }
+    ]
+  },
+  {
+    "slug": "nft-bonfire-db42i",
+    "name": "NFT bonfire",
+    "event": "BuildQuest",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nf3d-jhwmp",
+    "name": "NF3D",
+    "event": "BuildQuest",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "shake-shock-domcc",
+    "name": "Shake Shock",
+    "event": "BuildQuest",
+    "status": "ok",
+    "snapshot": "20250127034350",
+    "members": [
+      {
+        "id": 13250,
+        "name": "Joan Alavedra"
+      },
+      {
+        "id": 70441,
+        "name": "David Kulman"
+      },
+      {
+        "id": 19314,
+        "name": "Rodrigo Pino"
+      },
+      {
+        "id": 71527,
+        "name": "Cameron Carstens"
+      },
+      {
+        "id": 72591,
+        "name": "Gareth Veale"
+      }
+    ]
+  },
+  {
+    "slug": "aura-reputation-unp5v",
+    "name": "Aura Reputation",
+    "event": "LFGrow",
+    "status": "ok",
+    "snapshot": "20241213020047",
+    "members": [
+      {
+        "id": 17774,
+        "name": "Jaume Alavedra"
+      },
+      {
+        "id": 13250,
+        "name": "Joan Alavedra"
+      }
+    ]
+  },
+  {
+    "slug": "0xrig-vyctz",
+    "name": "0xRig",
+    "event": "LFGrow",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "lenster-c6ffv",
+    "name": "Lenster",
+    "event": "LFGrow",
+    "status": "ok",
+    "snapshot": "20230208234924",
+    "members": [
+      {
+        "id": 68333,
+        "name": "Yoginth S"
+      }
+    ]
+  },
+  {
+    "slug": "iris-bnw7a",
+    "name": "Iris",
+    "event": "LFGrow",
+    "status": "ok",
+    "snapshot": "20240616062427",
+    "members": [
+      {
+        "id": 14804,
+        "name": "Ian Mah"
+      },
+      {
+        "id": 72780,
+        "name": "Stanford Lin"
+      },
+      {
+        "id": 70517,
+        "name": "Victoria Kim"
+      },
+      {
+        "id": 71490,
+        "name": "Novia Chao"
+      },
+      {
+        "id": 70239,
+        "name": "Isaac Chung"
+      }
+    ]
+  },
+  {
+    "slug": "write-together-urtpp",
+    "name": "Write Together",
+    "event": "LFGrow",
+    "status": "ok",
+    "snapshot": "20230209001508",
+    "members": [
+      {
+        "id": 73385,
+        "name": "Robyn Choi"
+      }
+    ]
+  },
+  {
+    "slug": "privateai-0p5oj",
+    "name": "PrivateAI",
+    "event": "LFGrow",
+    "status": "ok",
+    "snapshot": "20230208225150",
+    "members": [
+      {
+        "id": 70775,
+        "name": "Sicong Zhao"
+      }
+    ]
+  },
+  {
+    "slug": "lensraffle-0o5bv",
+    "name": "LensRaffle",
+    "event": "LFGrow",
+    "status": "ok",
+    "snapshot": "20230208232120",
+    "members": [
+      {
+        "id": 72395,
+        "name": "Korbinian Abstreiter"
+      },
+      {
+        "id": 72374,
+        "name": "Alexander Abstreiter"
+      }
+    ]
+  },
+  {
+    "slug": "lens-collect-auctions-5xps5",
+    "name": "Lens Collect Auctions",
+    "event": "LFGrow",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "sepana-lens-search-s2e13",
+    "name": "Sepana Lens Search",
+    "event": "LFGrow",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "mad-finance-nqgaf",
+    "name": "mad.finance",
+    "event": "LFGrow",
+    "status": "ok",
+    "snapshot": "20230209001134",
+    "members": [
+      {
+        "id": 3261,
+        "name": "Carlos Beltran"
+      },
+      {
+        "id": 6742,
+        "name": "Nathan Mueller"
+      }
+    ]
+  },
+  {
+    "slug": "hashchat-t2hhd",
+    "name": "Hashchat",
+    "event": "LFGrow",
+    "status": "ok",
+    "snapshot": "20231205022009",
+    "members": [
+      {
+        "id": 12867,
+        "name": "Steve Derezinski"
+      },
+      {
+        "id": 73392,
+        "name": "Cody Hatfield"
+      },
+      {
+        "id": 72596,
+        "name": "max mandia"
+      }
+    ]
+  },
+  {
+    "slug": "daopower-nhdm6",
+    "name": "DAOPower",
+    "event": "DAOHacks",
+    "status": "ok",
+    "snapshot": "20231216160748",
+    "members": [
+      {
+        "id": 75834,
+        "name": "Jaimin Patel"
+      },
+      {
+        "id": 68415,
+        "name": "Mohammed Al-Husari"
+      }
+    ]
+  },
+  {
+    "slug": "zilly-b3y8b",
+    "name": "Zilly",
+    "event": "LFGrow",
+    "status": "ok",
+    "snapshot": "20230208224253",
+    "members": [
+      {
+        "id": 74680,
+        "name": "Mikado Mikado"
+      },
+      {
+        "id": 10919,
+        "name": "kipit kipit"
+      },
+      {
+        "id": 72823,
+        "name": "Tomas Manguel"
+      },
+      {
+        "id": 70659,
+        "name": "Noor Mohammed  B"
+      },
+      {
+        "id": 17976,
+        "name": "Yanis Meziane"
+      }
+    ]
+  },
+  {
+    "slug": "compaodao-vospx",
+    "name": "CompaoDAO",
+    "event": "DAOHacks",
+    "status": "ok",
+    "snapshot": "20230208234855",
+    "members": [
+      {
+        "id": 76896,
+        "name": "Justin Heinz"
+      },
+      {
+        "id": 73934,
+        "name": "Uladzislau Radkevich"
+      },
+      {
+        "id": 77047,
+        "name": "Andrew Kim"
+      }
+    ]
+  },
+  {
+    "slug": "reviewdao-qp5ih",
+    "name": "ReviewDAO",
+    "event": "DAOHacks",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "butter-snoc9",
+    "name": "Butter",
+    "event": "DAOHacks",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "refund-tiy9y",
+    "name": "Refund",
+    "event": "DAOHacks",
+    "status": "ok",
+    "snapshot": "20230209000921",
+    "members": [
+      {
+        "id": 71273,
+        "name": "Aleksandar Golubovic"
+      }
+    ]
+  },
+  {
+    "slug": "nftdao-factory-1k1a3",
+    "name": "NFTDAO Factory",
+    "event": "DAOHacks",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "license-dao-dqos1",
+    "name": "License DAO",
+    "event": "DAOHacks",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "they-don-t-know-i-own-this-songs-nft-fsgoo",
+    "name": "They don't know I own this song's nft",
+    "event": "DAOHacks",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "daoquest-7cogz",
+    "name": "DAOQuest",
+    "event": "DAOHacks",
+    "status": "ok",
+    "snapshot": "20230208223208",
+    "members": [
+      {
+        "id": 73308,
+        "name": "vid t"
+      },
+      {
+        "id": 6378,
+        "name": "Dan OneTree"
+      }
+    ]
+  },
+  {
+    "slug": "floan-cross-chain-debt-teleporter-9ao56",
+    "name": "FLOAN - Cross-chain Debt Teleporter",
+    "event": "ETHAmsterdam",
+    "status": "ok",
+    "snapshot": "20240525162055",
+    "members": [
+      {
+        "id": 72711,
+        "name": "Ivan Flores Hurtado"
+      },
+      {
+        "id": 68720,
+        "name": "Daigaro Cota"
+      },
+      {
+        "id": 72486,
+        "name": "Tiago Neto"
+      },
+      {
+        "id": 74980,
+        "name": "Julian Praest"
+      },
+      {
+        "id": 76241,
+        "name": "Guillaume Lodi"
+      }
+    ]
+  },
+  {
+    "slug": "tempra-xnxf4",
+    "name": "Tempra",
+    "event": "ETHAmsterdam",
+    "status": "ok",
+    "snapshot": "20240719160305",
+    "members": [
+      {
+        "id": 70517,
+        "name": "Victoria Kim"
+      },
+      {
+        "id": 42903,
+        "name": "Austin Leung"
+      },
+      {
+        "id": 71490,
+        "name": "Novia Chao"
+      },
+      {
+        "id": 70239,
+        "name": "Isaac Chung"
+      },
+      {
+        "id": 14804,
+        "name": "Ian Mah"
+      }
+    ]
+  },
+  {
+    "slug": "daosurv-nfpit",
+    "name": "DaoSurv",
+    "event": "DAOHacks",
+    "status": "ok",
+    "snapshot": "20241114013813",
+    "members": [
+      {
+        "id": 76938,
+        "name": "Tanawat Chiewhawan"
+      },
+      {
+        "id": 69833,
+        "name": "Ismael Hama"
+      },
+      {
+        "id": 69834,
+        "name": "Tatsapat Saerejittima"
+      },
+      {
+        "id": 69661,
+        "name": "Pannavich Setawanna"
+      },
+      {
+        "id": 38433,
+        "name": "Poomrapee Chayvimol"
+      }
+    ]
+  },
+  {
+    "slug": "hexagons-protocol-qpgnv",
+    "name": "Hexagons Protocol",
+    "event": "ETHAmsterdam",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "collective-action-sbrrr",
+    "name": "Collective Action",
+    "event": "ETHAmsterdam",
+    "status": "ok",
+    "snapshot": "20230208034057",
+    "members": [
+      {
+        "id": 76896,
+        "name": "Justin Heinz"
+      },
+      {
+        "id": 77047,
+        "name": "Andrew Kim"
+      },
+      {
+        "id": 73934,
+        "name": "Uladzislau Radkevich"
+      }
+    ]
+  },
+  {
+    "slug": "daora-au1wc",
+    "name": "DAOra",
+    "event": "ETHAmsterdam",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nimi-eth-ppok6",
+    "name": "Nimi.eth",
+    "event": "ETHAmsterdam",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "retr0x-2p73o",
+    "name": "Retr0x",
+    "event": "ETHAmsterdam",
+    "status": "ok",
+    "snapshot": "20230208040524",
+    "members": [
+      {
+        "id": 73680,
+        "name": "Jan Ole Ernst"
+      },
+      {
+        "id": 71400,
+        "name": "Jessica Pointing"
+      },
+      {
+        "id": 73264,
+        "name": "Konrad Kopp"
+      },
+      {
+        "id": 74431,
+        "name": "Fernando Almansa"
+      },
+      {
+        "id": 17717,
+        "name": "Orlando Fraser"
+      }
+    ]
+  },
+  {
+    "slug": "creatorsight-d9q3n",
+    "name": "Creatorsight",
+    "event": "ETHAmsterdam",
+    "status": "ok",
+    "snapshot": "20230208042450",
+    "members": [
+      {
+        "id": 14807,
+        "name": "Ellie Farrisi"
+      },
+      {
+        "id": 72915,
+        "name": "Adam Levy"
+      },
+      {
+        "id": 69192,
+        "name": "Juan Andreu"
+      }
+    ]
+  },
+  {
+    "slug": "democrazy-05bma",
+    "name": "Democrazy",
+    "event": "ETHAmsterdam",
+    "status": "ok",
+    "snapshot": "20230208044141",
+    "members": [
+      {
+        "id": 75613,
+        "name": "Andrés Kaminker"
+      },
+      {
+        "id": 76243,
+        "name": "Barış Bayazıt"
+      },
+      {
+        "id": 44047,
+        "name": "Jeewoo Chung"
+      },
+      {
+        "id": 76191,
+        "name": "Roshan Palakkal"
+      },
+      {
+        "id": 75893,
+        "name": "Lisandro Acuña"
+      }
+    ]
+  },
+  {
+    "slug": "detris-ce21a",
+    "name": "Detris",
+    "event": "ETHAmsterdam",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "pfpnative-jvsrr",
+    "name": "PFPnative",
+    "event": "ETHAmsterdam",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "activitydao-2mn54",
+    "name": "ActivityDAO",
+    "event": "ETHAmsterdam",
+    "status": "ok",
+    "snapshot": "20250119133800",
+    "members": [
+      {
+        "id": 75806,
+        "name": "Piotr Gerke"
+      },
+      {
+        "id": 75185,
+        "name": "Tom Carpentier"
+      },
+      {
+        "id": 76222,
+        "name": "Joseph Bensabat"
+      },
+      {
+        "id": 41503,
+        "name": "Carlos Ramos"
+      },
+      {
+        "id": 75188,
+        "name": "Benjamin Salon"
+      }
+    ]
+  },
+  {
+    "slug": "meshlink-iz3fu",
+    "name": "MeshLink",
+    "event": "ETHNewYork 2022",
+    "status": "ok",
+    "snapshot": "20220628071553",
+    "members": [
+      {
+        "id": 84508,
+        "name": "Sheldon Trotman"
+      }
+    ]
+  },
+  {
+    "slug": "yieldgate-q9g9o",
+    "name": "Yieldgate",
+    "event": "ETHAmsterdam",
+    "status": "ok",
+    "snapshot": "20240715170627",
+    "members": [
+      {
+        "id": 73135,
+        "name": "Neal Swaelens"
+      },
+      {
+        "id": 72959,
+        "name": "Dirk Meulenbelt"
+      },
+      {
+        "id": 744,
+        "name": "Sebastian Stammler"
+      },
+      {
+        "id": 69634,
+        "name": "Dennis Zollmann"
+      },
+      {
+        "id": 72985,
+        "name": "Raul R Pearson"
+      }
+    ]
+  },
+  {
+    "slug": "safenode-shtqy",
+    "name": "Safenode",
+    "event": "ETHNewYork 2022",
+    "status": "ok",
+    "snapshot": "20230610133420",
+    "members": [
+      {
+        "id": 81742,
+        "name": "Sudo Label"
+      }
+    ]
+  },
+  {
+    "slug": "tsukiji-0y4x8",
+    "name": "Tsukiji",
+    "event": "ETHNewYork 2022",
+    "status": "ok",
+    "snapshot": "20230927205207",
+    "members": [
+      {
+        "id": 74148,
+        "name": "Jaclyn Chan"
+      },
+      {
+        "id": 81300,
+        "name": "Andrew Min"
+      },
+      {
+        "id": 82129,
+        "name": "JM Cho"
+      }
+    ]
+  },
+  {
+    "slug": "burn-my-wallet-xqf4j",
+    "name": "Burn My Wallet",
+    "event": "ETHNewYork 2022",
+    "status": "ok",
+    "snapshot": "20231209203319",
+    "members": [
+      {
+        "id": 82157,
+        "name": "erin lee"
+      },
+      {
+        "id": 68686,
+        "name": "Nikita Varabei"
+      }
+    ]
+  },
+  {
+    "slug": "ethdos-yyj28",
+    "name": "ETHdos",
+    "event": "ETHNewYork 2022",
+    "status": "ok",
+    "snapshot": "20220626223014",
+    "members": [
+      {
+        "id": 68696,
+        "name": "Adhyyan Sekhsaria"
+      },
+      {
+        "id": 72810,
+        "name": "Nalin Bhardwaj"
+      },
+      {
+        "id": 75309,
+        "name": "Vivek Bhupatiraju"
+      },
+      {
+        "id": 84440,
+        "name": "Sampriti Panda"
+      }
+    ]
+  },
+  {
+    "slug": "guidl-qq1jy",
+    "name": "Guidl",
+    "event": "ETHNewYork 2022",
+    "status": "ok",
+    "snapshot": "20231209211313",
+    "members": [
+      {
+        "id": 68136,
+        "name": "Joseph Bosselut"
+      },
+      {
+        "id": 68809,
+        "name": "Tony Dattolo"
+      },
+      {
+        "id": 18279,
+        "name": "Nicolas Pasquier"
+      },
+      {
+        "id": 84436,
+        "name": "Tanzeela Khan"
+      }
+    ]
+  },
+  {
+    "slug": "pearl-fpatq",
+    "name": "Pearl",
+    "event": "ETHNewYork 2022",
+    "status": "ok",
+    "snapshot": "20230927151944",
+    "members": [
+      {
+        "id": 83650,
+        "name": "Helena Gagern"
+      },
+      {
+        "id": 69225,
+        "name": "Grace Wang"
+      },
+      {
+        "id": 68670,
+        "name": "Carl Lippert"
+      },
+      {
+        "id": 6960,
+        "name": "Nestor Bonilla"
+      },
+      {
+        "id": 84657,
+        "name": "Zorayr Khalapyan"
+      }
+    ]
+  },
+  {
+    "slug": "reverb-x2kgs",
+    "name": "Reverb",
+    "event": "ETHNewYork 2022",
+    "status": "ok",
+    "snapshot": "20241213215415",
+    "members": [
+      {
+        "id": 71490,
+        "name": "Novia Chao"
+      },
+      {
+        "id": 79487,
+        "name": "Vandy Liu"
+      },
+      {
+        "id": 70239,
+        "name": "Isaac Chung"
+      },
+      {
+        "id": 14804,
+        "name": "Ian Mah"
+      },
+      {
+        "id": 42903,
+        "name": "Austin Leung"
+      }
+    ]
+  },
+  {
+    "slug": "steam-tokenizer-knvbp",
+    "name": "Steam Tokenizer",
+    "event": "ETHNewYork 2022",
+    "status": "ok",
+    "snapshot": "20240309234044",
+    "members": [
+      {
+        "id": 79738,
+        "name": "cairoeth ‎"
+      }
+    ]
+  },
+  {
+    "slug": "ripdb-bdwpp",
+    "name": "RipDB",
+    "event": "HackFS 2022",
+    "status": "ok",
+    "snapshot": "20221210083102",
+    "members": [
+      {
+        "id": 79802,
+        "name": "Zac Denham"
+      }
+    ]
+  },
+  {
+    "slug": "nft-safe-launch-nckve",
+    "name": "NFT Safe Launch",
+    "event": "ETHNewYork 2022",
+    "status": "ok",
+    "snapshot": "20220627124418",
+    "members": [
+      {
+        "id": 68919,
+        "name": "Robert Istok"
+      },
+      {
+        "id": 69512,
+        "name": "Keon Kim"
+      },
+      {
+        "id": 75370,
+        "name": "Oscar Mörke"
+      },
+      {
+        "id": 81587,
+        "name": "Tobias Haugen"
+      },
+      {
+        "id": 81588,
+        "name": "jonathan gustafsson"
+      }
+    ]
+  },
+  {
+    "slug": "interform-7g9v3",
+    "name": "Interform",
+    "event": "HackFS 2022",
+    "status": "ok",
+    "snapshot": "20230927150947",
+    "members": [
+      {
+        "id": 74148,
+        "name": "Jaclyn Chan"
+      },
+      {
+        "id": 82129,
+        "name": "JM Cho"
+      },
+      {
+        "id": 81300,
+        "name": "Andrew Min"
+      }
+    ]
+  },
+  {
+    "slug": "w-y-p01nt-890c8",
+    "name": "w@y_p01nt",
+    "event": "HackFS 2022",
+    "status": "ok",
+    "snapshot": "20221210085005",
+    "members": [
+      {
+        "id": 84465,
+        "name": "Dan Oved"
+      },
+      {
+        "id": 6110,
+        "name": "Louis Parker"
+      }
+    ]
+  },
+  {
+    "slug": "ghostshare-z7c3y",
+    "name": "GhostShare",
+    "event": "HackFS 2022",
+    "status": "ok",
+    "snapshot": "20241013174829",
+    "members": [
+      {
+        "id": 81876,
+        "name": "Joris Zierold"
+      },
+      {
+        "id": 81331,
+        "name": "Jorge Olmos"
+      }
+    ]
+  },
+  {
+    "slug": "build3r-awy06",
+    "name": "Build3r",
+    "event": "HackFS 2022",
+    "status": "ok",
+    "snapshot": "20241111083304",
+    "members": [
+      {
+        "id": 83503,
+        "name": "Giancarlo Sanchez"
+      }
+    ]
+  },
+  {
+    "slug": "split-protocol-h6r1a",
+    "name": "Split Protocol",
+    "event": "HackFS 2022",
+    "status": "ok",
+    "snapshot": "20221210080549",
+    "members": [
+      {
+        "id": 85962,
+        "name": "Jonas Wolfram"
+      },
+      {
+        "id": 85691,
+        "name": "Boris Vel"
+      },
+      {
+        "id": 73632,
+        "name": "Nartey Kodjo-Sarso"
+      },
+      {
+        "id": 85935,
+        "name": "Yangha Kim"
+      },
+      {
+        "id": 68047,
+        "name": "Peter Sparacino"
+      }
+    ]
+  },
+  {
+    "slug": "polydocs-1oas6",
+    "name": "PolyDocs",
+    "event": "HackFS 2022",
+    "status": "ok",
+    "snapshot": "20221210101048",
+    "members": [
+      {
+        "id": 15060,
+        "name": "Akshay Rakheja"
+      },
+      {
+        "id": 80348,
+        "name": "Raymond Deck"
+      },
+      {
+        "id": 86901,
+        "name": "Drew Clements"
+      }
+    ]
+  },
+  {
+    "slug": "toffi-bid-ggeqc",
+    "name": "Toffi.bid",
+    "event": "HackFS 2022",
+    "status": "ok",
+    "snapshot": "20240527104359",
+    "members": [
+      {
+        "id": 71344,
+        "name": "Kai Reid"
+      }
+    ]
+  },
+  {
+    "slug": "chainlook-1ft9u",
+    "name": "ChainLook",
+    "event": "HackFS 2022",
+    "status": "ok",
+    "snapshot": "20221210100902",
+    "members": [
+      {
+        "id": 17463,
+        "name": "Saleel P"
+      }
+    ]
+  },
+  {
+    "slug": "optik-fmm58",
+    "name": "Optik",
+    "event": "HackFS 2022",
+    "status": "ok",
+    "snapshot": "20221210083601",
+    "members": [
+      {
+        "id": 18834,
+        "name": "Felix Prabitz"
+      },
+      {
+        "id": 72844,
+        "name": "Dominic Hackett"
+      },
+      {
+        "id": 78847,
+        "name": "Devin Lamoureux"
+      }
+    ]
+  },
+  {
+    "slug": "zora-land-f54yo",
+    "name": "Zora Land",
+    "event": "Metabolism",
+    "status": "ok",
+    "snapshot": "20220812003334",
+    "members": [
+      {
+        "id": 72647,
+        "name": "Sailesh Sivakumar"
+      },
+      {
+        "id": 87719,
+        "name": "Travis Rice"
+      },
+      {
+        "id": 87723,
+        "name": "Chris Crawford"
+      }
+    ]
+  },
+  {
+    "slug": "attrium-tss1e",
+    "name": "Attrium",
+    "event": "Metabolism",
+    "status": "ok",
+    "snapshot": "20220812140834",
+    "members": [
+      {
+        "id": 79209,
+        "name": "Shandy Sulen"
+      }
+    ]
+  },
+  {
+    "slug": "neya-p42th",
+    "name": "Neya",
+    "event": "Metabolism",
+    "status": "ok",
+    "snapshot": "20220815040314",
+    "members": [
+      {
+        "id": 83301,
+        "name": "David Mihail Fanaru"
+      },
+      {
+        "id": 83302,
+        "name": "Stefan Simion"
+      }
+    ]
+  },
+  {
+    "slug": "decensus-2z7gx",
+    "name": "Decensus",
+    "event": "Metabolism",
+    "status": "ok",
+    "snapshot": "20241213170556",
+    "members": [
+      {
+        "id": 40784,
+        "name": "Takuya Kitagawa"
+      },
+      {
+        "id": 87359,
+        "name": "Nariyuki Saito"
+      },
+      {
+        "id": 87345,
+        "name": "Yosuke Kimoto"
+      },
+      {
+        "id": 85771,
+        "name": "Enrique Herreros"
+      }
+    ]
+  },
+  {
+    "slug": "pearl-xnhj8",
+    "name": "Pearl",
+    "event": "Metabolism",
+    "status": "ok",
+    "snapshot": "20220808162434",
+    "members": [
+      {
+        "id": 79941,
+        "name": "Segun Abisagbo"
+      },
+      {
+        "id": 87145,
+        "name": "Celeste Oyster"
+      },
+      {
+        "id": 87736,
+        "name": "Gabriel Blaut"
+      }
+    ]
+  },
+  {
+    "slug": "rex-2zj4m",
+    "name": "Rex",
+    "event": "Metabolism",
+    "status": "ok",
+    "snapshot": "20220815023047",
+    "members": [
+      {
+        "id": 78691,
+        "name": "Brian Chitester"
+      },
+      {
+        "id": 87263,
+        "name": "Christina Kayastha"
+      },
+      {
+        "id": 87863,
+        "name": "Gal Shenar"
+      }
+    ]
+  },
+  {
+    "slug": "release-club-ymdy3",
+    "name": "Release Club",
+    "event": "Metabolism",
+    "status": "ok",
+    "snapshot": "20240614045825",
+    "members": [
+      {
+        "id": 84132,
+        "name": "Kevin Neaton"
+      },
+      {
+        "id": 15732,
+        "name": "Dhruv Gupta"
+      },
+      {
+        "id": 69296,
+        "name": "Salief Lewis"
+      },
+      {
+        "id": 87483,
+        "name": "Neesh Chaudhary"
+      },
+      {
+        "id": 15122,
+        "name": "José R. Alonso"
+      }
+    ]
+  },
+  {
+    "slug": "emergence-o3tns",
+    "name": "Emergence",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20241114002145",
+    "members": [
+      {
+        "id": 85587,
+        "name": "Shayan Shafiei"
+      },
+      {
+        "id": 69300,
+        "name": "Hunter King"
+      },
+      {
+        "id": 82216,
+        "name": "Rich Warner"
+      },
+      {
+        "id": 36291,
+        "name": "Anuar Kilgore"
+      },
+      {
+        "id": 13968,
+        "name": "Danilo Kim"
+      }
+    ]
+  },
+  {
+    "slug": "spiritus-34owk",
+    "name": "Spiritus",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20241213224512",
+    "members": [
+      {
+        "id": 75629,
+        "name": "Erik Tastepe"
+      },
+      {
+        "id": 87369,
+        "name": "Ilan Rosen"
+      }
+    ]
+  },
+  {
+    "slug": "mxtape-1tr3a",
+    "name": "MxTape",
+    "event": "Metabolism",
+    "status": "ok",
+    "snapshot": "20240304074526",
+    "members": [
+      {
+        "id": 87724,
+        "name": "Mario Nurcahyanto"
+      },
+      {
+        "id": 87733,
+        "name": "Akhri F Ramadhan"
+      },
+      {
+        "id": 87732,
+        "name": "Marco Elissa"
+      },
+      {
+        "id": 86004,
+        "name": "Falco Rodenburg"
+      },
+      {
+        "id": 10206,
+        "name": "Jorge Ramirez"
+      }
+    ]
+  },
+  {
+    "slug": "staxx-bf8pf",
+    "name": "Staxx",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20231206112454",
+    "members": [
+      {
+        "id": 81825,
+        "name": "Shannon Escoriaza"
+      },
+      {
+        "id": 14804,
+        "name": "Ian Mah"
+      },
+      {
+        "id": 86244,
+        "name": "Julia Pepper"
+      },
+      {
+        "id": 81811,
+        "name": "Sheena Johns"
+      },
+      {
+        "id": 88096,
+        "name": "Mia Sibala"
+      }
+    ]
+  },
+  {
+    "slug": "kiwik-9x206",
+    "name": "Kiwik",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20241114004216",
+    "members": [
+      {
+        "id": 87965,
+        "name": "Maria Luisa Garduño"
+      },
+      {
+        "id": 76861,
+        "name": "Daphne Charles"
+      },
+      {
+        "id": 84242,
+        "name": "Shannon Case"
+      },
+      {
+        "id": 73389,
+        "name": "Samantha Garcia"
+      },
+      {
+        "id": 78158,
+        "name": "Claudia Penetra"
+      }
+    ]
+  },
+  {
+    "slug": "reunited-mgc5f",
+    "name": "Reunited",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20231208130531",
+    "members": [
+      {
+        "id": 83080,
+        "name": "Mario Victoria"
+      },
+      {
+        "id": 87901,
+        "name": "Cotabe Moral"
+      }
+    ]
+  },
+  {
+    "slug": "blockcommunity-17ujy",
+    "name": "BlockCommunity",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20221210081234",
+    "members": [
+      {
+        "id": 85208,
+        "name": "Francisco Trejo"
+      },
+      {
+        "id": 85952,
+        "name": "Diego Trejo"
+      }
+    ]
+  },
+  {
+    "slug": "woosh-pu1fn",
+    "name": "Woosh",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20240304085900",
+    "members": [
+      {
+        "id": 85163,
+        "name": "Temo Ramirez H"
+      },
+      {
+        "id": 75125,
+        "name": "Roy Sandoval"
+      },
+      {
+        "id": 85788,
+        "name": "Santiago Araujo"
+      },
+      {
+        "id": 70703,
+        "name": "Paige Jones"
+      },
+      {
+        "id": 79371,
+        "name": "Keng Hin Lim"
+      }
+    ]
+  },
+  {
+    "slug": "datamorpho-omvp5",
+    "name": "Datamorpho",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20221210080646",
+    "members": [
+      {
+        "id": 88109,
+        "name": "German Abal"
+      },
+      {
+        "id": 209,
+        "name": "Ralph Benson Evans"
+      },
+      {
+        "id": 88478,
+        "name": "Ben Dumoulin"
+      },
+      {
+        "id": 85583,
+        "name": "Eduardo Davalos"
+      }
+    ]
+  },
+  {
+    "slug": "sell-out-5y2xi",
+    "name": "Sell Out",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20221210101416",
+    "members": [
+      {
+        "id": 18466,
+        "name": "Jack Burrus"
+      }
+    ]
+  },
+  {
+    "slug": "ethereum-uncensored-h2i19",
+    "name": "Ethereum Uncensored",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20240614050300",
+    "members": [
+      {
+        "id": 82376,
+        "name": "Teresa Carballo"
+      },
+      {
+        "id": 81478,
+        "name": "Ana belen Gonzalez"
+      },
+      {
+        "id": 32705,
+        "name": "Ulaş Erdoğan"
+      },
+      {
+        "id": 82420,
+        "name": "Bricia Guzman"
+      },
+      {
+        "id": 85206,
+        "name": "Nicolas Bilinkis"
+      }
+    ]
+  },
+  {
+    "slug": "ethpoint-c87s1",
+    "name": "ETHPoint",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20221210092224",
+    "members": [
+      {
+        "id": 17658,
+        "name": "Luis Eduardo Arevalo Oliver"
+      },
+      {
+        "id": 18418,
+        "name": "Victor Alonso Altamirano Izquierdo"
+      },
+      {
+        "id": 17660,
+        "name": "Alejandro SANCHEZ GUTIERREZ"
+      }
+    ]
+  },
+  {
+    "slug": "enseverywhere-q2rvq",
+    "name": "ENSEverywhere",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20221017172024",
+    "members": [
+      {
+        "id": 860,
+        "name": "David Mihal"
+      },
+      {
+        "id": 91058,
+        "name": "Kalle Moen"
+      },
+      {
+        "id": 91062,
+        "name": "Charly Martin"
+      }
+    ]
+  },
+  {
+    "slug": "inari-synth-0rfjp",
+    "name": "Inari synth",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20221210092934",
+    "members": [
+      {
+        "id": 84372,
+        "name": "Emma-Jane MacKinnon-Lee"
+      }
+    ]
+  },
+  {
+    "slug": "keyppi-k7ur9",
+    "name": "Keyppi",
+    "event": "ETHMexico",
+    "status": "ok",
+    "snapshot": "20221210100824",
+    "members": [
+      {
+        "id": 78587,
+        "name": "Laura Navarro"
+      },
+      {
+        "id": 77077,
+        "name": "Yasmeen Roumie"
+      },
+      {
+        "id": 81909,
+        "name": "Carlos Erazo"
+      },
+      {
+        "id": 75552,
+        "name": "Doris Hernandez"
+      },
+      {
+        "id": 86821,
+        "name": "Felipe Flores"
+      }
+    ]
+  },
+  {
+    "slug": "telescope-144tq",
+    "name": "Telescope",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20240526004409",
+    "members": [
+      {
+        "id": 87189,
+        "name": "minci _"
+      }
+    ]
+  },
+  {
+    "slug": "kari-protocol-956kj",
+    "name": "Kari Protocol",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20221017174702",
+    "members": [
+      {
+        "id": 86869,
+        "name": "Ren Huang"
+      },
+      {
+        "id": 85596,
+        "name": "Berga Huang"
+      },
+      {
+        "id": 32168,
+        "name": "apemon chan"
+      },
+      {
+        "id": 77428,
+        "name": "Supason Kotanut"
+      },
+      {
+        "id": 85777,
+        "name": "Anunya Sahussarungsi"
+      }
+    ]
+  },
+  {
+    "slug": "0xsauce-76sd6",
+    "name": "0xSauce",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20220925142054",
+    "members": [
+      {
+        "id": 89702,
+        "name": "TZTZ TZ"
+      },
+      {
+        "id": 91722,
+        "name": "fun liu"
+      }
+    ]
+  },
+  {
+    "slug": "flow-theory-n1h79",
+    "name": "Flow Theory",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20241207170916",
+    "members": [
+      {
+        "id": 84788,
+        "name": "Joel Jesudason"
+      },
+      {
+        "id": 6509,
+        "name": "Michal Shachman"
+      },
+      {
+        "id": 90143,
+        "name": "Banky Adebajo"
+      }
+    ]
+  },
+  {
+    "slug": "waterdrops-oot95",
+    "name": "WaterDrops",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20241226004217",
+    "members": [
+      {
+        "id": 76,
+        "name": "Michael Ghen"
+      }
+    ]
+  },
+  {
+    "slug": "n00b-wallets-and-lensmo-vcd8i",
+    "name": "n00b wallets & Lensmo",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20240414101347",
+    "members": [
+      {
+        "id": 83269,
+        "name": "Corbin Page"
+      },
+      {
+        "id": 17586,
+        "name": "Rory Hellyer"
+      },
+      {
+        "id": 69285,
+        "name": "Mike Liu"
+      },
+      {
+        "id": 15466,
+        "name": "David Eiber"
+      }
+    ]
+  },
+  {
+    "slug": "no-cost-subscriptions-df9m2",
+    "name": "No Cost Subscriptions",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20240718165401",
+    "members": [
+      {
+        "id": 388,
+        "name": "Joel Cedano"
+      },
+      {
+        "id": 15671,
+        "name": "Hugo Cedano"
+      }
+    ]
+  },
+  {
+    "slug": "l2-optimizoooors-7sio4",
+    "name": "L2 Optimizoooors",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20241104104127",
+    "members": [
+      {
+        "id": 420,
+        "name": "Matt Solomon"
+      },
+      {
+        "id": 90208,
+        "name": "David Laprade"
+      },
+      {
+        "id": 68208,
+        "name": "Gary Ghayrat"
+      },
+      {
+        "id": 25,
+        "name": "Edward Mazurek"
+      },
+      {
+        "id": 71,
+        "name": "Ben DiFrancesco"
+      }
+    ]
+  },
+  {
+    "slug": "interplanetary-fonts-ekwuo",
+    "name": "Interplanetary Fonts",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20221016032345",
+    "members": [
+      {
+        "id": 88119,
+        "name": "Eduardo Aire"
+      },
+      {
+        "id": 89616,
+        "name": "Miguel Angel Contreras Cruz"
+      },
+      {
+        "id": 90673,
+        "name": "Jon-Pierre Sanchez"
+      },
+      {
+        "id": 83959,
+        "name": "Ceci ."
+      }
+    ]
+  },
+  {
+    "slug": "revfi-revenue-based-defi-lending-z8awe",
+    "name": "RevFi - Revenue based DeFi Lending",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20221016052540",
+    "members": [
+      {
+        "id": 90118,
+        "name": "Igor Wos"
+      },
+      {
+        "id": 90805,
+        "name": "Gabriel Mermelstein"
+      },
+      {
+        "id": 39632,
+        "name": "Adarsh Patel"
+      },
+      {
+        "id": 88698,
+        "name": "Keqi Huang"
+      }
+    ]
+  },
+  {
+    "slug": "dizkreet-4rvz2",
+    "name": "diZKreet",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20240804055228",
+    "members": [
+      {
+        "id": 91752,
+        "name": "Ben Lakoff"
+      },
+      {
+        "id": 11267,
+        "name": "Meir Bank"
+      },
+      {
+        "id": 75125,
+        "name": "Roy Sandoval"
+      },
+      {
+        "id": 80009,
+        "name": "Orpheus Lummis"
+      },
+      {
+        "id": 85583,
+        "name": "Eduardo Davalos"
+      }
+    ]
+  },
+  {
+    "slug": "turbodipaas-qfwjr",
+    "name": "TurboDIPaaS",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20250122003442",
+    "members": [
+      {
+        "id": 88187,
+        "name": "Rafal Kalinowski"
+      },
+      {
+        "id": 88530,
+        "name": "Grzegorz Chwalisz"
+      },
+      {
+        "id": 77995,
+        "name": "Daniel Malek"
+      }
+    ]
+  },
+  {
+    "slug": "blobscan-explorer-5bmqk",
+    "name": "Blobscan Explorer",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20221210092530",
+    "members": [
+      {
+        "id": 17796,
+        "name": "Sem Brestels"
+      },
+      {
+        "id": 71607,
+        "name": "MATIAS MANTA"
+      },
+      {
+        "id": 144,
+        "name": "Mateo Daza"
+      },
+      {
+        "id": 17797,
+        "name": "Paulo Colombo"
+      },
+      {
+        "id": 61,
+        "name": "Gabriel Garcia"
+      }
+    ]
+  },
+  {
+    "slug": "bet-streams-i90s7",
+    "name": "Bet Streams 🤑",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20241215154732",
+    "members": [
+      {
+        "id": 68989,
+        "name": "Marcin Kazmierczak"
+      },
+      {
+        "id": 91888,
+        "name": "Julia Nowosad"
+      },
+      {
+        "id": 83687,
+        "name": "Lance Davis"
+      },
+      {
+        "id": 74413,
+        "name": "Daniel Izdebski"
+      },
+      {
+        "id": 73336,
+        "name": "Paweł Zaremba"
+      }
+    ]
+  },
+  {
+    "slug": "txn-xyz-knbjw",
+    "name": "txn.xyz",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20221130200738",
+    "members": [
+      {
+        "id": 11555,
+        "name": "Dawson Botsford"
+      }
+    ]
+  },
+  {
+    "slug": "pulp-bfx1i",
+    "name": "PULP",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20230329220608",
+    "members": [
+      {
+        "id": 18369,
+        "name": "Abena Asante"
+      },
+      {
+        "id": 81302,
+        "name": "Serene Issa"
+      },
+      {
+        "id": 75077,
+        "name": "Maurizio Murru"
+      },
+      {
+        "id": 15,
+        "name": "Joy Mun"
+      },
+      {
+        "id": 82217,
+        "name": "Naama Paulemont"
+      }
+    ]
+  },
+  {
+    "slug": "coedia-network-tk4fu",
+    "name": "Coedia Network",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20241215154403",
+    "members": [
+      {
+        "id": 91954,
+        "name": "Lengo S"
+      },
+      {
+        "id": 89883,
+        "name": "lurgia yupa"
+      },
+      {
+        "id": 93024,
+        "name": "Lucas Gonzalez"
+      },
+      {
+        "id": 92176,
+        "name": "william martinez"
+      },
+      {
+        "id": 91641,
+        "name": "Natividad Rosmery Choquemaque Quispe"
+      }
+    ]
+  },
+  {
+    "slug": "superseed-sch5g",
+    "name": "Superseed",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20230330144359",
+    "members": [
+      {
+        "id": 13224,
+        "name": "Anna Alexa"
+      },
+      {
+        "id": 91046,
+        "name": "Jess Furman"
+      },
+      {
+        "id": 83979,
+        "name": "Azteca Sirias"
+      },
+      {
+        "id": 86151,
+        "name": "Niema Ahmed"
+      },
+      {
+        "id": 80188,
+        "name": "Alysia Tech"
+      }
+    ]
+  },
+  {
+    "slug": "stackr-network-tbvt1",
+    "name": "Stackr Network",
+    "event": "ETHOnline 2022",
+    "status": "ok",
+    "snapshot": "20250126180727",
+    "members": [
+      {
+        "id": 119,
+        "name": "Kautuk Kundan"
+      },
+      {
+        "id": 90559,
+        "name": "Shaurya Agarwal"
+      },
+      {
+        "id": 90628,
+        "name": "Shivam Srivastava"
+      }
+    ]
+  },
+  {
+    "slug": "anonymous-vickrey-auctions-on-chain-igh5e",
+    "name": "Anonymous Vickrey Auctions On Chain",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20250115201445",
+    "members": [
+      {
+        "id": 87306,
+        "name": "Aayush Gupta"
+      },
+      {
+        "id": 18140,
+        "name": "Philippe Dumonet"
+      }
+    ]
+  },
+  {
+    "slug": "ethernal-reviews-9kwmk",
+    "name": "ETHernal Reviews",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20221130200737",
+    "members": [
+      {
+        "id": 86241,
+        "name": "Hedvika Pajerova"
+      },
+      {
+        "id": 16323,
+        "name": "Šimon Kozák"
+      }
+    ]
+  },
+  {
+    "slug": "zipline-05w8k",
+    "name": "Zipline",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20221130200726",
+    "members": [
+      {
+        "id": 72297,
+        "name": "Willem Olding"
+      },
+      {
+        "id": 2003,
+        "name": "Eric tu"
+      },
+      {
+        "id": 334,
+        "name": "Cayman Nava"
+      }
+    ]
+  },
+  {
+    "slug": "town-square-4jxjn",
+    "name": "Town Square",
+    "event": "ETHSanFrancisco 2022",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "decentral-couch-g1xtk",
+    "name": "Decentral Couch",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20241013174748",
+    "members": [
+      {
+        "id": 83096,
+        "name": "Sun Woo Kim"
+      },
+      {
+        "id": 92055,
+        "name": "Alexis Kim"
+      },
+      {
+        "id": 91750,
+        "name": "Jeffrey Wang"
+      }
+    ]
+  },
+  {
+    "slug": "daocensus-fj0oy",
+    "name": "DAOCensus",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20241213155632",
+    "members": [
+      {
+        "id": 94543,
+        "name": "Baptiste Marchand"
+      },
+      {
+        "id": 73393,
+        "name": "Pierre Guéveneux"
+      }
+    ]
+  },
+  {
+    "slug": "frens-5qq7h",
+    "name": "frens",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20241008100843",
+    "members": [
+      {
+        "id": 73181,
+        "name": "Norman Saade"
+      },
+      {
+        "id": 91684,
+        "name": "David Medina"
+      },
+      {
+        "id": 73496,
+        "name": "Hendrik Eeckhaut"
+      },
+      {
+        "id": 5893,
+        "name": "Stefaan Ponnet"
+      },
+      {
+        "id": 84429,
+        "name": "0x Wildhare"
+      }
+    ]
+  },
+  {
+    "slug": "mundo-wh4t0",
+    "name": "mundo",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20241114015625",
+    "members": [
+      {
+        "id": 86790,
+        "name": "Doug Qian"
+      },
+      {
+        "id": 94661,
+        "name": "Helena Merk"
+      },
+      {
+        "id": 95971,
+        "name": "Luis Clague"
+      }
+    ]
+  },
+  {
+    "slug": "org3-rxvhj",
+    "name": "Org3",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20241007234943",
+    "members": [
+      {
+        "id": 95818,
+        "name": "Ruikun Hao"
+      },
+      {
+        "id": 94974,
+        "name": "Yide Zhao"
+      },
+      {
+        "id": 86951,
+        "name": "Jason Feng"
+      },
+      {
+        "id": 85425,
+        "name": "Julie Shi"
+      }
+    ]
+  },
+  {
+    "slug": "bb3-beep3r-ky04x",
+    "name": "BB3 - BEEP3R",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20241114014301",
+    "members": [
+      {
+        "id": 91915,
+        "name": "Benny Giang"
+      },
+      {
+        "id": 81528,
+        "name": "Druzy Downs"
+      },
+      {
+        "id": 70684,
+        "name": "Jayden Windle"
+      },
+      {
+        "id": 91918,
+        "name": "Raymond Huynh"
+      },
+      {
+        "id": 91955,
+        "name": "Alanah Lam"
+      }
+    ]
+  },
+  {
+    "slug": "fuelscape-3b6rc",
+    "name": "FuelScape",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20241007235937",
+    "members": [
+      {
+        "id": 92403,
+        "name": "Max Wolter"
+      },
+      {
+        "id": 88325,
+        "name": "Juan Palomino"
+      },
+      {
+        "id": 85583,
+        "name": "Eduardo Davalos"
+      },
+      {
+        "id": 11267,
+        "name": "Meir Bank"
+      }
+    ]
+  },
+  {
+    "slug": "melo-vault-756r9",
+    "name": "melo vault",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20241213152415",
+    "members": [
+      {
+        "id": 92642,
+        "name": "Tina Zheng"
+      },
+      {
+        "id": 92643,
+        "name": "Brian Wagner"
+      },
+      {
+        "id": 92771,
+        "name": "Akshath Sivaprasad"
+      },
+      {
+        "id": 95609,
+        "name": "Malone Hedges"
+      },
+      {
+        "id": 4114,
+        "name": "Moody Salem"
+      }
+    ]
+  },
+  {
+    "slug": "snapchain-kp408",
+    "name": "Snapchain",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20240720054220",
+    "members": [
+      {
+        "id": 94567,
+        "name": "0xb2p Z"
+      },
+      {
+        "id": 87098,
+        "name": "Michael Wang"
+      },
+      {
+        "id": 95758,
+        "name": "Eric Davis"
+      },
+      {
+        "id": 95979,
+        "name": "Phong Nguyen Dang"
+      },
+      {
+        "id": 91190,
+        "name": "Vance Ingalls"
+      }
+    ]
+  },
+  {
+    "slug": "peekaboo-wwnv1",
+    "name": "Peekaboo",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20241114005838",
+    "members": [
+      {
+        "id": 92645,
+        "name": "Greg Hysen"
+      },
+      {
+        "id": 23297,
+        "name": "John Johnson"
+      }
+    ]
+  },
+  {
+    "slug": "swallowproject-67mm5",
+    "name": "SwallowProject",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20241213153626",
+    "members": [
+      {
+        "id": 95748,
+        "name": "Choi Juwon"
+      },
+      {
+        "id": 95761,
+        "name": "JiHwan Park"
+      },
+      {
+        "id": 95765,
+        "name": "Seongwon Chung"
+      },
+      {
+        "id": 95880,
+        "name": "Jay Han"
+      }
+    ]
+  },
+  {
+    "slug": "zk-section-9-9ce2n",
+    "name": "ZK Section 9",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20241004170644",
+    "members": [
+      {
+        "id": 88284,
+        "name": "Ting Song"
+      },
+      {
+        "id": 95502,
+        "name": "P L"
+      },
+      {
+        "id": 95562,
+        "name": "Beta Beauty"
+      },
+      {
+        "id": 95484,
+        "name": "hydrogen genesis"
+      }
+    ]
+  },
+  {
+    "slug": "spn-dao-zwbar",
+    "name": "SPN DAO",
+    "event": "Hack FEVM",
+    "status": "ok",
+    "snapshot": "20240414103025",
+    "members": [
+      {
+        "id": 84219,
+        "name": "Karen Sheng"
+      },
+      {
+        "id": 70479,
+        "name": "Ram Vittal Kumar Krishna Kumar"
+      },
+      {
+        "id": 84841,
+        "name": "Jonathan Conn"
+      },
+      {
+        "id": 92324,
+        "name": "Yifeng Wang"
+      },
+      {
+        "id": 80044,
+        "name": "Tobias Leinss"
+      }
+    ]
+  },
+  {
+    "slug": "soulmates-wveqg",
+    "name": "Soulmates",
+    "event": "Hack FEVM",
+    "status": "ok",
+    "snapshot": "20250119141219",
+    "members": [
+      {
+        "id": 98304,
+        "name": "Rohan Agarwal"
+      },
+      {
+        "id": 98287,
+        "name": "Pooja Shah"
+      },
+      {
+        "id": 81920,
+        "name": "Christopher Abdo"
+      },
+      {
+        "id": 511,
+        "name": "Carson Roscoe"
+      },
+      {
+        "id": 18740,
+        "name": "Raj B"
+      }
+    ]
+  },
+  {
+    "slug": "unic-r2u7s",
+    "name": "UNIC",
+    "event": "ETHSanFrancisco 2022",
+    "status": "ok",
+    "snapshot": "20240720062223",
+    "members": [
+      {
+        "id": 94760,
+        "name": "Scott Cho"
+      },
+      {
+        "id": 97285,
+        "name": "Philip Jeong"
+      },
+      {
+        "id": 89989,
+        "name": "Tyannika Lam"
+      }
+    ]
+  },
+  {
+    "slug": "solshare-wallet-swjjq",
+    "name": "SolShare Wallet",
+    "event": "Hack FEVM",
+    "status": "ok",
+    "snapshot": "20240421032256",
+    "members": [
+      {
+        "id": 87717,
+        "name": "Federico Loterstein"
+      }
+    ]
+  },
+  {
+    "slug": "koios-adm6x",
+    "name": "Koios",
+    "event": "Hack FEVM",
+    "status": "ok",
+    "snapshot": "20241114014108",
+    "members": [
+      {
+        "id": 30883,
+        "name": "Mark Fleming"
+      }
+    ]
+  },
+  {
+    "slug": "zksig-nfts-j597n",
+    "name": "ZKsig NFTs",
+    "event": "Hack FEVM",
+    "status": "ok",
+    "snapshot": "20241213155219",
+    "members": [
+      {
+        "id": 98076,
+        "name": "Ryan Mehta"
+      },
+      {
+        "id": 98183,
+        "name": "Adrian Monasterios"
+      },
+      {
+        "id": 98214,
+        "name": "Lance Merrill"
+      }
+    ]
+  },
+  {
+    "slug": "catalogdao-r53w3",
+    "name": "CatalogDAO",
+    "event": "Hack FEVM",
+    "status": "ok",
+    "snapshot": "20240421031154",
+    "members": [
+      {
+        "id": 72593,
+        "name": "Daniel Olarte"
+      },
+      {
+        "id": 82938,
+        "name": "Wilman Vinueza"
+      }
+    ]
+  },
+  {
+    "slug": "clubspace-cwzqx",
+    "name": "ClubSpace",
+    "event": "ETHBogotá",
+    "status": "ok",
+    "snapshot": "20240615015838",
+    "members": [
+      {
+        "id": 6742,
+        "name": "Nathan Mueller"
+      },
+      {
+        "id": 3261,
+        "name": "Carlos Beltran"
+      },
+      {
+        "id": 92511,
+        "name": "Lucas Sierota"
+      }
+    ]
+  },
+  {
+    "slug": "credlancer-credentialed-freelancer-protocol-znzpf",
+    "name": "CredLancer: Credentialed Freelancer Protocol",
+    "event": "Hack FEVM",
+    "status": "ok",
+    "snapshot": "20240421013612",
+    "members": [
+      {
+        "id": 88782,
+        "name": "ChristyAna Viva"
+      },
+      {
+        "id": 94418,
+        "name": "Julio Cruz"
+      },
+      {
+        "id": 95231,
+        "name": "Mirna Ampuero"
+      },
+      {
+        "id": 79938,
+        "name": "Adedamola XL"
+      }
+    ]
+  },
+  {
+    "slug": "fil-peggy-f77i2",
+    "name": "FIL-Peggy",
+    "event": "Hack FEVM",
+    "status": "ok",
+    "snapshot": "20240421025026",
+    "members": [
+      {
+        "id": 6404,
+        "name": "KK Zhao"
+      }
+    ]
+  },
+  {
+    "slug": "depay-skz6b",
+    "name": "DePay",
+    "event": "ETHIndia 2022",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "chargeswap-d9fzr",
+    "name": "ChargeSwap",
+    "event": "ETHIndia 2022",
+    "status": "ok",
+    "snapshot": "20221223033111",
+    "members": [
+      {
+        "id": 99732,
+        "name": "Asim Jawahir"
+      },
+      {
+        "id": 118812,
+        "name": "Ashish Bharath"
+      },
+      {
+        "id": 99754,
+        "name": "Rahul Pujari"
+      },
+      {
+        "id": 103266,
+        "name": "Abhiraj Mengade"
+      },
+      {
+        "id": 99356,
+        "name": "Parth Mittal"
+      }
+    ]
+  },
+  {
+    "slug": "sadaiv-c-i-mr44d",
+    "name": "Sadaiv C.I. (सदैव)",
+    "event": "ETHIndia 2022",
+    "status": "ok",
+    "snapshot": "20221223224248",
+    "members": [
+      {
+        "id": 38627,
+        "name": "Tushar Ojha"
+      },
+      {
+        "id": 100067,
+        "name": "Sheetal Ojha"
+      }
+    ]
+  },
+  {
+    "slug": "ethguard-q7gru",
+    "name": "ETHGuard",
+    "event": "ETHIndia 2022",
+    "status": "ok",
+    "snapshot": "20221221125552",
+    "members": [
+      {
+        "id": 99562,
+        "name": "Ajinkya Rajput"
+      },
+      {
+        "id": 99016,
+        "name": "Himanshu ."
+      },
+      {
+        "id": 96891,
+        "name": "Stanly Samuel"
+      }
+    ]
+  },
+  {
+    "slug": "trikl-48h0g",
+    "name": "TRIKL",
+    "event": "ETHIndia 2022",
+    "status": "ok",
+    "snapshot": "20221218115423",
+    "members": [
+      {
+        "id": 86369,
+        "name": "Shalu Panwar"
+      },
+      {
+        "id": 71264,
+        "name": "Raushan Sharma"
+      }
+    ]
+  },
+  {
+    "slug": "safeguard-5uav2",
+    "name": "SafeGuard",
+    "event": "ETHIndia 2022",
+    "status": "ok",
+    "snapshot": "20221219222938",
+    "members": [
+      {
+        "id": 97199,
+        "name": "Dayitva Goel"
+      },
+      {
+        "id": 39112,
+        "name": "Srivatsav goud"
+      }
+    ]
+  },
+  {
+    "slug": "chainpe-4p82v",
+    "name": "ChainPe",
+    "event": "ETHIndia 2022",
+    "status": "ok",
+    "snapshot": "20221219215120",
+    "members": [
+      {
+        "id": 100951,
+        "name": "Ashish Kumar"
+      },
+      {
+        "id": 86517,
+        "name": "Aditya Gupta"
+      },
+      {
+        "id": 99423,
+        "name": "Mayank Mittal"
+      },
+      {
+        "id": 115087,
+        "name": "Jainil Patel"
+      },
+      {
+        "id": 99822,
+        "name": "Aditya Bisht"
+      }
+    ]
+  },
+  {
+    "slug": "bowled-d0w8j",
+    "name": "Bowled",
+    "event": "ETHIndia 2022",
+    "status": "ok",
+    "snapshot": "20221222042808",
+    "members": [
+      {
+        "id": 15390,
+        "name": "Madhukar Holla"
+      },
+      {
+        "id": 15391,
+        "name": "Tejaaswini Narendra"
+      },
+      {
+        "id": 99862,
+        "name": "Dhanush Kanchan"
+      }
+    ]
+  },
+  {
+    "slug": "web3rescue-xqc7q",
+    "name": "Web3Rescue",
+    "event": "ETHIndia 2022",
+    "status": "ok",
+    "snapshot": "20221221062659",
+    "members": [
+      {
+        "id": 99185,
+        "name": "Mitesh Metha"
+      },
+      {
+        "id": 99124,
+        "name": "Srivatsan Balaji"
+      }
+    ]
+  },
+  {
+    "slug": "block-alerts-5e9uw",
+    "name": "Block Alerts",
+    "event": "ETHIndia 2022",
+    "status": "ok",
+    "snapshot": "20221223015308",
+    "members": [
+      {
+        "id": 99324,
+        "name": "Prince Kumar singh"
+      },
+      {
+        "id": 90201,
+        "name": "Prajna Prabhu"
+      },
+      {
+        "id": 98981,
+        "name": "Aviraj Khare"
+      }
+    ]
+  },
+  {
+    "slug": "persona-bot-wallet-detection-t62i8",
+    "name": "Persona bot-wallet detection",
+    "event": "ETHIndia 2022",
+    "status": "ok",
+    "snapshot": "20221219224253",
+    "members": [
+      {
+        "id": 98764,
+        "name": "Parth Srivastava"
+      },
+      {
+        "id": 101869,
+        "name": "Alagu Sanjana Haribhaskaran"
+      },
+      {
+        "id": 118537,
+        "name": "SHUBHI KESARWANI"
+      },
+      {
+        "id": 117720,
+        "name": "Ankita Verma"
+      }
+    ]
+  },
+  {
+    "slug": "datamarket-instant-data-purchase-pages-zz5z0",
+    "name": "DataMarket: Instant data purchase pages",
+    "event": "Hack FEVM",
+    "status": "ok",
+    "snapshot": "20240421012609",
+    "members": [
+      {
+        "id": 64,
+        "name": "Chris Buonocore"
+      }
+    ]
+  },
+  {
+    "slug": "datablocks-v1gbm",
+    "name": "Datablocks",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20241111082156",
+    "members": [
+      {
+        "id": 98306,
+        "name": "Carhartt 0x"
+      },
+      {
+        "id": 121798,
+        "name": "Web3 Buildor"
+      }
+    ]
+  },
+  {
+    "slug": "filswap-8hn40",
+    "name": "FilSwap",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20241114014222",
+    "members": [
+      {
+        "id": 10089,
+        "name": "Vinay Sudrik"
+      }
+    ]
+  },
+  {
+    "slug": "proof-of-trust-sgam5",
+    "name": "Proof Of Trust",
+    "event": "ETHIndia 2022",
+    "status": "ok",
+    "snapshot": "20221221055614",
+    "members": [
+      {
+        "id": 6466,
+        "name": "Anshul Kumar"
+      },
+      {
+        "id": 99037,
+        "name": "Prince Raj"
+      },
+      {
+        "id": 7355,
+        "name": "Dhairya Sethi"
+      },
+      {
+        "id": 6124,
+        "name": "Aditya Vijaykumar"
+      },
+      {
+        "id": 90162,
+        "name": "Saksham Bhatt"
+      }
+    ]
+  },
+  {
+    "slug": "eclipse-data-daos-simplified-2o8fc",
+    "name": "Eclipse - Data DAOs Simplified",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20241111080602",
+    "members": [
+      {
+        "id": 121028,
+        "name": "Ankit Sethi"
+      },
+      {
+        "id": 122699,
+        "name": "Ankit Negi"
+      },
+      {
+        "id": 122434,
+        "name": "Ashwin Prasad"
+      }
+    ]
+  },
+  {
+    "slug": "fvm-explore-zk0dg",
+    "name": "FVM Explore",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20241111063548",
+    "members": [
+      {
+        "id": 41083,
+        "name": "Abbas Khan"
+      },
+      {
+        "id": 75812,
+        "name": "Dhruv Agarwal"
+      }
+    ]
+  },
+  {
+    "slug": "sapo-wtdhn",
+    "name": "Sapo",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20241111072529",
+    "members": [
+      {
+        "id": 86880,
+        "name": "Jules Doumèche"
+      },
+      {
+        "id": 120914,
+        "name": "Gwen Martin"
+      },
+      {
+        "id": 120916,
+        "name": "Clément Juventin"
+      },
+      {
+        "id": 121306,
+        "name": "Quinten Bons"
+      },
+      {
+        "id": 119712,
+        "name": "julien bourseau"
+      }
+    ]
+  },
+  {
+    "slug": "filesaver-e5wkq",
+    "name": "FileSaver",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20241111081107",
+    "members": [
+      {
+        "id": 70172,
+        "name": "Milos Bojinovic"
+      },
+      {
+        "id": 122403,
+        "name": "Uros Kukic"
+      },
+      {
+        "id": 122452,
+        "name": "Rastko Misulic"
+      },
+      {
+        "id": 122757,
+        "name": "Ivana Vasic"
+      }
+    ]
+  },
+  {
+    "slug": "ninja-dash-2yka2",
+    "name": "Ninja Dash",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20241111072229",
+    "members": [
+      {
+        "id": 84177,
+        "name": "Jigar Pattani"
+      },
+      {
+        "id": 86882,
+        "name": "Harsha Pattani"
+      },
+      {
+        "id": 90740,
+        "name": "Mahesh TGS"
+      }
+    ]
+  },
+  {
+    "slug": "fns-lookup-integrated-fns-in-filfox-explorer-7v9jy",
+    "name": "FNS Lookup: Integrated FNS in Filfox explorer",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20240527090309",
+    "members": [
+      {
+        "id": 98097,
+        "name": "Steven Li"
+      }
+    ]
+  },
+  {
+    "slug": "collectifdao-zdk29",
+    "name": "CollectifDAO",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20240620082006",
+    "members": [
+      {
+        "id": 117,
+        "name": "Kirill Madorin"
+      },
+      {
+        "id": 16302,
+        "name": "Artem Bryzgalov"
+      },
+      {
+        "id": 1631,
+        "name": "Bach Adylbekov"
+      }
+    ]
+  },
+  {
+    "slug": "honestfil-wwroz",
+    "name": "HonestFIL",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20241111072811",
+    "members": [
+      {
+        "id": 87717,
+        "name": "Federico Loterstein"
+      },
+      {
+        "id": 82517,
+        "name": "Juan Espejel"
+      }
+    ]
+  },
+  {
+    "slug": "cosmic-chicken-206em",
+    "name": "Cosmic Chicken",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20241111073122",
+    "members": [
+      {
+        "id": 74396,
+        "name": "José Gomes"
+      },
+      {
+        "id": 121457,
+        "name": "Paula Carneiro"
+      },
+      {
+        "id": 74401,
+        "name": "Jose Resende"
+      },
+      {
+        "id": 74418,
+        "name": "Davide Silva"
+      },
+      {
+        "id": 74416,
+        "name": "David Lange"
+      }
+    ]
+  },
+  {
+    "slug": "searchos-gxx7v",
+    "name": "SearchOS",
+    "event": "Scaling Ethereum 2023",
+    "status": "ok",
+    "snapshot": "20230331152618",
+    "members": [
+      {
+        "id": 95939,
+        "name": "Kenny Chung"
+      },
+      {
+        "id": 123523,
+        "name": "Madusha Thilakarathna"
+      },
+      {
+        "id": 28767,
+        "name": "Erik O. Nilsson"
+      }
+    ]
+  },
+  {
+    "slug": "novusys-ir3qq",
+    "name": "novusys",
+    "event": "Scaling Ethereum 2023",
+    "status": "ok",
+    "snapshot": "20230331151748",
+    "members": [
+      {
+        "id": 95995,
+        "name": "Ryan Suematsu"
+      },
+      {
+        "id": 68329,
+        "name": "Philip Werlau"
+      },
+      {
+        "id": 98674,
+        "name": "Phil Suematsu"
+      },
+      {
+        "id": 96895,
+        "name": "Benjamin Yeung"
+      }
+    ]
+  },
+  {
+    "slug": "zkaggle-70g3b",
+    "name": "ZKaggle",
+    "event": "FVM Space Warp",
+    "status": "ok",
+    "snapshot": "20241004170253",
+    "members": [
+      {
+        "id": 92064,
+        "name": "Cathie So"
+      },
+      {
+        "id": 92197,
+        "name": "Yihan Li"
+      },
+      {
+        "id": 96985,
+        "name": "Madhur Gupta"
+      }
+    ]
+  },
+  {
+    "slug": "cfd-dex-and-flash-trillions-ad666",
+    "name": "CFD DEX and Flash Trillions",
+    "event": "Scaling Ethereum 2023",
+    "status": "ok",
+    "snapshot": "20230331153658",
+    "members": [
+      {
+        "id": 19139,
+        "name": "Jordan Stojanovski"
+      }
+    ]
+  },
+  {
+    "slug": "zklinks-scalable-l2-referral-link-tracking-6mna3",
+    "name": "Zklinks: Scalable L2 referral link tracking",
+    "event": "Scaling Ethereum 2023",
+    "status": "ok",
+    "snapshot": "20230331161333",
+    "members": [
+      {
+        "id": 64,
+        "name": "Chris Buonocore"
+      }
+    ]
+  },
+  {
+    "slug": "ethercard-zv78k",
+    "name": "Ethercard",
+    "event": "Scaling Ethereum 2023",
+    "status": "ok",
+    "snapshot": "20230331152839",
+    "members": [
+      {
+        "id": 79371,
+        "name": "Keng Hin Lim"
+      },
+      {
+        "id": 79516,
+        "name": "Maggie Chen"
+      },
+      {
+        "id": 3516,
+        "name": "Sinlin Yeo"
+      }
+    ]
+  },
+  {
+    "slug": "zkaptcha-4q4qz",
+    "name": "ZKaptcha",
+    "event": "Scaling Ethereum 2023",
+    "status": "ok",
+    "snapshot": "20230331153902",
+    "members": [
+      {
+        "id": 79638,
+        "name": "Ketan Jog"
+      },
+      {
+        "id": 123544,
+        "name": "Andrew Magid"
+      }
+    ]
+  },
+  {
+    "slug": "snarky-monsters-1ei3d",
+    "name": "Snarky Monsters",
+    "event": "Scaling Ethereum 2023",
+    "status": "ok",
+    "snapshot": "20230331150433",
+    "members": [
+      {
+        "id": 128151,
+        "name": "Gavin Owens"
+      },
+      {
+        "id": 128147,
+        "name": "Harry Kingdon"
+      }
+    ]
+  },
+  {
+    "slug": "cove-8ohfk",
+    "name": "Cove",
+    "event": "Scaling Ethereum 2023",
+    "status": "ok",
+    "snapshot": "20230331153144",
+    "members": [
+      {
+        "id": 420,
+        "name": "Matt Solomon"
+      },
+      {
+        "id": 68208,
+        "name": "Gary Ghayrat"
+      },
+      {
+        "id": 90208,
+        "name": "David Laprade"
+      },
+      {
+        "id": 25,
+        "name": "Edward Mazurek"
+      },
+      {
+        "id": 523,
+        "name": "John Feras"
+      }
+    ]
+  },
+  {
+    "slug": "polynote-kbmcg",
+    "name": "Polynote",
+    "event": "Scaling Ethereum 2023",
+    "status": "ok",
+    "snapshot": "20241114012751",
+    "members": [
+      {
+        "id": 119392,
+        "name": "Farhad Asgarov"
+      },
+      {
+        "id": 126532,
+        "name": "Eylul Sahin"
+      },
+      {
+        "id": 89619,
+        "name": "Bugra Meydan"
+      },
+      {
+        "id": 120957,
+        "name": "Taylan Ünal"
+      },
+      {
+        "id": 77515,
+        "name": "Alim Şahin"
+      }
+    ]
+  },
+  {
+    "slug": "abswapx-jmefw",
+    "name": "AbswapX",
+    "event": "ETHGlobal Tokyo",
+    "status": "ok",
+    "snapshot": "20240719144920",
+    "members": [
+      {
+        "id": 105870,
+        "name": "Deep Sheth"
+      },
+      {
+        "id": 6532,
+        "name": "Mohit Bhat"
+      }
+    ]
+  },
+  {
+    "slug": "opclave-94def",
+    "name": "Opclave",
+    "event": "Scaling Ethereum 2023",
+    "status": "ok",
+    "snapshot": "20250119140009",
+    "members": [
+      {
+        "id": 70150,
+        "name": "Tahir özpala"
+      },
+      {
+        "id": 126013,
+        "name": "Dilara Anabolu"
+      },
+      {
+        "id": 32705,
+        "name": "Ulaş Erdoğan"
+      },
+      {
+        "id": 90852,
+        "name": "Doğan Alpaslan"
+      },
+      {
+        "id": 32837,
+        "name": "Hamza Karabağ"
+      }
+    ]
+  },
+  {
+    "slug": "bailout-ia6s1",
+    "name": "BAILOUT",
+    "event": "ETHGlobal Tokyo",
+    "status": "ok",
+    "snapshot": "20240719160613",
+    "members": [
+      {
+        "id": 89659,
+        "name": "Nobuhito Kurose"
+      },
+      {
+        "id": 94074,
+        "name": "Masato Tsutsumi"
+      },
+      {
+        "id": 120833,
+        "name": "Akira Taniguchi"
+      }
+    ]
+  },
+  {
+    "slug": "yoru-4si1p",
+    "name": "YORU",
+    "event": "ETHGlobal Tokyo",
+    "status": "ok",
+    "snapshot": "20240526235839",
+    "members": [
+      {
+        "id": 123198,
+        "name": "CHEN JHONG"
+      },
+      {
+        "id": 127276,
+        "name": "Randy Lien"
+      },
+      {
+        "id": 127398,
+        "name": "Zeqing Guo"
+      },
+      {
+        "id": 68737,
+        "name": "Chang-Wu Chen"
+      },
+      {
+        "id": 127427,
+        "name": "Hsiu-Ping Lin"
+      }
+    ]
+  },
+  {
+    "slug": "pompoarding-yis1w",
+    "name": "POMPoarding",
+    "event": "ETHGlobal Tokyo",
+    "status": "ok",
+    "snapshot": "20240719160102",
+    "members": [
+      {
+        "id": 83615,
+        "name": "Zachary Eisenhauer"
+      },
+      {
+        "id": 87807,
+        "name": "Miya Zhang"
+      }
+    ]
+  },
+  {
+    "slug": "probablynothing-works-qgrrf",
+    "name": "probablynothing.works",
+    "event": "ETHGlobal Tokyo",
+    "status": "ok",
+    "snapshot": "20240719152025",
+    "members": [
+      {
+        "id": 155764,
+        "name": "Allen Day"
+      },
+      {
+        "id": 129168,
+        "name": "Akira Wu"
+      },
+      {
+        "id": 14282,
+        "name": "Ania Shestakova"
+      }
+    ]
+  },
+  {
+    "slug": "tanuki-s8ew9",
+    "name": "Tanuki",
+    "event": "ETHGlobal Tokyo",
+    "status": "ok",
+    "snapshot": "20241111080518",
+    "members": [
+      {
+        "id": 104584,
+        "name": "Alex Cheema"
+      },
+      {
+        "id": 156149,
+        "name": "Mohamed Baioumy"
+      },
+      {
+        "id": 84105,
+        "name": "Daniel Tao"
+      },
+      {
+        "id": 16370,
+        "name": "Konrad Gnat"
+      }
+    ]
+  },
+  {
+    "slug": "moonboard-j26t7",
+    "name": "Moonboard",
+    "event": "Scaling Ethereum 2023",
+    "status": "ok",
+    "snapshot": "20230331153108",
+    "members": [
+      {
+        "id": 6509,
+        "name": "Michal Shachman"
+      },
+      {
+        "id": 90143,
+        "name": "Banky Adebajo"
+      }
+    ]
+  },
+  {
+    "slug": "zkvoicekey-zeufj",
+    "name": "ZKVoiceKey",
+    "event": "ETHGlobal Tokyo",
+    "status": "ok",
+    "snapshot": "20250117230927",
+    "members": [
+      {
+        "id": 125176,
+        "name": "Masaharu Uno"
+      },
+      {
+        "id": 125175,
+        "name": "Task Ohmori"
+      },
+      {
+        "id": 124901,
+        "name": "Sora Suegami"
+      },
+      {
+        "id": 121236,
+        "name": "Yusuke Nakae"
+      }
+    ]
+  },
+  {
+    "slug": "aokiapp-nft-1t8k7",
+    "name": "AokiApp NFT",
+    "event": "ETHGlobal Tokyo",
+    "status": "ok",
+    "snapshot": "20240719144519",
+    "members": [
+      {
+        "id": 123496,
+        "name": "Yuki Aoki"
+      }
+    ]
+  },
+  {
+    "slug": "myna-uxzdd",
+    "name": "Myna",
+    "event": "ETHGlobal Tokyo",
+    "status": "ok",
+    "snapshot": "20250114131546",
+    "members": [
+      {
+        "id": 69252,
+        "name": "Hideyoshi Moriya"
+      },
+      {
+        "id": 14423,
+        "name": "Hiroyuki Tachibana"
+      },
+      {
+        "id": 120167,
+        "name": "Dan Yumoto"
+      },
+      {
+        "id": 81605,
+        "name": "Yusuke Moriya"
+      }
+    ]
+  },
+  {
+    "slug": "cryptobureau-u1389",
+    "name": "CryptoBureau",
+    "event": "ETHGlobal Lisbon",
+    "status": "ok",
+    "snapshot": "20240227031432",
+    "members": [
+      {
+        "id": 158863,
+        "name": "Sergey Pronin"
+      },
+      {
+        "id": 158889,
+        "name": "Timur Abdukerimov"
+      }
+    ]
+  },
+  {
+    "slug": "donation-station-g09ok",
+    "name": "Donation Station",
+    "event": "ETHGlobal Lisbon",
+    "status": "ok",
+    "snapshot": "20240227025649",
+    "members": [
+      {
+        "id": 95217,
+        "name": "Lennard E."
+      }
+    ]
+  },
+  {
+    "slug": "localpro-xckra",
+    "name": "LocalPro",
+    "event": "ETHGlobal Lisbon",
+    "status": "ok",
+    "snapshot": "20240414100823",
+    "members": [
+      {
+        "id": 158413,
+        "name": "Mark Clift"
+      },
+      {
+        "id": 161069,
+        "name": "Niccolo Prada"
+      },
+      {
+        "id": 161047,
+        "name": "Sylvain Belahniche"
+      },
+      {
+        "id": 95104,
+        "name": "Vincenzo Incutti"
+      },
+      {
+        "id": 126405,
+        "name": "Sergey Gerodes"
+      }
+    ]
+  },
+  {
+    "slug": "superplay-5zr28",
+    "name": "SuperPlay",
+    "event": "ETHGlobal Tokyo",
+    "status": "ok",
+    "snapshot": "20240719152734",
+    "members": [
+      {
+        "id": 82792,
+        "name": "Moriki Kamio"
+      },
+      {
+        "id": 68721,
+        "name": "Yu Chen Wu"
+      },
+      {
+        "id": 15748,
+        "name": "Rashmi Abbigeri"
+      },
+      {
+        "id": 93380,
+        "name": "lost email new one hudakleon@gmail.com"
+      }
+    ]
+  },
+  {
+    "slug": "chaingpt-and-accountability-for-ai-agents-doquk",
+    "name": "ChainGPT & accountability for AI agents",
+    "event": "ETHGlobal Lisbon",
+    "status": "ok",
+    "snapshot": "20241004183643",
+    "members": [
+      {
+        "id": 77016,
+        "name": "Deanna Hood"
+      }
+    ]
+  },
+  {
+    "slug": "octoplorer-block-query-made-easy-pdgmt",
+    "name": "Octoplorer - block query made easy",
+    "event": "ETHGlobal Tokyo",
+    "status": "ok",
+    "snapshot": "20241213151607",
+    "members": [
+      {
+        "id": 125567,
+        "name": "Lam Trinh"
+      },
+      {
+        "id": 124944,
+        "name": "Wilson Lau"
+      },
+      {
+        "id": 123626,
+        "name": "Felix Maduakor"
+      },
+      {
+        "id": 91331,
+        "name": "Andrey Goncharov"
+      },
+      {
+        "id": 126007,
+        "name": "Ulysses Kee"
+      }
+    ]
+  },
+  {
+    "slug": "credential-corgi-a7a0r",
+    "name": "Credential Corgi",
+    "event": "ETHGlobal Lisbon",
+    "status": "ok",
+    "snapshot": "20240227041152",
+    "members": [
+      {
+        "id": 88028,
+        "name": "Trevor Keith"
+      }
+    ]
+  },
+  {
+    "slug": "web3-gpt4-jkaja",
+    "name": "web3-gpt4",
+    "event": "ETHGlobal Lisbon",
+    "status": "ok",
+    "snapshot": "20230514172718",
+    "members": [
+      {
+        "id": 19265,
+        "name": "Markeljan Sokoli"
+      }
+    ]
+  },
+  {
+    "slug": "pinky-protocol-vsos2",
+    "name": "Pinky Protocol",
+    "event": "ETHGlobal Lisbon",
+    "status": "ok",
+    "snapshot": "20240227042911",
+    "members": [
+      {
+        "id": 157889,
+        "name": "Sinane Si Mohammed"
+      },
+      {
+        "id": 157582,
+        "name": "Hicham Bouanani"
+      },
+      {
+        "id": 157574,
+        "name": "Julien Hache"
+      },
+      {
+        "id": 131463,
+        "name": "Mehdi Naji"
+      },
+      {
+        "id": 157578,
+        "name": "Bastien Champ"
+      }
+    ]
+  },
+  {
+    "slug": "buddy-t7gbs",
+    "name": "buddy",
+    "event": "ETHGlobal Lisbon",
+    "status": "ok",
+    "snapshot": "20240527101347",
+    "members": [
+      {
+        "id": 128219,
+        "name": "Cat McGee"
+      }
+    ]
+  },
+  {
+    "slug": "opcraft2-d5rma",
+    "name": "OPCraft2",
+    "event": "Autonomous Worlds",
+    "status": "ok",
+    "snapshot": "20240304073030",
+    "members": [
+      {
+        "id": 159105,
+        "name": "Dhvani Patel"
+      },
+      {
+        "id": 8972,
+        "name": "Curtis Chong"
+      },
+      {
+        "id": 160903,
+        "name": "Dhrumil Shah"
+      }
+    ]
+  },
+  {
+    "slug": "op-kompressor-1uboo",
+    "name": "op-kompressor",
+    "event": "ETHGlobal Lisbon",
+    "status": "ok",
+    "snapshot": "20241213021837",
+    "members": [
+      {
+        "id": 159961,
+        "name": "Ben Clabby"
+      }
+    ]
+  },
+  {
+    "slug": "isle-of-colors-qruy2",
+    "name": "Isle of Colors",
+    "event": "Autonomous Worlds",
+    "status": "ok",
+    "snapshot": "20250119120520",
+    "members": [
+      {
+        "id": 71119,
+        "name": "Saurabh Gupta"
+      },
+      {
+        "id": 162848,
+        "name": "Shubham Shubham"
+      }
+    ]
+  },
+  {
+    "slug": "coin-race-baj3c",
+    "name": "Coin Race",
+    "event": "Autonomous Worlds",
+    "status": "ok",
+    "snapshot": "20241213141039",
+    "members": [
+      {
+        "id": 959,
+        "name": "Fabiano Soriani"
+      },
+      {
+        "id": 159756,
+        "name": "Guile Twardowski"
+      }
+    ]
+  },
+  {
+    "slug": "pfp-war-hccpt",
+    "name": "PFP WAR",
+    "event": "Autonomous Worlds",
+    "status": "ok",
+    "snapshot": "20250115082125",
+    "members": [
+      {
+        "id": 163038,
+        "name": "Vincent Le Gallic"
+      },
+      {
+        "id": 163042,
+        "name": "Lakhdar Slaim"
+      },
+      {
+        "id": 163044,
+        "name": "Frederic DE MATOS"
+      },
+      {
+        "id": 163049,
+        "name": "Yoan Salvayre"
+      }
+    ]
+  },
+  {
+    "slug": "garnet-bkgrp",
+    "name": "Garnet",
+    "event": "Autonomous Worlds",
+    "status": "ok",
+    "snapshot": "20240804044152",
+    "members": [
+      {
+        "id": 75425,
+        "name": "Guillermo Paoletti"
+      }
+    ]
+  },
+  {
+    "slug": "dookies-0g13u",
+    "name": "Dookies",
+    "event": "ETHGlobal Lisbon",
+    "status": "ok",
+    "snapshot": "20240614062907",
+    "members": [
+      {
+        "id": 15044,
+        "name": "Ushana Bandyopadhyay"
+      },
+      {
+        "id": 41946,
+        "name": "Raquel Carrasco-Gonzalez"
+      },
+      {
+        "id": 87383,
+        "name": "JC Cooper"
+      },
+      {
+        "id": 16529,
+        "name": "Cali Armut"
+      },
+      {
+        "id": 398,
+        "name": "Taiju Sanagi"
+      }
+    ]
+  },
+  {
+    "slug": "trade-wars-0xpoh",
+    "name": "Trade Wars",
+    "event": "Autonomous Worlds",
+    "status": "ok",
+    "snapshot": "20241105101729",
+    "members": [
+      {
+        "id": 161452,
+        "name": "Comet Shock"
+      },
+      {
+        "id": 86183,
+        "name": "William X."
+      },
+      {
+        "id": 71527,
+        "name": "Cameron Carstens"
+      }
+    ]
+  },
+  {
+    "slug": "realm-of-pepe-ju6pt",
+    "name": "Realm of Pepe",
+    "event": "Autonomous Worlds",
+    "status": "ok",
+    "snapshot": "20240527100754",
+    "members": [
+      {
+        "id": 14084,
+        "name": "N Axe"
+      },
+      {
+        "id": 121297,
+        "name": "Joanna Szymendera"
+      },
+      {
+        "id": 162693,
+        "name": "Mikk Õun"
+      },
+      {
+        "id": 81436,
+        "name": "Vijay Michalik"
+      }
+    ]
+  },
+  {
+    "slug": "autonomous-game-of-life-ppup5",
+    "name": "Autonomous Game of Life",
+    "event": "Autonomous Worlds",
+    "status": "ok",
+    "snapshot": "20240303201535",
+    "members": [
+      {
+        "id": 96899,
+        "name": "Komorebi 88"
+      },
+      {
+        "id": 119479,
+        "name": "Yuta Yamaura"
+      },
+      {
+        "id": 85601,
+        "name": "Yuji Yamaguchi"
+      }
+    ]
+  },
+  {
+    "slug": "netherscape-2o2xn",
+    "name": "Netherscape",
+    "event": "Autonomous Worlds",
+    "status": "ok",
+    "snapshot": "20240527103914",
+    "members": [
+      {
+        "id": 94524,
+        "name": "Brief Kandle"
+      },
+      {
+        "id": 161643,
+        "name": "Wen Wu"
+      },
+      {
+        "id": 162645,
+        "name": "Calex Holic"
+      },
+      {
+        "id": 36576,
+        "name": "Teresa Teredigm"
+      },
+      {
+        "id": 68317,
+        "name": "Adam Lieber"
+      }
+    ]
+  },
+  {
+    "slug": "subpr0br-ohvbo",
+    "name": "Subpr0br",
+    "event": "HackFS 2023",
+    "status": "ok",
+    "snapshot": "20230630183510",
+    "members": [
+      {
+        "id": 68180,
+        "name": "Orkun Mahir Kılıç"
+      },
+      {
+        "id": 120461,
+        "name": "Utku Ömer Kılıç"
+      }
+    ]
+  },
+  {
+    "slug": "web3stash-mn6iu",
+    "name": "web3stash",
+    "event": "HackFS 2023",
+    "status": "ok",
+    "snapshot": "20241213161646",
+    "members": [
+      {
+        "id": 6532,
+        "name": "Mohit Bhat"
+      }
+    ]
+  },
+  {
+    "slug": "decentralai-53tkx",
+    "name": "DecentralAI",
+    "event": "HackFS 2023",
+    "status": "ok",
+    "snapshot": "20230622000307",
+    "members": [
+      {
+        "id": 160410,
+        "name": "Dingchao Zhang"
+      },
+      {
+        "id": 163881,
+        "name": "Tzu Chi Yeh"
+      },
+      {
+        "id": 164148,
+        "name": "Yuchuan Chen"
+      }
+    ]
+  },
+  {
+    "slug": "mudvrf-xcegu",
+    "name": "MUDVRF",
+    "event": "Autonomous Worlds",
+    "status": "ok",
+    "snapshot": "20241007235903",
+    "members": [
+      {
+        "id": 130294,
+        "name": "John Guibas"
+      }
+    ]
+  },
+  {
+    "slug": "chitty-chat-6x1ip",
+    "name": "Chitty chat",
+    "event": "HackFS 2023",
+    "status": "ok",
+    "snapshot": "20230621190334",
+    "members": [
+      {
+        "id": 11586,
+        "name": "Patrick Guay"
+      },
+      {
+        "id": 158143,
+        "name": "Brianna MacNeil"
+      }
+    ]
+  },
+  {
+    "slug": "daggle-6xot9",
+    "name": "Daggle",
+    "event": "HackFS 2023",
+    "status": "ok",
+    "snapshot": "20250115185643",
+    "members": [
+      {
+        "id": 43262,
+        "name": "Leo Stelon"
+      }
+    ]
+  },
+  {
+    "slug": "hearthside-hangouts-ah41z",
+    "name": "Hearthside Hangouts",
+    "event": "HackFS 2023",
+    "status": "ok",
+    "snapshot": "20230621183259",
+    "members": [
+      {
+        "id": 120985,
+        "name": "Naomi Hauret"
+      }
+    ]
+  },
+  {
+    "slug": "wallet-otp-one-time-password-pp9gx",
+    "name": "Wallet OTP (One Time Password)",
+    "event": "HackFS 2023",
+    "status": "ok",
+    "snapshot": "20230630075423",
+    "members": [
+      {
+        "id": 15211,
+        "name": "Steph Orpilla"
+      }
+    ]
+  },
+  {
+    "slug": "token-rescue-buddy-bd0sd",
+    "name": "Token Rescue Buddy",
+    "event": "ETHGlobal Waterloo",
+    "status": "ok",
+    "snapshot": "20241111063313",
+    "members": [
+      {
+        "id": 125958,
+        "name": "Xavier DMello"
+      },
+      {
+        "id": 166043,
+        "name": "Vladyslav Yusiuk"
+      },
+      {
+        "id": 163962,
+        "name": "Asar Qadir"
+      }
+    ]
+  },
+  {
+    "slug": "piggybank-6551-nft-e2ai5",
+    "name": "Piggybank 6551 NFT",
+    "event": "ETHGlobal Waterloo",
+    "status": "ok",
+    "snapshot": "20240227045742",
+    "members": [
+      {
+        "id": 161910,
+        "name": "Nicholas N"
+      }
+    ]
+  },
+  {
+    "slug": "tokenbound-titans-5w6oq",
+    "name": "Tokenbound Titans",
+    "event": "ETHGlobal Waterloo",
+    "status": "ok",
+    "snapshot": "20241111071355",
+    "members": [
+      {
+        "id": 162330,
+        "name": "Thomas Taylor"
+      },
+      {
+        "id": 164184,
+        "name": "Tobias Loader"
+      },
+      {
+        "id": 130005,
+        "name": "Hamzah Mahmood"
+      }
+    ]
+  },
+  {
+    "slug": "defikicks-b1wo0",
+    "name": "DefiKicks",
+    "event": "HackFS 2023",
+    "status": "ok",
+    "snapshot": "20241213022213",
+    "members": [
+      {
+        "id": 162913,
+        "name": "Salvador Pablo Maldonado Turci"
+      }
+    ]
+  },
+  {
+    "slug": "smarter-contract-kw41h",
+    "name": "Smarter Contract",
+    "event": "ETHGlobal Waterloo",
+    "status": "ok",
+    "snapshot": "20240304080810",
+    "members": [
+      {
+        "id": 161023,
+        "name": "Mohammadtaghi Badakhshan"
+      },
+      {
+        "id": 163785,
+        "name": "Mohammad Moridi"
+      },
+      {
+        "id": 159639,
+        "name": "Houmaan Chamani"
+      },
+      {
+        "id": 162248,
+        "name": "Sean Khatiri"
+      }
+    ]
+  },
+  {
+    "slug": "smile-dao-xogfo",
+    "name": "Smile DAO",
+    "event": "ETHGlobal Waterloo",
+    "status": "ok",
+    "snapshot": "20241007231522",
+    "members": [
+      {
+        "id": 86602,
+        "name": "Richa Parikh"
+      },
+      {
+        "id": 128222,
+        "name": "Caixiang Fan"
+      },
+      {
+        "id": 14223,
+        "name": "Owen Murovec"
+      },
+      {
+        "id": 85164,
+        "name": "Marcus Wentz"
+      },
+      {
+        "id": 166053,
+        "name": "Bill Bai"
+      }
+    ]
+  },
+  {
+    "slug": "roll-a-mate-ob574",
+    "name": "Roll a Mate",
+    "event": "ETHGlobal Waterloo",
+    "status": "ok",
+    "snapshot": "20241013174809",
+    "members": [
+      {
+        "id": 88109,
+        "name": "German Abal"
+      },
+      {
+        "id": 82414,
+        "name": "Erik Valle"
+      },
+      {
+        "id": 68907,
+        "name": "Arturo C"
+      }
+    ]
+  },
+  {
+    "slug": "aquanet-dzz2c",
+    "name": "AquaNet",
+    "event": "ETHGlobal Waterloo",
+    "status": "ok",
+    "snapshot": "20240414114548",
+    "members": [
+      {
+        "id": 94789,
+        "name": "UNIBROS XYZ"
+      },
+      {
+        "id": 163022,
+        "name": "Philip Ybay"
+      },
+      {
+        "id": 86217,
+        "name": "Hex Cowboy"
+      }
+    ]
+  },
+  {
+    "slug": "fukuro-3cdwv",
+    "name": "Fukuro",
+    "event": "ETHGlobal Waterloo",
+    "status": "ok",
+    "snapshot": "20241213152746",
+    "members": [
+      {
+        "id": 74148,
+        "name": "Jaclyn Chan"
+      },
+      {
+        "id": 90143,
+        "name": "Banky Adebajo"
+      },
+      {
+        "id": 158333,
+        "name": "Nicholas Offer"
+      }
+    ]
+  },
+  {
+    "slug": "copix-28x5i",
+    "name": "Copix",
+    "event": "ETHGlobal Waterloo",
+    "status": "ok",
+    "snapshot": "20241004173747",
+    "members": [
+      {
+        "id": 92729,
+        "name": "Jaxon Lin"
+      },
+      {
+        "id": 125773,
+        "name": "Eric Liu"
+      },
+      {
+        "id": 1019317,
+        "name": "Benson Shen"
+      },
+      {
+        "id": 166350,
+        "name": "Eden Chan"
+      }
+    ]
+  },
+  {
+    "slug": "zbay-r0724",
+    "name": "zBay",
+    "event": "ETHGlobal Waterloo",
+    "status": "ok",
+    "snapshot": "20250122005811",
+    "members": [
+      {
+        "id": 158863,
+        "name": "Sergey Pronin"
+      },
+      {
+        "id": 147584,
+        "name": "Bayram Annakov"
+      }
+    ]
+  },
+  {
+    "slug": "a-i-udit-ja32i",
+    "name": "a(i)udit",
+    "event": "ETHGlobal Waterloo",
+    "status": "ok",
+    "snapshot": "20241114004343",
+    "members": [
+      {
+        "id": 84562,
+        "name": "Derek Lee"
+      },
+      {
+        "id": 81394,
+        "name": "Yuchen Peng"
+      },
+      {
+        "id": 160845,
+        "name": "Preetkaran Rawal"
+      }
+    ]
+  },
+  {
+    "slug": "zk-microphone-8161v",
+    "name": "ZK Microphone",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20250122021301",
+    "members": [
+      {
+        "id": 89250,
+        "name": "Eito Miyamura"
+      },
+      {
+        "id": 126615,
+        "name": "Radoslav Dimitrov"
+      },
+      {
+        "id": 104584,
+        "name": "Alex Cheema"
+      },
+      {
+        "id": 1020445,
+        "name": "Lucas Ege"
+      },
+      {
+        "id": 1020826,
+        "name": "Manuj Mishra"
+      }
+    ]
+  },
+  {
+    "slug": "glswaps-grandma-leveraged-swaps-gzit8",
+    "name": "GLSwaps (Grandma Leveraged Swaps)",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20240720064102",
+    "members": [
+      {
+        "id": 164163,
+        "name": "Lilly Guo"
+      },
+      {
+        "id": 75834,
+        "name": "Jaimin Patel"
+      },
+      {
+        "id": 129587,
+        "name": "Andrew Liutiev"
+      }
+    ]
+  },
+  {
+    "slug": "typhooncashx-p10yd",
+    "name": "TyphoonCashX",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20241114014427",
+    "members": [
+      {
+        "id": 7668,
+        "name": "Antoine Mouran"
+      },
+      {
+        "id": 123095,
+        "name": "Theo Le Fur"
+      },
+      {
+        "id": 128294,
+        "name": "Hugo Majerczyk"
+      }
+    ]
+  },
+  {
+    "slug": "bob-the-solver-yxtgp",
+    "name": "Bob the Solver",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20241114043328",
+    "members": [
+      {
+        "id": 88570,
+        "name": "Nitanshu Lokhande"
+      },
+      {
+        "id": 19348,
+        "name": "Haque Farazul"
+      },
+      {
+        "id": 72393,
+        "name": "Rishabh Gupta"
+      }
+    ]
+  },
+  {
+    "slug": "community-bound-y73ys",
+    "name": "Community-bound",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20250122000730",
+    "members": [
+      {
+        "id": 79635,
+        "name": "Nico Gallardo"
+      },
+      {
+        "id": 121033,
+        "name": "Charaf Azzaoui"
+      },
+      {
+        "id": 1020834,
+        "name": "Krzysztof Ziolkowski"
+      }
+    ]
+  },
+  {
+    "slug": "cosmicwaves-20gwo",
+    "name": "Cosmicwaves",
+    "event": "HackFS 2023",
+    "status": "ok",
+    "snapshot": "20230621184949",
+    "members": [
+      {
+        "id": 164040,
+        "name": "Pedro Oliveira"
+      },
+      {
+        "id": 164036,
+        "name": "Alvaro Bezerra"
+      },
+      {
+        "id": 164041,
+        "name": "João Silva"
+      },
+      {
+        "id": 164038,
+        "name": "Filipa Ribeiro"
+      },
+      {
+        "id": 74418,
+        "name": "Davide Silva"
+      }
+    ]
+  },
+  {
+    "slug": "bubbles-avp6o",
+    "name": "Bubbles",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20240525224016",
+    "members": [
+      {
+        "id": 130660,
+        "name": "Simone Staffa"
+      },
+      {
+        "id": 94408,
+        "name": "Greg Skriloff"
+      }
+    ]
+  },
+  {
+    "slug": "cypher-deposit-cnhs5",
+    "name": "Cypher Deposit",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20250122014617",
+    "members": [
+      {
+        "id": 94916,
+        "name": "Maxime Dienger"
+      },
+      {
+        "id": 1019620,
+        "name": "Nathan HERVIER"
+      },
+      {
+        "id": 119869,
+        "name": "Thomas Hussenet"
+      },
+      {
+        "id": 1020792,
+        "name": "Adam Dahmoul"
+      }
+    ]
+  },
+  {
+    "slug": "kinetex-light-clients-mmr-uvzr1",
+    "name": "Kinetex Light Clients (MMR)",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20241111083223",
+    "members": [
+      {
+        "id": 120666,
+        "name": "Tigran Bolshoi"
+      },
+      {
+        "id": 121369,
+        "name": "Mike Shishko"
+      }
+    ]
+  },
+  {
+    "slug": "on-chain-messaging-aggregator-3eshd",
+    "name": "On-chain messaging aggregator",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20240414110227",
+    "members": [
+      {
+        "id": 27435,
+        "name": "Rafal Zgoda"
+      },
+      {
+        "id": 125810,
+        "name": "Nicolas Bordeaux"
+      },
+      {
+        "id": 164482,
+        "name": "Anthony ISSA"
+      },
+      {
+        "id": 71344,
+        "name": "Kai Reid"
+      }
+    ]
+  },
+  {
+    "slug": "stake-garden-7tj7j",
+    "name": "Stake Garden",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20241004183249",
+    "members": [
+      {
+        "id": 81336,
+        "name": "Nelson Galdeman"
+      },
+      {
+        "id": 162678,
+        "name": "Leonardo Berteotti"
+      },
+      {
+        "id": 125024,
+        "name": "Angela Ocando"
+      },
+      {
+        "id": 166010,
+        "name": "Diogo Ferreira"
+      }
+    ]
+  },
+  {
+    "slug": "harpos-0wpcc",
+    "name": "Harpos",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20250122020344",
+    "members": [
+      {
+        "id": 159909,
+        "name": "Charles Jullien"
+      },
+      {
+        "id": 1020513,
+        "name": "David Nejar"
+      },
+      {
+        "id": 1020432,
+        "name": "Arnaud Hippolyte"
+      },
+      {
+        "id": 1020813,
+        "name": "Idriss Cornuau"
+      }
+    ]
+  },
+  {
+    "slug": "twittercampaign-wv9we",
+    "name": "TwitterCampaign",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20240304084123",
+    "members": [
+      {
+        "id": 15844,
+        "name": "Matthew Younatan"
+      }
+    ]
+  },
+  {
+    "slug": "atestamint-xi8ch",
+    "name": "Atestamint",
+    "event": "Superhack",
+    "status": "ok",
+    "snapshot": "20240524065530",
+    "members": [
+      {
+        "id": 72521,
+        "name": "Gabriel Antony Xaviour"
+      },
+      {
+        "id": 1020684,
+        "name": "Rich Wang"
+      },
+      {
+        "id": 71253,
+        "name": "Fabian Ferno"
+      },
+      {
+        "id": 1020855,
+        "name": "Diane G"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-rollup-k712d",
+    "name": "Shadow Rollup",
+    "event": "Superhack",
+    "status": "ok",
+    "snapshot": "20231206025054",
+    "members": [
+      {
+        "id": 82654,
+        "name": "Paco Bytes"
+      }
+    ]
+  },
+  {
+    "slug": "shortcuts-bspkw",
+    "name": "Shortcuts",
+    "event": "Superhack",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "supersearch-wf7zz",
+    "name": "SuperSearch",
+    "event": "Superhack",
+    "status": "ok",
+    "snapshot": "20240719151648",
+    "members": [
+      {
+        "id": 1024471,
+        "name": "Goutham JM"
+      }
+    ]
+  },
+  {
+    "slug": "percapita-rzg64",
+    "name": "PerCapita",
+    "event": "Superhack",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "voicesense-yfzpq",
+    "name": "VoiceSense",
+    "event": "ETHGlobal Paris",
+    "status": "ok",
+    "snapshot": "20250122015642",
+    "members": [
+      {
+        "id": 1019635,
+        "name": "Daniel Ortega"
+      },
+      {
+        "id": 1019597,
+        "name": "Nico Shishkin"
+      }
+    ]
+  },
+  {
+    "slug": "refer-sibyl-resistant-referral-campaigns-930h7",
+    "name": "Refer: Sibyl resistant referral campaigns",
+    "event": "Superhack",
+    "status": "ok",
+    "snapshot": "20231206025103",
+    "members": [
+      {
+        "id": 23753,
+        "name": "Franco Petrazzini"
+      },
+      {
+        "id": 95896,
+        "name": "Sakshi Shah"
+      },
+      {
+        "id": 106222,
+        "name": "Ashu Gupta"
+      },
+      {
+        "id": 108687,
+        "name": "Manmeet Singh Brar"
+      },
+      {
+        "id": 121360,
+        "name": "Marvin Arnold"
+      }
+    ]
+  },
+  {
+    "slug": "on-chain-review-6g6qt",
+    "name": "On-Chain Review",
+    "event": "Superhack",
+    "status": "ok",
+    "snapshot": "20240414104515",
+    "members": [
+      {
+        "id": 1023637,
+        "name": "Kirill Dogadin"
+      },
+      {
+        "id": 1023951,
+        "name": "Valia Fetisov"
+      },
+      {
+        "id": 1023975,
+        "name": "Daniel Kremerov"
+      },
+      {
+        "id": 76805,
+        "name": "Daeun Yoon"
+      }
+    ]
+  },
+  {
+    "slug": "globegrafter-wyfb5",
+    "name": "GlobeGrafter",
+    "event": "Superhack",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "stardust-ccip-5538b",
+    "name": "Stardust CCIP",
+    "event": "Superhack",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "safecreate2-szzw3",
+    "name": "SafeCreate2",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20241105102615",
+    "members": [
+      {
+        "id": 1020110,
+        "name": "Jayden Windle"
+      }
+    ]
+  },
+  {
+    "slug": "a-s-r-spakz",
+    "name": "A.S.R.",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20241111074140",
+    "members": [
+      {
+        "id": 1027182,
+        "name": "Henry Golden"
+      },
+      {
+        "id": 1026895,
+        "name": "Sreepriya Sreekumar"
+      },
+      {
+        "id": 1028667,
+        "name": "Crystal Tai"
+      },
+      {
+        "id": 1028707,
+        "name": "Alyssa Karchmer"
+      }
+    ]
+  },
+  {
+    "slug": "clink-safe-3iqbu",
+    "name": "Clink Safe",
+    "event": "Superhack",
+    "status": "ok",
+    "snapshot": "20231206025055",
+    "members": [
+      {
+        "id": 1024200,
+        "name": "Punith B M"
+      }
+    ]
+  },
+  {
+    "slug": "space-guardians-bzcfc",
+    "name": "Space Guardians",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20241114003649",
+    "members": [
+      {
+        "id": 95079,
+        "name": "Yan Michalevsky"
+      },
+      {
+        "id": 1025446,
+        "name": "Daniel Bar"
+      },
+      {
+        "id": 1027336,
+        "name": "Amir Benvenisti"
+      }
+    ]
+  },
+  {
+    "slug": "zerotrustbounty-dbs0b",
+    "name": "ZeroTrustBounty",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20241213162517",
+    "members": [
+      {
+        "id": 96141,
+        "name": "Anto Joseph"
+      }
+    ]
+  },
+  {
+    "slug": "xsafe-bbj01",
+    "name": "XSafe",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20241213013115",
+    "members": [
+      {
+        "id": 1027603,
+        "name": "Hector Quinones"
+      },
+      {
+        "id": 121140,
+        "name": "Rahul Bajaj"
+      },
+      {
+        "id": 88034,
+        "name": "Justin Figueroa"
+      },
+      {
+        "id": 165800,
+        "name": "Christian Figueroa"
+      },
+      {
+        "id": 82884,
+        "name": "Adam Cuculich"
+      }
+    ]
+  },
+  {
+    "slug": "framed-5vv6q",
+    "name": "FRAMED!",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20241213145502",
+    "members": [
+      {
+        "id": 166123,
+        "name": "Joey Iny"
+      },
+      {
+        "id": 1026008,
+        "name": "Jose Cruz"
+      },
+      {
+        "id": 94703,
+        "name": "Kyle Koshiyama"
+      },
+      {
+        "id": 90059,
+        "name": "Remi Gai"
+      },
+      {
+        "id": 1021464,
+        "name": "Diego Aguilar"
+      }
+    ]
+  },
+  {
+    "slug": "airtracker-8qstn",
+    "name": "AirTracker",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20250115200526",
+    "members": [
+      {
+        "id": 88028,
+        "name": "Trevor Keith"
+      }
+    ]
+  },
+  {
+    "slug": "consciousnft-4fbkx",
+    "name": "ConsciousNFT",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20241111081745",
+    "members": [
+      {
+        "id": 1021104,
+        "name": "JB Sloan"
+      },
+      {
+        "id": 81682,
+        "name": "Kamalesh Palanisamy"
+      },
+      {
+        "id": 163145,
+        "name": "Louis Wilbrink"
+      },
+      {
+        "id": 1028659,
+        "name": "Robin Gershman"
+      },
+      {
+        "id": 159552,
+        "name": "Josh Fernando"
+      }
+    ]
+  },
+  {
+    "slug": "doom-arena-hmu4j",
+    "name": "Doom Arena",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20240303182851",
+    "members": [
+      {
+        "id": 1024660,
+        "name": "Zachary Prater"
+      },
+      {
+        "id": 1020412,
+        "name": "Felipe Fink Grael"
+      },
+      {
+        "id": 1024251,
+        "name": "Eduardo Barthel"
+      },
+      {
+        "id": 1025048,
+        "name": "Danilo Tuler"
+      }
+    ]
+  },
+  {
+    "slug": "f-a-s-t-1ian9",
+    "name": "F.A.S.T.",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20241111075041",
+    "members": [
+      {
+        "id": 31674,
+        "name": "Liam Faruq"
+      },
+      {
+        "id": 93530,
+        "name": "Aditya Dargan"
+      },
+      {
+        "id": 94323,
+        "name": "Damodar Bihani"
+      },
+      {
+        "id": 120101,
+        "name": "Shriank K"
+      }
+    ]
+  },
+  {
+    "slug": "abstract-wallet-a9pzf",
+    "name": "Abstract Wallet",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20241004182628",
+    "members": [
+      {
+        "id": 1024997,
+        "name": "Renaud Dubois"
+      },
+      {
+        "id": 126830,
+        "name": "Jonathan Giamporcaro"
+      },
+      {
+        "id": 120075,
+        "name": "Nicolas Consigny"
+      }
+    ]
+  },
+  {
+    "slug": "sherlocked-0ux91",
+    "name": "SherLOCKED",
+    "event": "ETHOnline 2023",
+    "status": "ok",
+    "snapshot": "20240605031049",
+    "members": [
+      {
+        "id": 88570,
+        "name": "Nitanshu Lokhande"
+      },
+      {
+        "id": 96985,
+        "name": "Madhur Gupta"
+      }
+    ]
+  },
+  {
+    "slug": "realreturn-pu64y",
+    "name": "RealReturn",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20241213152931",
+    "members": [
+      {
+        "id": 94581,
+        "name": "Charlie Chen"
+      }
+    ]
+  },
+  {
+    "slug": "mevictim-rebate-qsxak",
+    "name": "MEVictim Rebate",
+    "event": "ETHGlobal New York",
+    "status": "ok",
+    "snapshot": "20241111082312",
+    "members": [
+      {
+        "id": 77020,
+        "name": "Mary Liu"
+      },
+      {
+        "id": 1031789,
+        "name": "Manav Aggarwal"
+      },
+      {
+        "id": 81368,
+        "name": "Annie Hua"
+      },
+      {
+        "id": 2977,
+        "name": "Oscar Avatare"
+      }
+    ]
+  },
+  {
+    "slug": "bear-bonds-2pjsd",
+    "name": "Bear Bonds",
+    "event": "ETHOnline 2023",
+    "status": "ok",
+    "snapshot": "20240421022001",
+    "members": [
+      {
+        "id": 81745,
+        "name": "Beans Beans"
+      },
+      {
+        "id": 1034402,
+        "name": "P O"
+      }
+    ]
+  },
+  {
+    "slug": "shopconnect-0qanh",
+    "name": "ShopConnect",
+    "event": "ETHOnline 2023",
+    "status": "ok",
+    "snapshot": "20250122003227",
+    "members": [
+      {
+        "id": 2755,
+        "name": "Jun Yu Phang"
+      },
+      {
+        "id": 18705,
+        "name": "Rafael Ponieman"
+      },
+      {
+        "id": 1022846,
+        "name": "Denis Perov"
+      },
+      {
+        "id": 79665,
+        "name": "Leonardo Iara"
+      },
+      {
+        "id": 1033117,
+        "name": "Ben Baessler"
+      }
+    ]
+  },
+  {
+    "slug": "ztf-xnvwb",
+    "name": "ZTF",
+    "event": "ETHOnline 2023",
+    "status": "ok",
+    "snapshot": "20250122015514",
+    "members": [
+      {
+        "id": 162665,
+        "name": "Pakorn Nathong"
+      },
+      {
+        "id": 79223,
+        "name": "Phatrasek Jirabovonvisut"
+      },
+      {
+        "id": 79641,
+        "name": "Rati Montreewat"
+      },
+      {
+        "id": 32168,
+        "name": "Parin Chiamananthapong"
+      },
+      {
+        "id": 89285,
+        "name": "Dhibadi Sriuranpong"
+      }
+    ]
+  },
+  {
+    "slug": "cosmic-cowboys-3q0co",
+    "name": "Cosmic Cowboys",
+    "event": "ETHOnline 2023",
+    "status": "ok",
+    "snapshot": "20241213144334",
+    "members": [
+      {
+        "id": 1024436,
+        "name": "Marjorie Doucet"
+      },
+      {
+        "id": 1032882,
+        "name": "Steve Simkins"
+      },
+      {
+        "id": 19702,
+        "name": "Justin Hunter"
+      }
+    ]
+  },
+  {
+    "slug": "evm-x29ob",
+    "name": "EVM+",
+    "event": "ETHOnline 2023",
+    "status": "ok",
+    "snapshot": "20240720055353",
+    "members": [
+      {
+        "id": 166337,
+        "name": "imi Kim"
+      }
+    ]
+  },
+  {
+    "slug": "koinu-x8ced",
+    "name": "Koinu",
+    "event": "ETHOnline 2023",
+    "status": "ok",
+    "snapshot": "20241128145847",
+    "members": [
+      {
+        "id": 121105,
+        "name": "Rexan Wong"
+      }
+    ]
+  },
+  {
+    "slug": "zkvrf-rt1d2",
+    "name": "zkVRF",
+    "event": "ETHOnline 2023",
+    "status": "ok",
+    "snapshot": "20241004185151",
+    "members": [
+      {
+        "id": 75512,
+        "name": "Marco K"
+      },
+      {
+        "id": 73269,
+        "name": "Kevin Charm"
+      },
+      {
+        "id": 14654,
+        "name": "Serg L"
+      },
+      {
+        "id": 76191,
+        "name": "Roshan Palakkal"
+      }
+    ]
+  },
+  {
+    "slug": "lens-and-frens-ogedp",
+    "name": "Lens & Frens",
+    "event": "ETHGlobal Istanbul",
+    "status": "ok",
+    "snapshot": "20240620080913",
+    "members": [
+      {
+        "id": 13802,
+        "name": "Pablo The Penguin"
+      }
+    ]
+  },
+  {
+    "slug": "walletx-q8oxg",
+    "name": "WalletX",
+    "event": "ETHOnline 2023",
+    "status": "ok",
+    "snapshot": "20241213204706",
+    "members": [
+      {
+        "id": 86763,
+        "name": "Arjun Sasikumar"
+      },
+      {
+        "id": 1032941,
+        "name": "Bhumik Prajapati"
+      },
+      {
+        "id": 6965,
+        "name": "Suraj Singla"
+      },
+      {
+        "id": 165366,
+        "name": "Shakti Dubey"
+      }
+    ]
+  },
+  {
+    "slug": "packd-na5bq",
+    "name": "PACKD",
+    "event": "ETHOnline 2023",
+    "status": "ok",
+    "snapshot": "20241008004906",
+    "members": [
+      {
+        "id": 1021528,
+        "name": "Dimitri Golecko"
+      },
+      {
+        "id": 10010,
+        "name": "Juan Andreu"
+      },
+      {
+        "id": 28060,
+        "name": "Adam Kolozsvari"
+      },
+      {
+        "id": 122157,
+        "name": "Kunal Bhatia"
+      }
+    ]
+  },
+  {
+    "slug": "clade-club-vhgdb",
+    "name": "Clade Club",
+    "event": "ETHGlobal Istanbul",
+    "status": "ok",
+    "snapshot": "20241008002353",
+    "members": [
+      {
+        "id": 1035527,
+        "name": "Umut Çınar"
+      },
+      {
+        "id": 1035562,
+        "name": "Arda Sarı"
+      },
+      {
+        "id": 1035659,
+        "name": "Emirhan Ugurlu"
+      },
+      {
+        "id": 1035528,
+        "name": "Can Özfuttu"
+      }
+    ]
+  },
+  {
+    "slug": "aiddistribute-vem7n",
+    "name": "AidDistribute",
+    "event": "ETHGlobal Istanbul",
+    "status": "ok",
+    "snapshot": "20240526004436",
+    "members": [
+      {
+        "id": 19028,
+        "name": "Marc Sednaoui"
+      },
+      {
+        "id": 1035745,
+        "name": "Sherif Abdelmoatty"
+      }
+    ]
+  },
+  {
+    "slug": "taptrust-12smv",
+    "name": "TapTrust",
+    "event": "ETHGlobal Istanbul",
+    "status": "ok",
+    "snapshot": "20240530153844",
+    "members": [
+      {
+        "id": 12124,
+        "name": "Valerio Leo"
+      },
+      {
+        "id": 73131,
+        "name": "Nikolaos Fotiadis"
+      },
+      {
+        "id": 74142,
+        "name": "Michalis Ghiumiusliu"
+      }
+    ]
+  },
+  {
+    "slug": "footy-stars-zw8ug",
+    "name": "Footy Stars",
+    "event": "ETHGlobal Istanbul",
+    "status": "ok",
+    "snapshot": "20240420082257",
+    "members": [
+      {
+        "id": 161033,
+        "name": "Delvin Kennedy"
+      },
+      {
+        "id": 76852,
+        "name": "0xhatsume Mei"
+      },
+      {
+        "id": 125516,
+        "name": "Brian Joseph Keyrupan"
+      },
+      {
+        "id": 119510,
+        "name": "Zhee Khang Lim"
+      },
+      {
+        "id": 90918,
+        "name": "Vincent Owen Toniwan"
+      }
+    ]
+  },
+  {
+    "slug": "zkvote-cc-rsvkt",
+    "name": "ZKvote.cc",
+    "event": "ETHGlobal Istanbul",
+    "status": "ok",
+    "snapshot": "20241008090032",
+    "members": [
+      {
+        "id": 647975,
+        "name": "Vladimir Kumalagov"
+      },
+      {
+        "id": 1032421,
+        "name": "Artem Belozerov"
+      },
+      {
+        "id": 1032607,
+        "name": "Lev Menshchikov"
+      },
+      {
+        "id": 1032012,
+        "name": "Alexander Drygin"
+      },
+      {
+        "id": 1032031,
+        "name": "Dmitry Nikiforov"
+      }
+    ]
+  },
+  {
+    "slug": "buddy-guard-1ivrj",
+    "name": "Buddy-Guard",
+    "event": "ETHGlobal Istanbul",
+    "status": "ok",
+    "snapshot": "20250122014452",
+    "members": [
+      {
+        "id": 15,
+        "name": "Joy Mun"
+      },
+      {
+        "id": 41946,
+        "name": "Raquel Raigal"
+      },
+      {
+        "id": 84186,
+        "name": "Qingshun Li"
+      }
+    ]
+  },
+  {
+    "slug": "sarma-evm-zkevm-pexc-9wp7o",
+    "name": "Sarma+EVM=ZKEVM,PEXC",
+    "event": "ETHGlobal Istanbul",
+    "status": "ok",
+    "snapshot": "20241213033626",
+    "members": [
+      {
+        "id": 19139,
+        "name": "Jordan Stojanovski"
+      }
+    ]
+  },
+  {
+    "slug": "cryptopolis-2yns0",
+    "name": "Cryptopolis",
+    "event": "ETHOnline 2023",
+    "status": "ok",
+    "snapshot": "20241008083959",
+    "members": [
+      {
+        "id": 1025048,
+        "name": "Danilo Tuler"
+      }
+    ]
+  },
+  {
+    "slug": "graphite-3mehp",
+    "name": "Graphite",
+    "event": "ETHIndia 2023",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "bet-on-balls-2zxxr",
+    "name": "Bet On Balls",
+    "event": "ETHIndia 2023",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "safe2link-xv25w",
+    "name": "Safe2Link",
+    "event": "ETHIndia 2023",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "s-c-i-0760q",
+    "name": "S.C.I",
+    "event": "ETHGlobal Istanbul",
+    "status": "ok",
+    "snapshot": "20241008002042",
+    "members": [
+      {
+        "id": 164192,
+        "name": "Juan Martinez"
+      },
+      {
+        "id": 1021200,
+        "name": "Agustin Vazquez"
+      },
+      {
+        "id": 1021237,
+        "name": "Agustin Lavarello"
+      },
+      {
+        "id": 1023693,
+        "name": "Santiago Echeverria"
+      },
+      {
+        "id": 1021196,
+        "name": "Francisco Sanguineti"
+      }
+    ]
+  },
+  {
+    "slug": "zkp2m-igbxk",
+    "name": "zkP2M",
+    "event": "ETHIndia 2023",
+    "status": "ok",
+    "snapshot": "20240525171557",
+    "members": [
+      {
+        "id": 71119,
+        "name": "Saurabh Gupta"
+      },
+      {
+        "id": 163487,
+        "name": "Sachin Kumar"
+      },
+      {
+        "id": 15513,
+        "name": "Ryan MacArthur"
+      }
+    ]
+  },
+  {
+    "slug": "bridgebuddy-36te1",
+    "name": "BridgeBuddy",
+    "event": "ETHGlobal Istanbul",
+    "status": "ok",
+    "snapshot": "20250122022247",
+    "members": [
+      {
+        "id": 130158,
+        "name": "Paul Geeser"
+      },
+      {
+        "id": 1036179,
+        "name": "Annamaria Morvai"
+      },
+      {
+        "id": 1020884,
+        "name": "Patrick Fuchs"
+      },
+      {
+        "id": 124727,
+        "name": "Luca Orbke"
+      }
+    ]
+  },
+  {
+    "slug": "hivm-hybrid-intent-virtual-machine-wfi5i",
+    "name": "hIVM: Hybrid Intent Virtual Machine",
+    "event": "ETHIndia 2023",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "3-transform-ykmig",
+    "name": "3-Transform",
+    "event": "ETHIndia 2023",
+    "status": "no-team-data",
+    "note": "tried 2 snapshots"
+  },
+  {
+    "slug": "crypticcloak-stealth-micro-rollup-a3mai",
+    "name": "CrypticCloak ( Stealth Micro Rollup )",
+    "event": "ETHIndia 2023",
+    "status": "ok",
+    "snapshot": "20241203172854",
+    "members": [
+      {
+        "id": 89597,
+        "name": "Archit Sharma"
+      },
+      {
+        "id": 75812,
+        "name": "Dhruv Agarwal"
+      }
+    ]
+  },
+  {
+    "slug": "khabrichain-decentralized-reporting-system-6osmw",
+    "name": "KhabriChain - Decentralized reporting system",
+    "event": "ETHIndia 2023",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "phoenix-fi-qvwbo",
+    "name": "Phoenix.Fi",
+    "event": "ETHIndia 2023",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "pixel-police-bcniz",
+    "name": "Pixel Police",
+    "event": "ETHIndia 2023",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "masala-wallet-73n8k",
+    "name": "Masala wallet",
+    "event": "ETHIndia 2023",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "multilane-ynps7",
+    "name": "Multilane",
+    "event": "ETHIndia 2023",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "flockchain-855yg",
+    "name": "FLockChain",
+    "event": "ETHIndia 2023",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "decredit-wallet-0su87",
+    "name": "DeCredit Wallet",
+    "event": "LFGHO",
+    "status": "ok",
+    "snapshot": "20250119195317",
+    "members": [
+      {
+        "id": 127879,
+        "name": "Maksym Zub"
+      },
+      {
+        "id": 84387,
+        "name": "Ruslan Serebriakov"
+      }
+    ]
+  },
+  {
+    "slug": "ghoshare-nggb3",
+    "name": "GhoShare",
+    "event": "LFGHO",
+    "status": "ok",
+    "snapshot": "20250119191559",
+    "members": [
+      {
+        "id": 1047231,
+        "name": "Artemiy Malyshau"
+      },
+      {
+        "id": 1047239,
+        "name": "Jeevan Jutla"
+      }
+    ]
+  },
+  {
+    "slug": "adfuel-5edoy",
+    "name": "AdFuel",
+    "event": "LFGHO",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "invoice3-xyz-3fb87",
+    "name": "invoice3.xyz",
+    "event": "LFGHO",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "ghoat-w64wu",
+    "name": "GHOat",
+    "event": "LFGHO",
+    "status": "ok",
+    "snapshot": "20240611135348",
+    "members": [
+      {
+        "id": 105990,
+        "name": "Chandra Bose P"
+      },
+      {
+        "id": 95257,
+        "name": "Pratham Singhal"
+      },
+      {
+        "id": 1024977,
+        "name": "Camilo Leon"
+      },
+      {
+        "id": 6784,
+        "name": "Gnana Lakshmi T C"
+      }
+    ]
+  },
+  {
+    "slug": "boo-ckewj",
+    "name": "Boo",
+    "event": "LFGHO",
+    "status": "ok",
+    "snapshot": "20250119185752",
+    "members": [
+      {
+        "id": 125024,
+        "name": "Angela Ocando"
+      },
+      {
+        "id": 1035889,
+        "name": "Jonathan Fredy Díaz Vargas"
+      },
+      {
+        "id": 160149,
+        "name": "Sebastian Guaqueta Melo"
+      },
+      {
+        "id": 164615,
+        "name": "Gitmel Gutierrez"
+      }
+    ]
+  },
+  {
+    "slug": "burra-vault-ptohp",
+    "name": "Burra Vault",
+    "event": "LFGHO",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "exorcise-your-gho-0aawf",
+    "name": "Exorcise Your GHO",
+    "event": "LFGHO",
+    "status": "ok",
+    "snapshot": "20250119204634",
+    "members": [
+      {
+        "id": 88787,
+        "name": "Ben Green"
+      }
+    ]
+  },
+  {
+    "slug": "myriad-ikrgt",
+    "name": "Myriad",
+    "event": "Circuit Breaker",
+    "status": "ok",
+    "snapshot": "20241114001905",
+    "members": [
+      {
+        "id": 99787,
+        "name": "Neel Patel"
+      },
+      {
+        "id": 36592,
+        "name": "Harsh Ghodkar"
+      },
+      {
+        "id": 99010,
+        "name": "Suvraneel Bhuin"
+      },
+      {
+        "id": 89914,
+        "name": "Vraj Desai"
+      }
+    ]
+  },
+  {
+    "slug": "evmtrace-z6vh8",
+    "name": "EVMTrace",
+    "event": "Circuit Breaker",
+    "status": "ok",
+    "snapshot": "20240526233036",
+    "members": [
+      {
+        "id": 162665,
+        "name": "Pakorn Nathong"
+      },
+      {
+        "id": 32168,
+        "name": "Parin Chiamananthapong"
+      },
+      {
+        "id": 89285,
+        "name": "Dhibadi Sriuranpong"
+      },
+      {
+        "id": 79223,
+        "name": "Phatrasek Jirabovonvisut"
+      }
+    ]
+  },
+  {
+    "slug": "zk-open-banking-vd8kx",
+    "name": "ZK open banking",
+    "event": "Circuit Breaker",
+    "status": "ok",
+    "snapshot": "20240527010031",
+    "members": [
+      {
+        "id": 88332,
+        "name": "Antonio Santiago"
+      },
+      {
+        "id": 1047004,
+        "name": "Nathali Becerra"
+      }
+    ]
+  },
+  {
+    "slug": "ghost-mae3q",
+    "name": "GHOst",
+    "event": "LFGHO",
+    "status": "ok",
+    "snapshot": "20250115182639",
+    "members": [
+      {
+        "id": 130660,
+        "name": "Simone Staffa"
+      },
+      {
+        "id": 122329,
+        "name": "Francesco Cirulli"
+      },
+      {
+        "id": 1034730,
+        "name": "Claudio Panone"
+      },
+      {
+        "id": 1031505,
+        "name": "Paolo Rollo"
+      }
+    ]
+  },
+  {
+    "slug": "ghobox-c94e5",
+    "name": "GhoBox",
+    "event": "LFGHO",
+    "status": "ok",
+    "snapshot": "20250119200812",
+    "members": [
+      {
+        "id": 1020300,
+        "name": "Ali Parvizi"
+      },
+      {
+        "id": 72353,
+        "name": "Amirerfan Siamaki"
+      }
+    ]
+  },
+  {
+    "slug": "priv-cast-hzitq",
+    "name": "priv.cast",
+    "event": "Circuit Breaker",
+    "status": "ok",
+    "snapshot": "20241114010554",
+    "members": [
+      {
+        "id": 72521,
+        "name": "Gabriel Antony Xaviour"
+      },
+      {
+        "id": 165101,
+        "name": "Romario Kavin"
+      }
+    ]
+  },
+  {
+    "slug": "veribot-6qpb6",
+    "name": "VeriBot",
+    "event": "Circuit Breaker",
+    "status": "ok",
+    "snapshot": "20240527005150",
+    "members": [
+      {
+        "id": 123916,
+        "name": "William Wang"
+      },
+      {
+        "id": 1046768,
+        "name": "Tomisin Jenrola"
+      },
+      {
+        "id": 18591,
+        "name": "Mehdi Rhouzlane"
+      }
+    ]
+  },
+  {
+    "slug": "spc-wallet-service-xn68p",
+    "name": "SPC Wallet Service",
+    "event": "ETHGlobal London",
+    "status": "ok",
+    "snapshot": "20241213033547",
+    "members": [
+      {
+        "id": 1033518,
+        "name": "James McComish"
+      },
+      {
+        "id": 1049113,
+        "name": "Peter Ferguson"
+      }
+    ]
+  },
+  {
+    "slug": "0xshadows-mqrbo",
+    "name": "0xShadows",
+    "event": "Circuit Breaker",
+    "status": "ok",
+    "snapshot": "20240527002444",
+    "members": [
+      {
+        "id": 163622,
+        "name": "Luca Georges Francois"
+      }
+    ]
+  },
+  {
+    "slug": "athoos-6hq9b",
+    "name": "Athoos",
+    "event": "ETHGlobal London",
+    "status": "ok",
+    "snapshot": "20241008000532",
+    "members": [
+      {
+        "id": 1048098,
+        "name": "Eduardo Nunes"
+      },
+      {
+        "id": 1048100,
+        "name": "Vasco Gouveia"
+      },
+      {
+        "id": 1047681,
+        "name": "Miguel Santana"
+      },
+      {
+        "id": 1048097,
+        "name": "Laura Veiga"
+      }
+    ]
+  },
+  {
+    "slug": "zkdl-zvh0y",
+    "name": "zkDL",
+    "event": "Circuit Breaker",
+    "status": "ok",
+    "snapshot": "20250115182913",
+    "members": [
+      {
+        "id": 1048578,
+        "name": "Frederic Basse"
+      }
+    ]
+  },
+  {
+    "slug": "yield-me-6w9ya",
+    "name": "Yield.me",
+    "event": "ETHGlobal London",
+    "status": "ok",
+    "snapshot": "20240715171905",
+    "members": [
+      {
+        "id": 127879,
+        "name": "Maksym Zub"
+      },
+      {
+        "id": 84387,
+        "name": "Ruslan Serebriakov"
+      }
+    ]
+  },
+  {
+    "slug": "dynos-95-9n57a",
+    "name": "DynOS 95",
+    "event": "ETHGlobal London",
+    "status": "ok",
+    "snapshot": "20240709090123",
+    "members": [
+      {
+        "id": 73251,
+        "name": "Carlos Sanchez"
+      },
+      {
+        "id": 85452,
+        "name": "Shiv Bhonde"
+      },
+      {
+        "id": 1051624,
+        "name": "Pablo Alayeto"
+      },
+      {
+        "id": 129748,
+        "name": "Andrea Albiac Casado"
+      }
+    ]
+  },
+  {
+    "slug": "mblob-u9tkv",
+    "name": "μBlob",
+    "event": "ETHGlobal London",
+    "status": "ok",
+    "snapshot": "20250119132528",
+    "members": [
+      {
+        "id": 1035059,
+        "name": "Gauthier Mayer"
+      },
+      {
+        "id": 1035060,
+        "name": "Loïc Titren"
+      },
+      {
+        "id": 73393,
+        "name": "Pierre Guéveneux"
+      },
+      {
+        "id": 1035048,
+        "name": "Iulian Rotaru"
+      },
+      {
+        "id": 163797,
+        "name": "Martin SALDINGER"
+      }
+    ]
+  },
+  {
+    "slug": "panda-jk4mc",
+    "name": "panDA",
+    "event": "ETHGlobal London",
+    "status": "ok",
+    "snapshot": "20241111063218",
+    "members": [
+      {
+        "id": 2081,
+        "name": "Thomas Bertani"
+      },
+      {
+        "id": 1036843,
+        "name": "Ludovico Bianco"
+      },
+      {
+        "id": 7418,
+        "name": "Alessandro Manfredi"
+      }
+    ]
+  },
+  {
+    "slug": "gitpaid-cemw9",
+    "name": "GitPaid",
+    "event": "ETHGlobal London",
+    "status": "ok",
+    "snapshot": "20240615014442",
+    "members": [
+      {
+        "id": 1021245,
+        "name": "Soheima Canton"
+      },
+      {
+        "id": 1025811,
+        "name": "Flynn Bundy"
+      },
+      {
+        "id": 1039332,
+        "name": "Irene Stephanie"
+      },
+      {
+        "id": 1031981,
+        "name": "Daniel Huffer"
+      }
+    ]
+  },
+  {
+    "slug": "partycles-qmyif",
+    "name": "Partycles",
+    "event": "ETHGlobal London",
+    "status": "ok",
+    "snapshot": "20240615020615",
+    "members": [
+      {
+        "id": 72875,
+        "name": "Riccardo Galbusera"
+      },
+      {
+        "id": 72874,
+        "name": "Alberto Giacomotti"
+      },
+      {
+        "id": 85150,
+        "name": "Paolo Antonio Rossi"
+      }
+    ]
+  },
+  {
+    "slug": "frames-hub-w77f9",
+    "name": "Frames Hub",
+    "event": "Frameworks",
+    "status": "ok",
+    "snapshot": "20241114022357",
+    "members": [
+      {
+        "id": 162665,
+        "name": "Pakorn Nathong"
+      },
+      {
+        "id": 69661,
+        "name": "Pannavich Setawanna"
+      },
+      {
+        "id": 89285,
+        "name": "Dhibadi Sriuranpong"
+      },
+      {
+        "id": 1046467,
+        "name": "Naphat Pattayanun"
+      },
+      {
+        "id": 1053628,
+        "name": "Nonthapat Kaewamporn"
+      }
+    ]
+  },
+  {
+    "slug": "blobscriptions-k42gp",
+    "name": "BlobScriptions",
+    "event": "ETHGlobal London",
+    "status": "ok",
+    "snapshot": "20240615015243",
+    "members": [
+      {
+        "id": 160573,
+        "name": "Dex Chen"
+      },
+      {
+        "id": 160584,
+        "name": "Zoey T"
+      }
+    ]
+  },
+  {
+    "slug": "payrennial-p4xtb",
+    "name": "Payrennial",
+    "event": "Frameworks",
+    "status": "ok",
+    "snapshot": "20240526232105",
+    "members": [
+      {
+        "id": 1051894,
+        "name": "Liangchen Zhou"
+      },
+      {
+        "id": 71313,
+        "name": "Uday Khokhariya"
+      }
+    ]
+  },
+  {
+    "slug": "become-agi-yc9fh",
+    "name": "become{AGI}",
+    "event": "Frameworks",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "check-in-caster-ft8gx",
+    "name": "Check-In Caster",
+    "event": "Frameworks",
+    "status": "ok",
+    "snapshot": "20241227034435",
+    "members": [
+      {
+        "id": 87300,
+        "name": "Yuki Wakiyama"
+      },
+      {
+        "id": 119758,
+        "name": "Jijin P"
+      },
+      {
+        "id": 99452,
+        "name": "Abil Savio"
+      },
+      {
+        "id": 98767,
+        "name": "Ehtesham Siddiqui"
+      },
+      {
+        "id": 83585,
+        "name": "Pawan Bajaj"
+      }
+    ]
+  },
+  {
+    "slug": "castsense-oz4tw",
+    "name": "CastSense",
+    "event": "Frameworks",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "nfc-wallet-xwuff",
+    "name": "NFC wallet",
+    "event": "ETHGlobal London",
+    "status": "ok",
+    "snapshot": "20241219111931",
+    "members": [
+      {
+        "id": 86144,
+        "name": "Xavier Damman"
+      },
+      {
+        "id": 1049580,
+        "name": "Kevin Sundar Raj"
+      },
+      {
+        "id": 1049485,
+        "name": "Jonas Boury"
+      }
+    ]
+  },
+  {
+    "slug": "calcast-7g042",
+    "name": "CalCast",
+    "event": "Frameworks",
+    "status": "ok",
+    "snapshot": "20250119074144",
+    "members": [
+      {
+        "id": 1032366,
+        "name": "Leo Franklin John A"
+      },
+      {
+        "id": 72521,
+        "name": "Gabriel Antony Xaviour"
+      },
+      {
+        "id": 71253,
+        "name": "Fabian Ferno"
+      }
+    ]
+  },
+  {
+    "slug": "drifting-bottle-154b0",
+    "name": "Drifting Bottle",
+    "event": "Frameworks",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "magic-frames-wc1i8",
+    "name": "Magic Frames",
+    "event": "Frameworks",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "txfusion-mytji",
+    "name": "TxFusion",
+    "event": "Scaling Ethereum 2024",
+    "status": "ok",
+    "snapshot": "20250122013436",
+    "members": [
+      {
+        "id": 85869,
+        "name": "Kushagra Sarathe"
+      },
+      {
+        "id": 75812,
+        "name": "Dhruv Agarwal"
+      },
+      {
+        "id": 89597,
+        "name": "Archit Sharma"
+      }
+    ]
+  },
+  {
+    "slug": "signkaleidoscope-nbi9f",
+    "name": "SignKaleidoscope",
+    "event": "Scaling Ethereum 2024",
+    "status": "ok",
+    "snapshot": "20240719155813",
+    "members": [
+      {
+        "id": 175,
+        "name": "Darryl Yeo"
+      },
+      {
+        "id": 94591,
+        "name": "Jane Yang"
+      }
+    ]
+  },
+  {
+    "slug": "framex-u54ca",
+    "name": "FrameX",
+    "event": "Frameworks",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "forge-flamegraphs-0gr0p",
+    "name": "forge flamegraphs",
+    "event": "Scaling Ethereum 2024",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "serendipity-engine-msp47",
+    "name": "Serendipity Engine",
+    "event": "Frameworks",
+    "status": "ok",
+    "snapshot": "20240526235607",
+    "members": [
+      {
+        "id": 107152,
+        "name": "Vedant Chainani"
+      }
+    ]
+  },
+  {
+    "slug": "monadic-dna-h7k7q",
+    "name": "Monadic DNA",
+    "event": "Scaling Ethereum 2024",
+    "status": "ok",
+    "snapshot": "20240525122954",
+    "members": [
+      {
+        "id": 21648,
+        "name": "Vishakh 🏴‍☠️"
+      },
+      {
+        "id": 25292,
+        "name": "Navi Arneja"
+      },
+      {
+        "id": 1053988,
+        "name": "Amar Deep"
+      },
+      {
+        "id": 27737,
+        "name": "Bhaskar Kishore"
+      },
+      {
+        "id": 69976,
+        "name": "Aisha Opaluwa"
+      }
+    ]
+  },
+  {
+    "slug": "createtoolbelt-iami5",
+    "name": "CreateToolBelt",
+    "event": "Scaling Ethereum 2024",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "chainsweep-73c4m",
+    "name": "ChainSweep",
+    "event": "Scaling Ethereum 2024",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "zeke-xarwm",
+    "name": "Zeke",
+    "event": "ETHGlobal Sydney",
+    "status": "ok",
+    "snapshot": "20241105092752",
+    "members": [
+      {
+        "id": 75780,
+        "name": "Hifisupnr M"
+      },
+      {
+        "id": 1055507,
+        "name": "Jefferson Tang"
+      },
+      {
+        "id": 1034244,
+        "name": "John Bojtor"
+      },
+      {
+        "id": 122157,
+        "name": "Kunal Bhatia"
+      },
+      {
+        "id": 1055078,
+        "name": "Dylan Fu"
+      }
+    ]
+  },
+  {
+    "slug": "ethereuml10nservice-v65cs",
+    "name": "EthereumL10nService",
+    "event": "Scaling Ethereum 2024",
+    "status": "ok",
+    "snapshot": "20240719153906",
+    "members": [
+      {
+        "id": 120169,
+        "name": "Vincent Lau"
+      }
+    ]
+  },
+  {
+    "slug": "cache-coherence-1nq6z",
+    "name": "Cache Coherence",
+    "event": "ETHGlobal Sydney",
+    "status": "ok",
+    "snapshot": "20241111065945",
+    "members": [
+      {
+        "id": 7242,
+        "name": "Kirk Baird"
+      },
+      {
+        "id": 1054313,
+        "name": "Nathaniel Jensen"
+      },
+      {
+        "id": 1038287,
+        "name": "Elvis Dao"
+      },
+      {
+        "id": 1054269,
+        "name": "Héctor Cascos"
+      }
+    ]
+  },
+  {
+    "slug": "alibudahabitbuilder-ojo7t",
+    "name": "AlibudaHabitBuilder",
+    "event": "ETHGlobal Sydney",
+    "status": "ok",
+    "snapshot": "20240621123818",
+    "members": [
+      {
+        "id": 159950,
+        "name": "Nicole Yeh"
+      },
+      {
+        "id": 68,
+        "name": "Anton Cheng"
+      },
+      {
+        "id": 16411,
+        "name": "Ryan Wang"
+      },
+      {
+        "id": 16400,
+        "name": "Juno Chiu"
+      }
+    ]
+  },
+  {
+    "slug": "blobfusion-fjcjd",
+    "name": "BlobFusion",
+    "event": "Scaling Ethereum 2024",
+    "status": "ok",
+    "snapshot": "20250115180847",
+    "members": [
+      {
+        "id": 1040133,
+        "name": "Marc Nitzsche"
+      }
+    ]
+  },
+  {
+    "slug": "hoverchain-eqxpi",
+    "name": "HoverChain",
+    "event": "ETHGlobal Sydney",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "restake-regen-qjvz4",
+    "name": "Restake//Regen",
+    "event": "ETHGlobal Sydney",
+    "status": "ok",
+    "snapshot": "20240522132117",
+    "members": [
+      {
+        "id": 72297,
+        "name": "Willem Olding"
+      },
+      {
+        "id": 1054929,
+        "name": "Nic Pittman"
+      }
+    ]
+  },
+  {
+    "slug": "0xpoll-4j05w",
+    "name": "0xPoll",
+    "event": "ETHGlobal Sydney",
+    "status": "ok",
+    "snapshot": "20240522172824",
+    "members": [
+      {
+        "id": 1053715,
+        "name": "Kakumei Bunka"
+      },
+      {
+        "id": 1033604,
+        "name": "Daniel Wonder"
+      },
+      {
+        "id": 78461,
+        "name": "Nick Addison"
+      }
+    ]
+  },
+  {
+    "slug": "relief-link-mbfmy",
+    "name": "Relief Link",
+    "event": "ETHGlobal Sydney",
+    "status": "ok",
+    "snapshot": "20241004171420",
+    "members": [
+      {
+        "id": 1055116,
+        "name": "Sean Stanley"
+      },
+      {
+        "id": 6811,
+        "name": "Manjik Shrestha"
+      },
+      {
+        "id": 1055517,
+        "name": "Morgan Ross"
+      },
+      {
+        "id": 1054806,
+        "name": "Chris Kwon"
+      }
+    ]
+  },
+  {
+    "slug": "civ-ai-miwn2",
+    "name": "Civ AI",
+    "event": "HackFS 2024",
+    "status": "ok",
+    "snapshot": "20240607220721",
+    "members": [
+      {
+        "id": 120169,
+        "name": "Vincent Lau"
+      },
+      {
+        "id": 1055467,
+        "name": "Ken Yiu"
+      }
+    ]
+  },
+  {
+    "slug": "roman-kyoto-s3uio",
+    "name": "Roman Kyoto",
+    "event": "ETHGlobal Sydney",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "blaze-id-z8256",
+    "name": "Blaze ID",
+    "event": "HackFS 2024",
+    "status": "ok",
+    "snapshot": "20250122020549",
+    "members": [
+      {
+        "id": 107152,
+        "name": "Vedant Chainani"
+      }
+    ]
+  },
+  {
+    "slug": "delorean-protocol-3swnm",
+    "name": "Delorean Protocol",
+    "event": "HackFS 2024",
+    "status": "ok",
+    "snapshot": "20240608081849",
+    "members": [
+      {
+        "id": 72297,
+        "name": "Willem Olding"
+      },
+      {
+        "id": 1058156,
+        "name": "Timofey Yaluhin"
+      },
+      {
+        "id": 2003,
+        "name": "Eric Tu"
+      }
+    ]
+  },
+  {
+    "slug": "cryptoclash-w3bnj",
+    "name": "CryptoClash",
+    "event": "HackFS 2024",
+    "status": "ok",
+    "snapshot": "20240608004359",
+    "members": [
+      {
+        "id": 1053104,
+        "name": "Shrey Birmiwal"
+      },
+      {
+        "id": 121066,
+        "name": "Sree Duggirala"
+      }
+    ]
+  },
+  {
+    "slug": "technology-trees-zz9fd",
+    "name": "Technology Trees",
+    "event": "HackFS 2024",
+    "status": "ok",
+    "snapshot": "20240609051643",
+    "members": [
+      {
+        "id": 17650,
+        "name": "Tom Ploem"
+      }
+    ]
+  },
+  {
+    "slug": "silo-afrci",
+    "name": "Silo",
+    "event": "HackFS 2024",
+    "status": "ok",
+    "snapshot": "20250122022400",
+    "members": [
+      {
+        "id": 162848,
+        "name": "Shubham Shubham"
+      },
+      {
+        "id": 71119,
+        "name": "Saurabh Gupta"
+      }
+    ]
+  },
+  {
+    "slug": "solas-pekhm",
+    "name": "Solas",
+    "event": "StarkHack",
+    "status": "ok",
+    "snapshot": "20250128004353",
+    "members": [
+      {
+        "id": 41205,
+        "name": "Kris O'Shea"
+      },
+      {
+        "id": 1060159,
+        "name": "Shubham Kumar"
+      },
+      {
+        "id": 90079,
+        "name": "Rojhat Toptamuş"
+      },
+      {
+        "id": 89986,
+        "name": "Suraj Kohli"
+      }
+    ]
+  },
+  {
+    "slug": "weatherproof-zsh7s",
+    "name": "WeatherProof",
+    "event": "HackFS 2024",
+    "status": "ok",
+    "snapshot": "20250124101719",
+    "members": [
+      {
+        "id": 165101,
+        "name": "Romario Kavin"
+      }
+    ]
+  },
+  {
+    "slug": "chain-monsters-o26dw",
+    "name": "Chain Monsters",
+    "event": "StarkHack",
+    "status": "ok",
+    "snapshot": "20250128004353",
+    "members": [
+      {
+        "id": 99397,
+        "name": "Ishan Lakhwani"
+      },
+      {
+        "id": 1059463,
+        "name": "Lovish Badlani"
+      },
+      {
+        "id": 1059673,
+        "name": "Lord Bal7hazar"
+      }
+    ]
+  },
+  {
+    "slug": "starkswirl-vyttm",
+    "name": "StarkSwirl",
+    "event": "StarkHack",
+    "status": "ok",
+    "snapshot": "20250128004353",
+    "members": [
+      {
+        "id": 129011,
+        "name": "Filip Laurentiu"
+      },
+      {
+        "id": 1021132,
+        "name": "Mihir Sahu"
+      },
+      {
+        "id": 1059989,
+        "name": "Paul van Mierlo"
+      }
+    ]
+  },
+  {
+    "slug": "zkpages-n3aro",
+    "name": "zkPages",
+    "event": "StarkHack",
+    "status": "ok",
+    "snapshot": "20250128004353",
+    "members": [
+      {
+        "id": 64,
+        "name": "Chris Buonocore"
+      }
+    ]
+  },
+  {
+    "slug": "adfhe-jhwyi",
+    "name": "AdFHE",
+    "event": "ETHGlobal Brussels",
+    "status": "ok",
+    "snapshot": "20240715031852",
+    "members": [
+      {
+        "id": 90389,
+        "name": "Emir Soyturk"
+      },
+      {
+        "id": 87227,
+        "name": "Deniz Baş"
+      },
+      {
+        "id": 1036317,
+        "name": "Mehmet Gurcan"
+      }
+    ]
+  },
+  {
+    "slug": "512-karat-3sq17",
+    "name": "512 Karat",
+    "event": "StarkHack",
+    "status": "ok",
+    "snapshot": "20250128004353",
+    "members": [
+      {
+        "id": 129312,
+        "name": "Roger Sodre"
+      }
+    ]
+  },
+  {
+    "slug": "zkastle-jeh44",
+    "name": "zKastle",
+    "event": "StarkHack",
+    "status": "ok",
+    "snapshot": "20250128004353",
+    "members": [
+      {
+        "id": 1060174,
+        "name": "Matthias Monnier"
+      }
+    ]
+  },
+  {
+    "slug": "zap-ikpdp",
+    "name": "Zap",
+    "event": "StarkHack",
+    "status": "ok",
+    "snapshot": "20250128004353",
+    "members": [
+      {
+        "id": 13968,
+        "name": "Danilo Kim"
+      },
+      {
+        "id": 76623,
+        "name": "Luiz Vasconcelos Junior"
+      },
+      {
+        "id": 76662,
+        "name": "Bryan Borck"
+      },
+      {
+        "id": 43940,
+        "name": "Lovish Jain"
+      }
+    ]
+  },
+  {
+    "slug": "oh-snap-4u2kv",
+    "name": "Oh Snap!",
+    "event": "ETHGlobal Brussels",
+    "status": "ok",
+    "snapshot": "20240716164859",
+    "members": [
+      {
+        "id": 160851,
+        "name": "Jack Smith Insulander"
+      },
+      {
+        "id": 28397,
+        "name": "arjan van hoogdalem"
+      },
+      {
+        "id": 1029859,
+        "name": "Aleksandre Tsetskhladze"
+      }
+    ]
+  },
+  {
+    "slug": "cook-some-hooks-ehuy8",
+    "name": "Cook some hooks",
+    "event": "ETHGlobal Brussels",
+    "status": "ok",
+    "snapshot": "20240714154643",
+    "members": [
+      {
+        "id": 18903,
+        "name": "Kacper Karbownik"
+      },
+      {
+        "id": 1055053,
+        "name": "Tanguy Vansnick"
+      },
+      {
+        "id": 21769,
+        "name": "Miquel Larsson"
+      },
+      {
+        "id": 128527,
+        "name": "Hemang Vora"
+      }
+    ]
+  },
+  {
+    "slug": "omma-cash-nkdrx",
+    "name": "Omma Cash",
+    "event": "ETHGlobal Brussels",
+    "status": "ok",
+    "snapshot": "20240714145837",
+    "members": [
+      {
+        "id": 88317,
+        "name": "Israel Cortes"
+      },
+      {
+        "id": 120630,
+        "name": "Victor Manuel Lopez Castellanos"
+      },
+      {
+        "id": 1026928,
+        "name": "Sergio Jimenez"
+      }
+    ]
+  },
+  {
+    "slug": "individuum-nyee0",
+    "name": "Individuum",
+    "event": "ETHGlobal Brussels",
+    "status": "ok",
+    "snapshot": "20240715124849",
+    "members": [
+      {
+        "id": 1048211,
+        "name": "Marvin Hahn"
+      },
+      {
+        "id": 1059793,
+        "name": "Mathéo Le Dévéhat"
+      },
+      {
+        "id": 1059384,
+        "name": "Yubo Zhou"
+      },
+      {
+        "id": 1058769,
+        "name": "Huixu Liu"
+      }
+    ]
+  },
+  {
+    "slug": "ephi-1txc9",
+    "name": "Ephi",
+    "event": "ETHGlobal Brussels",
+    "status": "ok",
+    "snapshot": "20240715162534",
+    "members": [
+      {
+        "id": 1062017,
+        "name": "Bojan Antunović"
+      },
+      {
+        "id": 1062022,
+        "name": "Aleksa Urosevic"
+      },
+      {
+        "id": 40181,
+        "name": "Ivan Buterin"
+      },
+      {
+        "id": 1062474,
+        "name": "Viktor Vujicic"
+      },
+      {
+        "id": 1062475,
+        "name": "Aleksandar Spremo"
+      }
+    ]
+  },
+  {
+    "slug": "tap-ether-ote2h",
+    "name": "Tap Ether",
+    "event": "ETHGlobal Brussels",
+    "status": "ok",
+    "snapshot": "20240714181624",
+    "members": [
+      {
+        "id": 164822,
+        "name": "Magomed Khamidov"
+      }
+    ]
+  },
+  {
+    "slug": "piggy-wallet-szyeh",
+    "name": "Piggy Wallet",
+    "event": "ETHGlobal Brussels",
+    "status": "no-snapshot"
+  },
+  {
+    "slug": "kiss-or-slap-bbn3c",
+    "name": "Kiss or Slap",
+    "event": "Superhack 2024",
+    "status": "ok",
+    "snapshot": "20240817071235",
+    "members": [
+      {
+        "id": 85425,
+        "name": "Julie Shi"
+      },
+      {
+        "id": 122320,
+        "name": "David Hurley"
+      }
+    ]
+  },
+  {
+    "slug": "bananabets-w0jbp",
+    "name": "BananaBets",
+    "event": "ETHGlobal Brussels",
+    "status": "ok",
+    "snapshot": "20240714152531",
+    "members": [
+      {
+        "id": 1054135,
+        "name": "Pascal Rüger"
+      },
+      {
+        "id": 130158,
+        "name": "Paul Geeser"
+      },
+      {
+        "id": 1020884,
+        "name": "Patrick Fuchs"
+      },
+      {
+        "id": 124727,
+        "name": "Luca Orbke"
+      },
+      {
+        "id": 1060923,
+        "name": "Mouad Abid"
+      }
+    ]
+  },
+  {
+    "slug": "chooseadelegate-i3cs3",
+    "name": "ChooseADelegate",
+    "event": "Superhack 2024",
+    "status": "ok",
+    "snapshot": "20240816184048",
+    "members": [
+      {
+        "id": 578,
+        "name": "Michael Vander Meiden"
+      },
+      {
+        "id": 1066353,
+        "name": "Andres Calle"
+      },
+      {
+        "id": 1066360,
+        "name": "Laura Ocampo"
+      },
+      {
+        "id": 1066359,
+        "name": "Milena Ruggiero"
+      }
+    ]
+  },
+  {
+    "slug": "century-pay-12dy7",
+    "name": "Century Pay",
+    "event": "Superhack 2024",
+    "status": "ok",
+    "snapshot": "20240816173233",
+    "members": [
+      {
+        "id": 10603,
+        "name": "Ya-wen Jeng"
+      },
+      {
+        "id": 1061884,
+        "name": "Chi-wen Jeng"
+      },
+      {
+        "id": 1061885,
+        "name": "Yu-Rung Jeng"
+      }
+    ]
+  },
+  {
+    "slug": "tamayoshi-9mw4g",
+    "name": "Tamayoshi",
+    "event": "Superhack 2024",
+    "status": "ok",
+    "snapshot": "20240816192216",
+    "members": [
+      {
+        "id": 96,
+        "name": "Leon Do"
+      },
+      {
+        "id": 1057674,
+        "name": "Michelle Nguyen"
+      }
+    ]
+  },
+  {
+    "slug": "homebase-fhsze",
+    "name": "HomeBase",
+    "event": "Superhack 2024",
+    "status": "ok",
+    "snapshot": "20240816175322",
+    "members": [
+      {
+        "id": 6089,
+        "name": "A Nader"
+      }
+    ]
+  },
+  {
+    "slug": "ethdrive-f47r7",
+    "name": "EthDrive",
+    "event": "Superhack 2024",
+    "status": "ok",
+    "snapshot": "20250117221734",
+    "members": [
+      {
+        "id": 25539,
+        "name": "Takuya Umeki"
+      },
+      {
+        "id": 398,
+        "name": "Taiju Sanagi"
+      },
+      {
+        "id": 82920,
+        "name": "Yoshiki Takabayashi"
+      }
+    ]
+  },
+  {
+    "slug": "quickpay-rxu7v",
+    "name": "QuickPay",
+    "event": "Superhack 2024",
+    "status": "ok",
+    "snapshot": "20240815104054",
+    "members": [
+      {
+        "id": 1063304,
+        "name": "Bat-Erdene Enkhbaatar"
+      },
+      {
+        "id": 1063302,
+        "name": "Kyle Geleg"
+      }
+    ]
+  },
+  {
+    "slug": "zarathustra-j5pbg",
+    "name": "Zarathustra",
+    "event": "ETHGlobal Brussels",
+    "status": "ok",
+    "snapshot": "20240714161113",
+    "members": [
+      {
+        "id": 1059919,
+        "name": "Thomas Turek"
+      },
+      {
+        "id": 1059967,
+        "name": "Adam Sipták"
+      }
+    ]
+  },
+  {
+    "slug": "draw-dash-x8y82",
+    "name": "Draw dash",
+    "event": "Superhack 2024",
+    "status": "ok",
+    "snapshot": "20240816183633",
+    "members": [
+      {
+        "id": 163771,
+        "name": "Baranaba Mugabane"
+      },
+      {
+        "id": 1064599,
+        "name": "Abigail Wairi"
+      },
+      {
+        "id": 1062691,
+        "name": "Cindy Bosibori"
+      },
+      {
+        "id": 1053748,
+        "name": "Khalifa Fumo"
+      }
+    ]
+  },
+  {
+    "slug": "capture-the-prompt-pce0m",
+    "name": "Capture The Prompt",
+    "event": "ETHOnline 2024",
+    "status": "ok",
+    "snapshot": "20240913232207",
+    "members": [
+      {
+        "id": 90321,
+        "name": "Sanghyeon Park"
+      },
+      {
+        "id": 1066209,
+        "name": "Yukyeong Kim"
+      }
+    ]
+  },
+  {
+    "slug": "eros-ob04t",
+    "name": "Eros",
+    "event": "ETHOnline 2024",
+    "status": "ok",
+    "snapshot": "20240913174751",
+    "members": [
+      {
+        "id": 1066361,
+        "name": "Natalie ."
+      }
+    ]
+  },
+  {
+    "slug": "onlycars-vo161",
+    "name": "OnlyCars",
+    "event": "ETHOnline 2024",
+    "status": "ok",
+    "snapshot": "20240913173945",
+    "members": [
+      {
+        "id": 111121,
+        "name": "Daniel Mark"
+      }
+    ]
+  },
+  {
+    "slug": "hypertui-dshua",
+    "name": "Hypertui",
+    "event": "ETHOnline 2024",
+    "status": "ok",
+    "snapshot": "20240913174224",
+    "members": [
+      {
+        "id": 86004,
+        "name": "Falco Rodenburg"
+      }
+    ]
+  },
+  {
+    "slug": "authwallet-2-5-1i9gq",
+    "name": "AuthWallet 2.5",
+    "event": "ETHOnline 2024",
+    "status": "ok",
+    "snapshot": "20240913163113",
+    "members": [
+      {
+        "id": 398,
+        "name": "Taiju Sanagi"
+      }
+    ]
+  },
+  {
+    "slug": "membrane-finance-qvq7k",
+    "name": "Membrane Finance",
+    "event": "ETHOnline 2024",
+    "status": "ok",
+    "snapshot": "20240913173807",
+    "members": [
+      {
+        "id": 1066756,
+        "name": "Adam O'Callaghan"
+      }
+    ]
+  },
+  {
+    "slug": "viral-games-b65bf",
+    "name": "Viral.games",
+    "event": "ETHOnline 2024",
+    "status": "ok",
+    "snapshot": "20250122201542",
+    "members": [
+      {
+        "id": 1064085,
+        "name": "Corbin Page"
+      },
+      {
+        "id": 69285,
+        "name": "Mike Liu"
+      },
+      {
+        "id": 1064086,
+        "name": "Evlogi Aleksandrov"
+      },
+      {
+        "id": 1036343,
+        "name": "Andon Mitev"
+      },
+      {
+        "id": 17586,
+        "name": "Rory Hellyer"
+      }
+    ]
+  },
+  {
+    "slug": "marina-royale-ykabv",
+    "name": "Marina Royale",
+    "event": "ETHGlobal Singapore",
+    "status": "ok",
+    "snapshot": "20240922085525",
+    "members": [
+      {
+        "id": 119324,
+        "name": "Thomas Humphreys"
+      },
+      {
+        "id": 1020864,
+        "name": "Bence Balazs"
+      },
+      {
+        "id": 130408,
+        "name": "Lajos Deme"
+      }
+    ]
+  },
+  {
+    "slug": "nifi-o3uf2",
+    "name": "Nifi",
+    "event": "ETHGlobal Singapore",
+    "status": "ok",
+    "snapshot": "20241008084703",
+    "members": [
+      {
+        "id": 6532,
+        "name": "Mohit Bhat"
+      }
+    ]
+  },
+  {
+    "slug": "clarity-c2us8",
+    "name": "Clarity",
+    "event": "ETHGlobal Singapore",
+    "status": "ok",
+    "snapshot": "20250128004230",
+    "members": [
+      {
+        "id": 1024448,
+        "name": "Matthew chua"
+      },
+      {
+        "id": 1046199,
+        "name": "Ivan Teo"
+      },
+      {
+        "id": 1055968,
+        "name": "Victor Tan"
+      },
+      {
+        "id": 1060970,
+        "name": "Roy Leong"
+      },
+      {
+        "id": 1062137,
+        "name": "Marcus Hooi"
+      }
+    ]
+  },
+  {
+    "slug": "squidl-psquk",
+    "name": "SQUIDL",
+    "event": "ETHGlobal Singapore",
+    "status": "ok",
+    "snapshot": "20241008101040",
+    "members": [
+      {
+        "id": 1030975,
+        "name": "Kelvin Adithya"
+      },
+      {
+        "id": 1033443,
+        "name": "Ricksen Tanata"
+      },
+      {
+        "id": 1031195,
+        "name": "Dicky Rangga Buwono"
+      },
+      {
+        "id": 1067078,
+        "name": "Tengku Farhan"
+      },
+      {
+        "id": 1069174,
+        "name": "Heri Sim"
+      }
+    ]
+  },
+  {
+    "slug": "fheproxies-vwsiy",
+    "name": "fheProxies",
+    "event": "ETHGlobal Singapore",
+    "status": "ok",
+    "snapshot": "20241120043957",
+    "members": [
+      {
+        "id": 1046126,
+        "name": "Jun Wei Lim"
+      },
+      {
+        "id": 87158,
+        "name": "Aurora Makovac"
+      }
+    ]
+  },
+  {
+    "slug": "angpao-money-1mn7c",
+    "name": "Angpao.money",
+    "event": "ETHGlobal Singapore",
+    "status": "ok",
+    "snapshot": "20250128004231",
+    "members": [
+      {
+        "id": 1064013,
+        "name": "Jing Jie Ng"
+      },
+      {
+        "id": 1070625,
+        "name": "Junyao Chan"
+      },
+      {
+        "id": 1070626,
+        "name": "Yong Feng Ng"
+      },
+      {
+        "id": 1070627,
+        "name": "Yik Kai Ng"
+      }
+    ]
+  },
+  {
+    "slug": "memora-77hf8",
+    "name": "Memora",
+    "event": "ETHGlobal Singapore",
+    "status": "ok",
+    "snapshot": "20250128004229",
+    "members": [
+      {
+        "id": 1040784,
+        "name": "João Santos"
+      },
+      {
+        "id": 1035535,
+        "name": "Faisal Firdani"
+      },
+      {
+        "id": 99420,
+        "name": "Chanchal Delson"
+      },
+      {
+        "id": 1058703,
+        "name": "Emilien Duc"
+      },
+      {
+        "id": 1070094,
+        "name": "Revo Arya"
+      }
+    ]
+  },
+  {
+    "slug": "fill-me-up-9u13c",
+    "name": "Fill Me Up",
+    "event": "ETHGlobal Singapore",
+    "status": "ok",
+    "snapshot": "20250126180823",
+    "members": [
+      {
+        "id": 130158,
+        "name": "Paul Geeser"
+      },
+      {
+        "id": 1020884,
+        "name": "Patrick Fuchs"
+      },
+      {
+        "id": 124727,
+        "name": "Luca Orbke"
+      }
+    ]
+  },
+  {
+    "slug": "signcast-semnc",
+    "name": "SignCast",
+    "event": "ETHOnline 2024",
+    "status": "ok",
+    "snapshot": "20240913185036",
+    "members": [
+      {
+        "id": 514,
+        "name": "Dougy Lee"
+      },
+      {
+        "id": 88801,
+        "name": "Sarmaad Amin"
+      },
+      {
+        "id": 1066216,
+        "name": "Alexandr Dunaiskiy"
+      },
+      {
+        "id": 1068412,
+        "name": "Broden Suffern"
+      }
+    ]
+  },
+  {
+    "slug": "hanseek-brfdz",
+    "name": "Hanseek",
+    "event": "ETHGlobal Singapore",
+    "status": "ok",
+    "snapshot": "20250126180823",
+    "members": [
+      {
+        "id": 1066210,
+        "name": "Yeeun Oh"
+      },
+      {
+        "id": 1066763,
+        "name": "Taeju Ahn"
+      },
+      {
+        "id": 1067307,
+        "name": "Seungeun Lee"
+      },
+      {
+        "id": 129718,
+        "name": "Eunji Park"
+      }
+    ]
+  },
+  {
+    "slug": "geist-x3fur",
+    "name": "Geist",
+    "event": "ETHGlobal Singapore",
+    "status": "ok",
+    "snapshot": "20250128004230",
+    "members": [
+      {
+        "id": 120169,
+        "name": "Vincent Lau"
+      },
+      {
+        "id": 125857,
+        "name": "Richard Sulisthio"
+      }
+    ]
+  }
+]

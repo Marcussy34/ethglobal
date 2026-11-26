@@ -26,6 +26,7 @@ Everything is committed, so a fresh clone is ready to use. No scraping needed.
 | `data/<slug>-live-listing.json`, `data/<slug>-details.json` | Per-event scrape results (an empty listing means the event has no showcase) | ✅ |
 | `data/progress.json` | Scrape progress and completed detail records | ✅ |
 | `data/events.json` | Every showcase event on the site: slug, name, start date | ✅ |
+| `data/finalist-teams.json` | Team members of every finalist, recovered from Wayback Machine copies (see Finalist teams) | ✅ |
 | `output/corpus-*.md` | Compact per-event project lists, ready to read or feed an agent | ✅ |
 | `output/ethglobal-showcase.html` | Browsable viewer of the whole dataset (same data as the CSV) | ✅ |
 
@@ -106,6 +107,24 @@ node build-idea-corpus.js "ETHGlobal Lisbon 2026" --winners-only
 Writes `output/corpus-<event>.md`. Finalists appear first. Omit `--winners-only`
 for every project in the event.
 
+## Finalist teams
+
+```
+node scrape-finalist-teams.js
+```
+
+Writes `data/finalist-teams.json`: one record per finalist with a `status` and, when found,
+`members` (ETHGlobal user id and name). Resumable: re-run it to retry misses.
+
+Live showcase pages no longer list team members. ETHGlobal removed the team list from the page
+data between January and March 2025. The script reads the newest Wayback Machine copy taken
+before that, so finalists from events after early 2025 come back as `no-snapshot` or
+`no-team-data`. The user id is stable, so repeat finalists can be counted once.
+
+Result of the September 2026 run: 391 of 628 finalists recovered, with 1,136 team slots and
+1,018 unique people (mean team 2.9, max 5). The other 237 have no usable archive copy: 139 are
+from events after the cutoff and 98 are older pages the archive never captured.
+
 ## Gotchas
 
 **Event slugs differ from event names.** Check the showcase URL first.
@@ -145,6 +164,7 @@ URL-column slug and would otherwise overwrite a row from another event.
 | `generate-output.js` | Regenerate `output/` CSV and HTML viewer |
 | `backfill-events.js` | Run the full pipeline for every event not yet integrated (resumable) |
 | `audit-coverage.js` | Verify every event is fully indexed and fill any gaps |
+| `scrape-finalist-teams.js` | Recover finalist team members from Wayback Machine copies (resumable) |
 
 `lib/` holds the fetcher, the listing parser and the detail parser.
 
